@@ -1,12 +1,12 @@
 {
- "version": "2026.12.24.11",
- "note": "Repère de coupe sur les transitions, boutons Poser ici et Sur les plans choisis.",
+ "version": "2026.12.24.12",
+ "note": "Nouvel onglet Sons : écoute, vitesse, volume et pose calée sur la coupe.",
  "fichiers": {
-  "host.jsx": "4e1c9f21c9a1756a0e0ded4ed94e3df1ee867e7971b1e655ffc34853924bb67f",
-  "index.html": "1052022cc20dc28f5d012361769a67d4f4aeef3464284ffe73e6d6e4e079c63d",
-  "transitions.js": "7ccd358e334342ff66035666ee4baa8f196a34e6b7b26fc9fad394b11e5fc641",
-  "apercu.js": "11e0558bfabca5936497cf21097c0cb14893df466aa315d97a74123b47cf0dad",
-  "colori.js": "3161fab654fd0214195ceedab4a6da159042103d3b53c723acf278890ca34dfb",
+  "host.jsx": "0bf4cd7b82ff7953f071b8bb1add20d65070a12aebe1dbb0c636abd0df15ebb6",
+  "index.html": "6cbaf05609ee32be5786602133d44ab84850c89d64894d81f05f1916d4df9cf4",
+  "transitions.js": "83a1d47c10b975816407669ef4e8b818fd5d4cf0775d58e33fbafed834630172",
+  "apercu.js": "00450466b5bff957fcadf1b9f23315903d9785e14b3aa96d4a9bc306f85c97c1",
+  "colori.js": "b6c84d9e0dd27fab889442130486f40528974244cc693b443e910f875d6f919e",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36"
  }
 }

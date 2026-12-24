@@ -1280,3 +1280,43 @@ _ls.components[0].properties[0].setValue(_lj.force, true); _ls.name = _lj.nom; i
 return "OK:" + Math.round(Number(_ls.end.ticks) / _ln) + "/" + Math.round(Number(_lj.fin) / _ln) + "/" + _lx.join(",");
 } catch (_m8) { try { if (_lk) _lk.remove(false, false); } catch (_m9) {} return "ERR:" + _m8.toString() + " (ligne " + _m8.line + ")"; }
 }
+var SFX_NOM = "SFX · ";
+function sfxItem(_ma) {
+var _mb = app.project.rootItem, _mc = null, _md, _me = new File(_ma).fsName; for (_md = 0; _md < _mb.children.numItems; _md++) if (_mb.children[_md].name === "RED SFX" && _mb.children[_md].type === 2) _mc = _mb.children[_md];
+if (!_mc) _mc = _mb.createBin("RED SFX");
+function _mf() { for (var _mh = _mc.children.numItems - 1; _mh >= 0; _mh--) try { if (new File(_mc.children[_mh].getMediaPath()).fsName === _me) return _mc.children[_mh]; } catch (_mi) {} return null; }
+var _mg = _mf(); if (_mg) return _mg; if (!new File(_ma).exists) return null; app.project.importFiles([_me], true, _mc, false); return _mf();
+}
+function sfxTrouve(_mj, _mk, _ml) { if (_mk >= _mj.audioTracks.numTracks) return null; var _mm = _mj.audioTracks[_mk].clips; for (var _mn = 0; _mn < _mm.numItems; _mn++) if (String(_mm[_mn].start.ticks) === String(_ml) && _mm[_mn].name.indexOf(SFX_NOM) === 0) return _mm[_mn]; return null; }
+function sfxPose(_mo) {
+var _mp = null;
+try {
+var _mq = app.project.activeSequence, _mr, _ms; if (!_mq) return "ERR:Ouvre une séquence d'abord."; if (_mo.seq && _mo.seq !== _mq.sequenceID) return "ERR:La séquence a changé.";
+var _mt = sfxItem(_mo.f); if (!_mt) return "ERR:Son introuvable : " + _mo.nom;
+var _mu = Number(_mq.timebase), _mv = RT_TICKS, _mw = Number(_mo.cible), _mx = _mw - _mo.pic / _mo.v * _mv, _my = 0; if (_mx < 0) { _my = -_mx / _mv * _mo.v; _mx = 0; }
+_mx = Math.round(_mx / _mu) * _mu; var _mz = _mx + (_mo.fin - _my) / _mo.v * _mv, _n0 = _mu * 4, _n1 = _mx + (_mo.duree - _my) * _mv; if (_mz - _mx < _mu * 2) return "ERR:Son trop court à cet endroit.";
+var _n2 = _mo.ancien ? sfxTrouve(_mq, _mo.ancien.piste, _mo.ancien.start) : null, _n3 = _n2 ? _mo.ancien.piste : -1; if (_n2) _n2.remove(false, false);
+function _n4(_ne) { var _nf = _mq.audioTracks[_ne]; try { if (_nf.isLocked() || _nf.isMuted()) return false; } catch (_nh) {} for (var _ng = 0; _ng < _nf.clips.numItems; _ng++) if (Number(_nf.clips[_ng].start.ticks) < Math.max(_mz, _n1) + _n0 && Number(_nf.clips[_ng].end.ticks) > _mx - _n0) return false; return true; }
+var _n5 = _n3 >= 0 && _n4(_n3) ? _n3 : -1; for (_ms = 1; _ms < _mq.audioTracks.numTracks && _n5 < 0; _ms++) if (_n4(_ms)) _n5 = _ms;
+app.enableQE(); if (_n5 < 0) { var _n6 = _mq.audioTracks.numTracks; qe.project.getActiveSequence().addTracks(0, 0, 1, 1, _n6); if (_mq.audioTracks.numTracks <= _n6) return "ERR:Ajoute une piste audio libre."; _n5 = _n6; }
+_mt.setInPoint(_my, 4); _mt.setOutPoint(_mo.duree, 4); var _n7 = _mq.audioTracks[_n5]; _n7.overwriteClip(_mt, rtT(_mx));
+for (_mr = 0; _mr < _n7.clips.numItems; _mr++) if (Math.abs(Number(_n7.clips[_mr].start.ticks) - _mx) < _mu / 2) _mp = _n7.clips[_mr]; if (!_mp) return "ERR:Son non posé.";
+_mp.name = SFX_NOM + _mo.nom; var _n8 = 1;
+if (Math.abs(_mo.v - 1) > 0.004) {
+var _n9 = qe.project.getActiveSequence().getAudioTrackAt(_n5), _na = null; for (_mr = 0; _mr < _n9.numItems; _mr++) { var _nb = _n9.getItemAt(_mr); if (_nb && _nb.type === "Clip" && String(_nb.start.ticks) === String(_mp.start.ticks)) _na = _nb; }
+if (_na) _na.setSpeed(_mo.v, "", false, false, false); _n8 = Number(_mp.getSpeed()) || 1;
+}
+_mp.end = rtT(Number(_mp.start.ticks) + Math.max(_mu, Math.round((_mo.fin - _my) / _n8 * _mv / _mu) * _mu));
+var _nc = _mw - (Number(_mp.start.ticks) + (_mo.pic - _my) / _n8 * _mv); if (!_my && Math.abs(_nc) > _mu / 2 && Math.abs(_nc) < _n0) { var _nd = new Time(); _nd.ticks = String(Math.round(_nc / _mu) * _mu); _mp.move(_nd); }
+_mp.components[0].properties[1].setValue(Math.pow(10, (Math.min(15, _mo.db) - 15) / 20), true);
+return "OK:" + _n5 + "/" + _mp.start.ticks + "/" + Math.round((Number(_mp.start.ticks) + (_mo.pic - _my) / _n8 * _mv - _mw) / _mv * 1000) + "/" + Math.round(_n8 * 100);
+} catch (_ni) { try { if (_mp) _mp.remove(false, false); } catch (_nj) {} return "ERR:" + _ni.toString() + " (ligne " + _ni.line + ")"; }
+}
+function sfxEnleve(_nk) {
+try {
+var _nl = app.project.activeSequence, _nm = 0, _nn, _no, _np; if (!_nl) return "ERR:Ouvre une séquence d'abord.";
+if (_nk) { for (_nn = 0; _nn < _nk.length; _nn++) { _np = sfxTrouve(_nl, _nk[_nn][0], _nk[_nn][1]); if (_np) { _np.remove(false, false); _nm++; } } return "OK:" + _nm; }
+var _nq = Number(_nl.getPlayerPosition().ticks); for (_no = _nl.audioTracks.numTracks - 1; _no >= 0 && !_nm; _no--) for (_nn = 0; _nn < _nl.audioTracks[_no].clips.numItems; _nn++) { _np = _nl.audioTracks[_no].clips[_nn]; if (_np.name.indexOf(SFX_NOM) === 0 && Number(_np.start.ticks) <= _nq && Number(_np.end.ticks) > _nq) { _np.remove(false, false); _nm++; break; } }
+return "OK:" + _nm;
+} catch (_nr) { return "ERR:" + _nr.toString(); }
+}
