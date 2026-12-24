@@ -1094,131 +1094,167 @@ try { var _gl = _fn.getSelection(); for (_fq = 0; _gl && _fq < _gl.length; _fq++
 return "OK:" + _ge + "/" + _g3 + "/" + _fm.start.ticks;
 } catch (_gs) { try { if (_fm) _fm.remove(false, false); } catch (_gt) {} return "ERR:" + _gs.toString() + " (ligne " + _gs.line + ")"; }
 }
-function rtImages(_gu) {
-var _gv = app.project.activeSequence, _gw = null, _gx = [];
-function _gy() { for (var _h8 = 0; _h8 < _gx.length; _h8++) _gx[_h8].disabled = false; if (_gw !== null) _gv.setPlayerPosition(String(_gw)); }
+function rtPhotoPng(_gu) {
+var _gv = new File(_gu).fsName, _gw = new File(_gv + ".png"), _gx = [_gv, _gv + ".png", _gu], _gy, _gz, _h0, _h1, _h2; if (_gw.exists) _gw.remove(); app.enableQE();
+for (_gy = 0; _gy < _gx.length; _gy++) {
+try { var _h3 = qe.project.getActiveSequence(); _h3.exportFramePNG(_h3.CTI.timecode, _gx[_gy]); } catch (_h4) { if (_gy === _gx.length - 1) throw _h4; }
+for (_gz = 0; _gz < 8; _gz++) {
+if (_gw.exists && _gw.length > 0) return;
+_h1 = [_gv, _gv + ".png.png"]; for (_h0 = 0; _h0 < 2; _h0++) { _h2 = new File(_h1[_h0]); if (_h2.exists && _h2.length > 0 && _h2.rename(_gw.name)) return; }
+$.sleep(60);
+}
+}
+throw new Error("Premiere n'a pas écrit l'image dans " + _gw.parent.fsName);
+}
+function rtImages(_h5) {
+var _h6 = app.project.activeSequence, _h7 = null, _h8 = [];
+function _h9() { for (var _hi = 0; _hi < _h8.length; _hi++) _h8[_hi].disabled = false; if (_h7 !== null) _h6.setPlayerPosition(String(_h7)); }
 try {
-var _gz = eval("(" + rtInfo() + ")"); if (_gz.err) return "ERR:" + _gz.err; if (!_gz.coupe) { if (_gz.sousPiste < 0) return "ERR:pas de plan"; _gz.coupe = _gz.pos; }
-for (var _h0 = 0; _h0 < _gv.videoTracks.numTracks; _h0++) for (var _h1 = 0; _h1 < _gv.videoTracks[_h0].clips.numItems; _h1++) { var _h2 = _gv.videoTracks[_h0].clips[_h1]; if (rtEstRed(_h2) && !_h2.disabled && Math.abs(Number(_h2.start.ticks) - Number(_gz.coupe)) < RT_TICKS * 20) { _h2.disabled = true; _gx.push(_h2); } }
-app.enableQE(); _gw = _gv.getPlayerPosition().ticks;
-var _h3 = Number(_gv.timebase), _h4 = Number(_gz.coupe), _h5 = qe.project.getActiveSequence();
-var _h6 = [_h4 - _h3 * Math.max(1, Math.min(Math.round(_gz.fps * .28), _gz.avant - 1)), _h4 + _h3 * Math.max(0, Math.min(Math.round(_gz.fps * .8), _gz.apres - 2))];
-if (_gz.avant < 1) _h6[0] = _h6[1];
-for (var _h7 = 0; _h7 < 2; _h7++) { _gv.setPlayerPosition(String(Math.round(_h6[_h7]))); _h5.exportFramePNG(_h5.CTI.timecode, _gu + "/red-apercu-" + (_h7 ? "b" : "a")); }
-_gy();
+var _ha = eval("(" + rtInfo() + ")"); if (_ha.err) return "ERR:" + _ha.err; if (!_ha.coupe) { if (_ha.sousPiste < 0) return "ERR:pas de plan"; _ha.coupe = _ha.pos; }
+for (var _hb = 0; _hb < _h6.videoTracks.numTracks; _hb++) for (var _hc = 0; _hc < _h6.videoTracks[_hb].clips.numItems; _hc++) { var _hd = _h6.videoTracks[_hb].clips[_hc]; if (rtEstRed(_hd) && !_hd.disabled && Math.abs(Number(_hd.start.ticks) - Number(_ha.coupe)) < RT_TICKS * 20) { _hd.disabled = true; _h8.push(_hd); } }
+app.enableQE(); _h7 = _h6.getPlayerPosition().ticks;
+var _he = Number(_h6.timebase), _hf = Number(_ha.coupe);
+var _hg = [_hf - _he * Math.max(1, Math.min(Math.round(_ha.fps * .28), _ha.avant - 1)), _hf + _he * Math.max(0, Math.min(Math.round(_ha.fps * .8), _ha.apres - 2))];
+if (_ha.avant < 1) _hg[0] = _hg[1];
+for (var _hh = 0; _hh < 2; _hh++) { _h6.setPlayerPosition(String(Math.round(_hg[_hh]))); rtPhotoPng(_h5 + "/red-apercu-" + (_hh ? "b" : "a")); }
+_h9();
 return "OK";
-} catch (_h9) { _gy(); return "ERR:" + _h9.toString(); }
+} catch (_hj) { _h9(); return "ERR:" + _hj.toString(); }
 }
 var CO_NOM = "COLORI RED", CO_LUM = "AE.ADBE Lumetri", CO_CDL = "AE.ADBE AEASCCDL";
 var CO_MARQUE = 37;
-function coEstStyle(_ha) { return _ha.name.indexOf(CO_NOM) === 0 && rtAdj(_ha); }
-function coNotre(_hb) {
-for (var _hc = 0; _hc < _hb.components.numItems; _hc++) { var _hd = _hb.components[_hc]; if (_hd.matchName !== CO_LUM) continue; try { if (Math.abs(Number(_hd.properties[113].getValue()) - CO_MARQUE) < 0.01) return _hd; } catch (_he) {} }
+function coEstStyle(_hk) { return _hk.name.indexOf(CO_NOM) === 0 && rtAdj(_hk); }
+function coNotre(_hl) {
+for (var _hm = 0; _hm < _hl.components.numItems; _hm++) { var _hn = _hl.components[_hm]; if (_hn.matchName !== CO_LUM) continue; try { if (Math.abs(Number(_hn.properties[113].getValue()) - CO_MARQUE) < 0.01) return _hn; } catch (_ho) {} }
 return null;
 }
-function coPlan(_hf, _hg) { var _hh = app.project.activeSequence.videoTracks[_hf]; if (!_hh) return null; for (var _hi = 0; _hi < _hh.clips.numItems; _hi++) if (String(_hh.clips[_hi].start.ticks) === String(_hg)) return _hh.clips[_hi]; return null; }
-function coQe(_hj, _hk) { app.enableQE(); var _hl = qe.project.getActiveSequence().getVideoTrackAt(_hj); for (var _hm = 0; _hm < _hl.numItems; _hm++) { var _hn = _hl.getItemAt(_hm); if (_hn && _hn.type === "Clip" && String(_hn.start.ticks) === String(_hk)) return _hn; } return null; }
-function coEffet(_ho) { app.enableQE(); var _hp = qe.project.getVideoEffectList(), _hq, _hr; for (_hr = 0; _hr < _ho.length; _hr++) for (_hq = 0; _hq < _hp.length; _hq++) if ((typeof _hp[_hq] === "string" ? _hp[_hq] : _hp[_hq].name) === _ho[_hr]) return _ho[_hr]; return null; }
-function coFilme(_hs) {
-if (rtAdj(_hs) || rtOff(_hs) || rtEstRed(_hs)) return false;
-try { var _ht = _hs.projectItem; if (!_ht) return false; return _ht.isSequence() || _ht.getMediaPath() !== ""; } catch (_hu) { return false; }
+function coPlan(_hp, _hq) { var _hr = app.project.activeSequence.videoTracks[_hp]; if (!_hr) return null; for (var _hs = 0; _hs < _hr.clips.numItems; _hs++) if (String(_hr.clips[_hs].start.ticks) === String(_hq)) return _hr.clips[_hs]; return null; }
+function coQe(_ht, _hu) { app.enableQE(); var _hv = qe.project.getActiveSequence().getVideoTrackAt(_ht); for (var _hw = 0; _hw < _hv.numItems; _hw++) { var _hx = _hv.getItemAt(_hw); if (_hx && _hx.type === "Clip" && String(_hx.start.ticks) === String(_hu)) return _hx; } return null; }
+function coEffet(_hy) { app.enableQE(); var _hz = qe.project.getVideoEffectList(), _i0, _i1; for (_i1 = 0; _i1 < _hy.length; _i1++) for (_i0 = 0; _i0 < _hz.length; _i0++) if ((typeof _hz[_i0] === "string" ? _hz[_i0] : _hz[_i0].name) === _hy[_i1]) return _hy[_i1]; return null; }
+function coFilme(_i2) {
+if (rtAdj(_i2) || rtOff(_i2) || rtEstRed(_i2)) return false;
+try { var _i3 = _i2.projectItem; if (!_i3) return false; return _i3.isSequence() || _i3.getMediaPath() !== ""; } catch (_i4) { return false; }
 }
-function coListe(_hv) {
+function coListe(_i5) {
 try {
-var _hw = app.project.activeSequence; if (!_hw) return rtJson({ err: "Ouvre une séquence d'abord." });
-var _hx = [], _hy, _hz, _i0 = 0, _i1 = null;
-for (_hy = 0; _hy < _hw.videoTracks.numTracks; _hy++) {
-var _i2 = _hw.videoTracks[_hy];
-for (_hz = 0; _hz < _i2.clips.numItems; _hz++) {
-var _i3 = _i2.clips[_hz]; if (coEstStyle(_i3)) { _i1 = _i3.name; continue; }
-if (!coFilme(_i3)) continue; if (Number(_i3.end.ticks) > _i0) _i0 = Number(_i3.end.ticks);
-if (_i2.isMuted() || _i2.isLocked() || (_hv && !_i3.isSelected())) continue;
-_hx.push({ p: _hy, s: String(_i3.start.ticks), e: String(_i3.end.ticks), nom: _i3.name, m: _i3.projectItem.nodeId, fait: coNotre(_i3) ? true : false });
+var _i6 = app.project.activeSequence; if (!_i6) return rtJson({ err: "Ouvre une séquence d'abord." });
+var _i7 = [], _i8, _i9, _ia = 0, _ib = null;
+for (_i8 = 0; _i8 < _i6.videoTracks.numTracks; _i8++) {
+var _ic = _i6.videoTracks[_i8];
+for (_i9 = 0; _i9 < _ic.clips.numItems; _i9++) {
+var _id = _ic.clips[_i9]; if (coEstStyle(_id)) { _ib = _id.name; continue; }
+if (!coFilme(_id)) continue; if (Number(_id.end.ticks) > _ia) _ia = Number(_id.end.ticks);
+if (_ic.isMuted() || _ic.isLocked() || (_i5 && !_id.isSelected())) continue;
+_i7.push({ p: _i8, s: String(_id.start.ticks), e: String(_id.end.ticks), nom: _id.name, m: _id.projectItem.nodeId, fait: coNotre(_id) ? true : false });
 }
 }
-_hx.sort(function (_i4, _i5) { return Number(_i4.s) - Number(_i5.s) || _i4.p - _i5.p; });
-return rtJson({ id: _hw.sequenceID, nom: _hw.name, w: Number(_hw.frameSizeHorizontal), h: Number(_hw.frameSizeVertical), pos: String(_hw.getPlayerPosition().ticks), fin: String(_i0), style: _i1, modele: rtModele(_hw) ? true : false, plans: _hx });
-} catch (_i6) { return rtJson({ err: _i6.toString() + " (ligne " + _i6.line + ")" }); }
+_i7.sort(function (_ie, _if) { return Number(_ie.s) - Number(_if.s) || _ie.p - _if.p; });
+return rtJson({ id: _i6.sequenceID, nom: _i6.name, w: Number(_i6.frameSizeHorizontal), h: Number(_i6.frameSizeVertical), pos: String(_i6.getPlayerPosition().ticks), fin: String(_ia), style: _ib, modele: rtModele(_i6) ? true : false, plans: _i7 });
+} catch (_ig) { return rtJson({ err: _ig.toString() + " (ligne " + _ig.line + ")" }); }
 }
-function coEcrit(_i7, _i8, _i9, _ia) {
-var _ib = coNotre(_i7), _ic;
-if (!_ib) {
-var _id = _i7.components.numItems, _ie = coEffet(["Couleur Lumetri", "Lumetri Color"]), _if = coQe(_i8, _i9);
-if (!_ie || !_if) return "ERR:Effet Couleur Lumetri introuvable.";
-_if.addVideoEffect(qe.project.getVideoEffectByName(_ie));
-if (_i7.components.numItems !== _id + 1 || _i7.components[2].matchName !== CO_LUM) return "ERR:Effet non posé.";
-_ib = _i7.components[2]; _ib.properties[113].setValue(CO_MARQUE, false);
-if (!coNotre(_i7)) return "ERR:Effet non reconnu.";
+function coEcrit(_ih, _ii, _ij, _ik) {
+var _il = coNotre(_ih), _im;
+if (!_il) {
+var _in = _ih.components.numItems, _io = coEffet(["Couleur Lumetri", "Lumetri Color"]), _ip = coQe(_ii, _ij);
+if (!_io || !_ip) return "ERR:Effet Couleur Lumetri introuvable.";
+_ip.addVideoEffect(qe.project.getVideoEffectByName(_io));
+if (_ih.components.numItems !== _in + 1 || _ih.components[2].matchName !== CO_LUM) return "ERR:Effet non posé.";
+_il = _ih.components[2]; _il.properties[113].setValue(CO_MARQUE, false);
+if (!coNotre(_ih)) return "ERR:Effet non reconnu.";
 }
-for (_ic = 0; _ic < _ia.length; _ic++) _ib.properties[_ia[_ic][0]].setValue(_ia[_ic][1], false);
+for (_im = 0; _im < _ik.length; _im++) _il.properties[_ik[_im][0]].setValue(_ik[_im][1], false);
 return "OK";
 }
-function coRegle(_ig, _ih, _ii, _ij) {
-try { var _ik = app.project.activeSequence; if (!_ik || _ik.sequenceID !== _ig) return "ERR:La séquence a changé."; var _il = coPlan(_ih, _ii); if (!_il) return "ERR:Plan introuvable."; return coEcrit(_il, _ih, _ii, _ij); } catch (_im) { return "ERR:" + _im.toString(); }
+function coRegle(_iq, _ir, _is, _it) {
+try { var _iu = app.project.activeSequence; if (!_iu || _iu.sequenceID !== _iq) return "ERR:La séquence a changé."; var _iv = coPlan(_ir, _is); if (!_iv) return "ERR:Plan introuvable."; return coEcrit(_iv, _ir, _is, _it); } catch (_iw) { return "ERR:" + _iw.toString(); }
 }
-function coRendu(_in, _io, _ip, _iq, _ir) {
-var _is = app.project.activeSequence, _it = [], _iu = "OK";
+function coRendu(_ix, _iy, _iz, _j0, _j1) {
+var _j2 = app.project.activeSequence, _j3 = [], _j4 = "OK";
 try {
-if (!_is || _is.sequenceID !== _in) return "ERR:La séquence a changé."; var _iv = coPlan(_io, _ip); if (!_iv) return "ERR:Plan introuvable.";
-if (_iq) { _iu = coEcrit(_iv, _io, _ip, _iq); if (_iu !== "OK") return _iu; }
-var _iw = Number(_is.timebase), _ix = Number(_iv.start.ticks) + Math.floor((Number(_iv.end.ticks) - Number(_iv.start.ticks)) / _iw / 2) * _iw;
-for (var _iy = _io + 1; _iy < _is.videoTracks.numTracks; _iy++) for (var _iz = 0; _iz < _is.videoTracks[_iy].clips.numItems; _iz++) { var _j0 = _is.videoTracks[_iy].clips[_iz]; if (Number(_j0.start.ticks) <= _ix && Number(_j0.end.ticks) > _ix && !rtOff(_j0)) { _j0.disabled = true; _it.push(_j0); } }
-app.enableQE(); _is.setPlayerPosition(String(_ix)); var _j1 = qe.project.getActiveSequence(); _j1.exportFramePNG(_j1.CTI.timecode, _ir);
-} catch (_j3) { _iu = "ERR:" + _j3.toString(); }
-for (var _j2 = 0; _j2 < _it.length; _j2++) try { _it[_j2].disabled = false; } catch (_j4) {}
-return _iu;
+if (!_j2 || _j2.sequenceID !== _ix) return "ERR:La séquence a changé."; var _j5 = coPlan(_iy, _iz); if (!_j5) return "ERR:Plan introuvable.";
+if (_j0) { _j4 = coEcrit(_j5, _iy, _iz, _j0); if (_j4 !== "OK") return _j4; }
+var _j6 = Number(_j2.timebase), _j7 = Number(_j5.start.ticks) + Math.floor((Number(_j5.end.ticks) - Number(_j5.start.ticks)) / _j6 / 2) * _j6;
+for (var _j8 = _iy + 1; _j8 < _j2.videoTracks.numTracks; _j8++) for (var _j9 = 0; _j9 < _j2.videoTracks[_j8].clips.numItems; _j9++) { var _ja = _j2.videoTracks[_j8].clips[_j9]; if (Number(_ja.start.ticks) <= _j7 && Number(_ja.end.ticks) > _j7 && !rtOff(_ja)) { _ja.disabled = true; _j3.push(_ja); } }
+app.enableQE(); _j2.setPlayerPosition(String(_j7)); rtPhotoPng(_j1);
+} catch (_jc) { _j4 = "ERR:" + _jc.toString(); }
+for (var _jb = 0; _jb < _j3.length; _jb++) try { _j3[_jb].disabled = false; } catch (_jd) {}
+return _j4;
 }
-function coImage(_j5) {
-var _j6 = app.project.activeSequence, _j7 = [], _j8 = "OK", _j9, _ja; if (!_j6) return "ERR:Ouvre une séquence d'abord.";
+function coImage(_je) {
+var _jf = app.project.activeSequence, _jg = [], _jh = "OK", _ji, _jj; if (!_jf) return "ERR:Ouvre une séquence d'abord.";
 try {
-for (_j9 = 0; _j9 < _j6.videoTracks.numTracks; _j9++) for (_ja = 0; _ja < _j6.videoTracks[_j9].clips.numItems; _ja++) { var _jb = _j6.videoTracks[_j9].clips[_ja]; if (coEstStyle(_jb) && !rtOff(_jb)) { _jb.disabled = true; _j7.push(_jb); } }
-app.enableQE(); var _jc = qe.project.getActiveSequence(); _jc.exportFramePNG(_jc.CTI.timecode, _j5);
-} catch (_jd) { _j8 = "ERR:" + _jd.toString(); }
-for (_ja = 0; _ja < _j7.length; _ja++) try { _j7[_ja].disabled = false; } catch (_je) {}
-return _j8;
+for (_ji = 0; _ji < _jf.videoTracks.numTracks; _ji++) for (_jj = 0; _jj < _jf.videoTracks[_ji].clips.numItems; _jj++) { var _jk = _jf.videoTracks[_ji].clips[_jj]; if (coEstStyle(_jk) && !rtOff(_jk)) { _jk.disabled = true; _jg.push(_jk); } }
+rtPhotoPng(_je);
+} catch (_jl) { _jh = "ERR:" + _jl.toString(); }
+for (_jj = 0; _jj < _jg.length; _jj++) try { _jg[_jj].disabled = false; } catch (_jm) {}
+return _jh;
 }
-function coVa(_jf) { try { app.project.activeSequence.setPlayerPosition(String(_jf)); return "OK"; } catch (_jg) { return "ERR:" + _jg.toString(); } }
-function coEnleve(_jh) {
+function coVa(_jn) { try { app.project.activeSequence.setPlayerPosition(String(_jn)); return "OK"; } catch (_jo) { return "ERR:" + _jo.toString(); } }
+function coEnleve(_jp) {
 try {
-var _ji = app.project.activeSequence, _jj = 0, _jk = 0, _jl, _jm, _jn; if (!_ji) return "ERR:Ouvre une séquence d'abord.";
-for (_jl = 0; _jl < _ji.videoTracks.numTracks; _jl++) for (_jm = 0; _jm < _ji.videoTracks[_jl].clips.numItems; _jm++) {
-var _jo = _ji.videoTracks[_jl].clips[_jm], _jp; if (rtAdj(_jo) || (_jh && !_jo.isSelected())) continue; _jp = coNotre(_jo); if (!_jp) continue;
-var _jq = -1; for (_jn = 0; _jn < _jo.components.numItems; _jn++) if (_jo.components[_jn].matchName === CO_LUM) { _jq++; var _jr = _jo.components[_jn]; if (Math.abs(Number(_jr.properties[113].getValue()) - CO_MARQUE) < 0.01) break; }
-var _js = coQe(_jl, _jo.start.ticks), _jt = -1, _ju = _jo.components.numItems;
-for (_jn = 0; _js && _jn < _js.numComponents; _jn++) { var _jv = _js.getComponentAt(_jn); if (_jv && /Lumetri/.test(String(_jv.name))) { _jt++; if (_jt === _jq) { try { _jv.remove(); } catch (_jx) {} break; } } }
-if (_jo.components.numItems < _ju && !coNotre(_jo)) { _jj++; continue; }
-_jp = coNotre(_jo); if (_jp) { var _jw = [14, 15, 19, 20, 21, 22, 24]; for (_jn = 0; _jn < _jw.length; _jn++) _jp.properties[_jw[_jn]].setValue(0, false); _jk++; }
+var _jq = app.project.activeSequence, _jr = 0, _js = 0, _jt, _ju, _jv; if (!_jq) return "ERR:Ouvre une séquence d'abord.";
+for (_jt = 0; _jt < _jq.videoTracks.numTracks; _jt++) for (_ju = 0; _ju < _jq.videoTracks[_jt].clips.numItems; _ju++) {
+var _jw = _jq.videoTracks[_jt].clips[_ju], _jx; if (rtAdj(_jw) || (_jp && !_jw.isSelected())) continue; _jx = coNotre(_jw); if (!_jx) continue;
+var _jy = -1; for (_jv = 0; _jv < _jw.components.numItems; _jv++) if (_jw.components[_jv].matchName === CO_LUM) { _jy++; var _jz = _jw.components[_jv]; if (Math.abs(Number(_jz.properties[113].getValue()) - CO_MARQUE) < 0.01) break; }
+var _k0 = coQe(_jt, _jw.start.ticks), _k1 = -1, _k2 = _jw.components.numItems;
+for (_jv = 0; _k0 && _jv < _k0.numComponents; _jv++) { var _k3 = _k0.getComponentAt(_jv); if (_k3 && /Lumetri/.test(String(_k3.name))) { _k1++; if (_k1 === _jy) { try { _k3.remove(); } catch (_k5) {} break; } } }
+if (_jw.components.numItems < _k2 && !coNotre(_jw)) { _jr++; continue; }
+_jx = coNotre(_jw); if (_jx) { var _k4 = [14, 15, 19, 20, 21, 22, 24]; for (_jv = 0; _jv < _k4.length; _jv++) _jx.properties[_k4[_jv]].setValue(0, false); _js++; }
 }
-return "OK:" + _jj + "/" + _jk;
-} catch (_jy) { return "ERR:" + _jy.toString() + " (ligne " + _jy.line + ")"; }
+return "OK:" + _jr + "/" + _js;
+} catch (_k6) { return "ERR:" + _k6.toString() + " (ligne " + _k6.line + ")"; }
 }
-function coVoir(_jz) {
-try { var _k0 = app.project.activeSequence, _k1 = 0; for (var _k2 = 0; _k2 < _k0.videoTracks.numTracks; _k2++) for (var _k3 = 0; _k3 < _k0.videoTracks[_k2].clips.numItems; _k3++) { var _k4 = _k0.videoTracks[_k2].clips[_k3]; if (coEstStyle(_k4)) { _k4.disabled = !_jz; _k1++; } } return "OK:" + _k1; } catch (_k5) { return "ERR:" + _k5.toString(); }
+function coVoir(_k7) {
+try { var _k8 = app.project.activeSequence, _k9 = 0; for (var _ka = 0; _ka < _k8.videoTracks.numTracks; _ka++) for (var _kb = 0; _kb < _k8.videoTracks[_ka].clips.numItems; _kb++) { var _kc = _k8.videoTracks[_ka].clips[_kb]; if (coEstStyle(_kc)) { _kc.disabled = !_k7; _k9++; } } return "OK:" + _k9; } catch (_kd) { return "ERR:" + _kd.toString(); }
 }
-function coTrouveStyle(_k6) { for (var _k7 = _k6.videoTracks.numTracks - 1; _k7 >= 0; _k7--) for (var _k8 = 0; _k8 < _k6.videoTracks[_k7].clips.numItems; _k8++) if (coEstStyle(_k6.videoTracks[_k7].clips[_k8])) return { c: _k6.videoTracks[_k7].clips[_k8], p: _k7 }; return null; }
-function coStyleEnleve() { try { var _k9 = app.project.activeSequence, _ka = 0, _kb; while (_ka < 20 && (_kb = coTrouveStyle(_k9))) { _kb.c.remove(false, false); _ka++; } return "OK:" + _ka; } catch (_kc) { return "ERR:" + _kc.toString(); } }
-function coStyle(_kd) {
-var _ke = null;
+function coTrouveStyle(_ke) { for (var _kf = _ke.videoTracks.numTracks - 1; _kf >= 0; _kf--) for (var _kg = 0; _kg < _ke.videoTracks[_kf].clips.numItems; _kg++) if (coEstStyle(_ke.videoTracks[_kf].clips[_kg])) return { c: _ke.videoTracks[_kf].clips[_kg], p: _kf }; return null; }
+function coStyleEnleve() { try { var _kh = app.project.activeSequence, _ki = 0, _kj; while (_ki < 20 && (_kj = coTrouveStyle(_kh))) { _kj.c.remove(false, false); _ki++; } return "OK:" + _ki; } catch (_kk) { return "ERR:" + _kk.toString(); } }
+function coTrouveFx(_kl, _km) {
+for (var _kn = 0; _kn < _kl.components.numItems; _kn++) { var _ko = _kl.components[_kn]; if (_ko.matchName !== _km.m) continue; if (!_km.sel || Math.abs(Number(_ko.properties[_km.sel[0]].getValue()) - _km.sel[1]) < 1) return { k: _ko, i: _kn }; }
+return null;
+}
+function coPoseFx(_kp, _kq, _kr) {
+var _ks = _kp.components.numItems, _kt = coQe(_kq, _kp.start.ticks); if (!_kt) return null; _kt.addVideoEffect(qe.project.getVideoEffectByName(_kr)); return _kp.components.numItems === _ks + 1 ? _kp.components[2] : null;
+}
+function coRegleFx(_ku, _kv) { var _kw; if (_kv.coul) _ku.properties[_kv.coul[0]].setColorValue(255, _kv.coul[1], _kv.coul[2], _kv.coul[3], false); for (_kw = 0; _kw < _kv.v.length; _kw++) _ku.properties[_kv.v[_kw][0]].setValue(_kv.v[_kw][1], false); }
+function coStyle(_kx) {
+var _ky = null, _kz = null;
 try {
-var _kf = app.project.activeSequence, _kg, _kh, _ki, _kj; if (!_kf || _kf.sequenceID !== _kd.id) return "ERR:La séquence a changé.";
-_kg = Number(_kf.timebase); var _kk = coTrouveStyle(_kf), _kl = _kk ? _kk.c : null;
-if (!_kl) {
-var _km = rtModele(_kf), _kn = [coEffet(["ASC CDL"]), coEffet(["Couleur Lumetri", "Lumetri Color"])], _ko = Number(_kd.fin), _kp = -1, _kq = -1;
-if (!_km) return "ERR:Calque modèle absent."; if (!_kn[0] || !_kn[1]) return "ERR:Effet couleur introuvable dans ce Premiere."; if (!(_ko > 0)) return "ERR:La séquence est vide.";
-for (_kj = 0; _kj < _kf.videoTracks.numTracks; _kj++) if (_kf.videoTracks[_kj].clips.numItems) _kq = _kj;
-for (_kj = _kq + 1; _kj < _kf.videoTracks.numTracks && _kp < 0; _kj++) if (!_kf.videoTracks[_kj].isLocked() && !_kf.videoTracks[_kj].isMuted()) _kp = _kj;
-if (_kp < 0) { var _kr = _kf.videoTracks.numTracks; app.enableQE(); qe.project.getActiveSequence().addTracks(1, _kr, 0); if (_kf.videoTracks.numTracks <= _kr) return "ERR:Ajoute une piste vidéo en haut."; _kp = _kr; }
-_km.setInPoint(0, 4); _km.setOutPoint(_ko / RT_TICKS, 4); _kf.videoTracks[_kp].overwriteClip(_km, rtT(0));
-_kl = _kf.videoTracks[_kp].clips[0]; if (!_kl) return "ERR:Calque non posé."; _ke = _kl;
-if (Math.abs(Number(_kl.end.ticks) - _ko) > _kg / 2) _kl.end = rtT(_ko);
-_kl.name = CO_NOM; var _ks = coQe(_kp, _kl.start.ticks); if (!_ks) { _kl.remove(false, false); return "ERR:Calque introuvable."; }
-_ks.addVideoEffect(qe.project.getVideoEffectByName(_kn[0])); _ks.addVideoEffect(qe.project.getVideoEffectByName(_kn[1]));
+var _l0 = app.project.activeSequence, _l1, _l2, _l3, _l4; if (!_l0 || _l0.sequenceID !== _kx.id) return "ERR:La séquence a changé.";
+_l1 = Number(_l0.timebase); var _l5 = coTrouveStyle(_l0), _l6 = _l5 ? _l5.c : null, _l7 = _kx.fx || [], _l8 = _l5 ? _l5.p : -1, _l9 = 0, _la = Number(_kx.fin), _lb = [], _lc, _ld;
+if (_l6) {
+var _le = 1e9, _lf = false;
+for (_l2 = 0; _l2 < _l7.length; _l2++) { _ld = coTrouveFx(_l6, _l7[_l2]); if (_ld) { if (_ld.i > _le) _lf = true; _le = _ld.i; } }
+for (_l2 = 0; _l2 < _l7.length; _l2++) if (_l7[_l2].on && !coTrouveFx(_l6, _l7[_l2])) { if (_l7[_l2].avant) _lf = true; for (_l3 = _l2 + 1; _l3 < _l7.length; _l3++) if (coTrouveFx(_l6, _l7[_l3])) _lf = true; }
+if (_lf) { _kz = { d: Number(_l6.start.ticks), f: Number(_l6.end.ticks) }; if (_l0.videoTracks[_l8].isLocked()) return "ERR:La piste du style est verrouillée."; }
 }
-var _kt = null, _ku = null; for (_ki = 0; _ki < _kl.components.numItems; _ki++) { if (_kl.components[_ki].matchName === CO_CDL) _kt = _kl.components[_ki]; if (_kl.components[_ki].matchName === CO_LUM) _ku = _kl.components[_ki]; }
-if (!_kt || !_ku) { if (_ke) _ke.remove(false, false); return "ERR:Effets du style introuvables."; }
-for (_kh = 0; _kh < _kd.cdl.length; _kh++) _kt.properties[_kh].setValue(_kd.cdl[_kh], false);
-for (_kh = 0; _kh < _kd.lum.length; _kh++) _ku.properties[_kd.lum[_kh][0]].setValue(_kd.lum[_kh][1], false);
-_kl.components[0].properties[0].setValue(_kd.force, true); _kl.name = _kd.nom; if (rtOff(_kl)) _kl.disabled = false;
-return "OK:" + Math.round(Number(_kl.end.ticks) / _kg) + "/" + Math.round(Number(_kd.fin) / _kg);
-} catch (_kv) { try { if (_ke) _ke.remove(false, false); } catch (_kw) {} return "ERR:" + _kv.toString() + " (ligne " + _kv.line + ")"; }
+if (!_l6 || _kz) {
+var _lg = rtModele(_l0), _lh = [coEffet(["ASC CDL"]), coEffet(["Couleur Lumetri", "Lumetri Color"])], _li = -1;
+if (!_lg) return "ERR:Calque modèle absent."; if (!_lh[0] || !_lh[1]) return "ERR:Effet couleur introuvable dans ce Premiere."; if (!(_la > 0)) return "ERR:La séquence est vide.";
+if (_kz) { _l9 = _kz.d; _la = _kz.f; _l6.remove(false, false); }
+else {
+for (_l4 = 0; _l4 < _l0.videoTracks.numTracks; _l4++) if (_l0.videoTracks[_l4].clips.numItems) _li = _l4;
+for (_l4 = _li + 1; _l4 < _l0.videoTracks.numTracks && _l8 < 0; _l4++) if (!_l0.videoTracks[_l4].isLocked() && !_l0.videoTracks[_l4].isMuted()) _l8 = _l4;
+if (_l8 < 0) { var _lj = _l0.videoTracks.numTracks; app.enableQE(); qe.project.getActiveSequence().addTracks(1, _lj, 0); if (_l0.videoTracks.numTracks <= _lj) return "ERR:Ajoute une piste vidéo en haut."; _l8 = _lj; }
+}
+_lg.setInPoint(0, 4); _lg.setOutPoint((_la - _l9) / RT_TICKS, 4); _l0.videoTracks[_l8].overwriteClip(_lg, rtT(_l9)); _l6 = null;
+for (_l2 = 0; _l2 < _l0.videoTracks[_l8].clips.numItems; _l2++) if (Math.abs(Number(_l0.videoTracks[_l8].clips[_l2].start.ticks) - _l9) < _l1 / 2) _l6 = _l0.videoTracks[_l8].clips[_l2];
+if (!_l6) return "ERR:Calque non posé."; _ky = _l6;
+if (Math.abs(Number(_l6.end.ticks) - _la) > _l1 / 2) _l6.end = rtT(_la);
+_l6.name = CO_NOM;
+for (_l2 = 0; _l2 < _l7.length; _l2++) if (_l7[_l2].avant && _l7[_l2].on) { _lc = coEffet(_l7[_l2].noms); if (_lc) coPoseFx(_l6, _l8, _lc); }
+if (!coPoseFx(_l6, _l8, _lh[0]) || !coPoseFx(_l6, _l8, _lh[1])) { _l6.remove(false, false); return "ERR:Effets du style non posés."; }
+}
+var _lk = null, _ll = null; for (_l3 = 0; _l3 < _l6.components.numItems; _l3++) { if (_l6.components[_l3].matchName === CO_CDL) _lk = _l6.components[_l3]; if (_l6.components[_l3].matchName === CO_LUM) _ll = _l6.components[_l3]; }
+if (!_lk || !_ll) { if (_ky) _ky.remove(false, false); return "ERR:Effets du style introuvables."; }
+for (_l2 = 0; _l2 < _kx.cdl.length; _l2++) _lk.properties[_l2].setValue(_kx.cdl[_l2], false);
+for (_l2 = 0; _l2 < _kx.lum.length; _l2++) _ll.properties[_kx.lum[_l2][0]].setValue(_kx.lum[_l2][1], false);
+for (_l2 = 0; _l2 < _l7.length; _l2++) {
+_ld = coTrouveFx(_l6, _l7[_l2]); if (!_ld && !_l7[_l2].on) continue;
+if (!_ld) { _lc = coEffet(_l7[_l2].noms); _l3 = _lc ? coPoseFx(_l6, _l8, _lc) : null; if (!_l3) { _lb.push(_l7[_l2].k); continue; } } else _l3 = _ld.k;
+coRegleFx(_l3, _l7[_l2]);
+}
+_l6.components[0].properties[0].setValue(_kx.force, true); _l6.name = _kx.nom; if (rtOff(_l6)) _l6.disabled = false;
+return "OK:" + Math.round(Number(_l6.end.ticks) / _l1) + "/" + Math.round(Number(_kx.fin) / _l1) + "/" + _lb.join(",");
+} catch (_lm) { try { if (_ky) _ky.remove(false, false); } catch (_ln) {} return "ERR:" + _lm.toString() + " (ligne " + _lm.line + ")"; }
 }

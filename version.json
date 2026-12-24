@@ -1,12 +1,12 @@
 {
- "version": "2026.12.24.8",
- "note": "Nouvel onglet Colori : équilibrage automatique des plans et 10 styles.",
+ "version": "2026.12.24.9",
+ "note": "Finitions Colori (peau, relief, halo, glow, grain) et aperçu corrigé sur PC.",
  "fichiers": {
-  "host.jsx": "da45e85a8071c129a1b9f3554c3bd2b5c736a9a9b58e322101f309b7e820e8af",
-  "index.html": "0e677562487500bb21b1611c08ff3b7fa813aad194d33a231fee30bdfd72565d",
-  "transitions.js": "049c552fc4de6d1cef71aa1d33df1ac23c16eca1339b31c8818c2b06e36f0ee9",
-  "apercu.js": "2beb8d2b5ea8cb3595c82685f6c95e776248ee0e00e1f20266882e8e3fe56f46",
-  "colori.js": "be2bb0a11fe2a7e179602ddb288d49c80c8e6cf52c7be4b40036ea2605b7e0d6",
+  "host.jsx": "f9a72eb9a83fe180c263dfee66ecad194f75f8338895e8061ddc1238ae14d7d0",
+  "index.html": "c89402081ecd12a2919f115a5cea90bbb3f672768dff627b8ba8473464010998",
+  "transitions.js": "dbe4b253e94d57eeba72b1ce9bf6a49dd880fbf65783139f238d3b283ed9727d",
+  "apercu.js": "091dcb917d16b603fa378c542082341b59eb9074bc20c9b144815ed06b301f54",
+  "colori.js": "4e3152f23e8e32d8ba133306736fb62ff1accccd8b53ed640700dd059ec9237c",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36"
  }
 }
