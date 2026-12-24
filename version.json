@@ -1,12 +1,12 @@
 {
- "version": "2026.12.24.10",
- "note": "Finitions Colori (peau, relief, halo, glow, grain) et aperçu corrigé sur PC.",
+ "version": "2026.12.24.11",
+ "note": "Repère de coupe sur les transitions, boutons Poser ici et Sur les plans choisis.",
  "fichiers": {
-  "host.jsx": "f9a72eb9a83fe180c263dfee66ecad194f75f8338895e8061ddc1238ae14d7d0",
-  "index.html": "3e111508a341ea2898ead72b291f17780a58bf363458bc8c60994297558be411",
-  "transitions.js": "c44c910197f4cdc5453b6f3b9579753ba24b9d749d528865865707f6d5b8852d",
-  "apercu.js": "1c35e2cd8c7f60c07514418d1bcd09e26bd4e4c9b8443d88fcdfe7a55a945ad6",
-  "colori.js": "d17d4299069553ba071606175ded4d3a05a13c47860a0c10572bdc12a60b404e",
+  "host.jsx": "4e1c9f21c9a1756a0e0ded4ed94e3df1ee867e7971b1e655ffc34853924bb67f",
+  "index.html": "1052022cc20dc28f5d012361769a67d4f4aeef3464284ffe73e6d6e4e079c63d",
+  "transitions.js": "7ccd358e334342ff66035666ee4baa8f196a34e6b7b26fc9fad394b11e5fc641",
+  "apercu.js": "11e0558bfabca5936497cf21097c0cb14893df466aa315d97a74123b47cf0dad",
+  "colori.js": "3161fab654fd0214195ceedab4a6da159042103d3b53c723acf278890ca34dfb",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36"
  }
 }
