@@ -1,12 +1,12 @@
 {
- "version": "2026.12.24.16",
- "note": "Transitions : un nouvel effet se pose au-dessus de l'autre. Il ne remplace que le calque sélectionné.",
+ "version": "2026.12.24.17",
+ "note": "5 nouvelles transitions : Flash Spectre (couleur au choix), Fouet Flash haut et bas, Mise au Point, Lumière qui Saute.",
  "fichiers": {
   "host.jsx": "e72f822b1e49653a7a003a0e563f5009f58e45094b6b6708af79825a0e66cfe2",
-  "index.html": "f470be8dedc0f6e354ddcc1495e8f87de8e756b5032e480e1f6d94aec917c94e",
-  "transitions.js": "ad505d7da50f94c1af56f8ff44982caf7e071129e76b401614ee84c7f8e096b4",
-  "apercu.js": "8cfce1d1e4825bd85cefc55299914a40bf00ffb584a404fe6d2859741f5b3fd9",
-  "colori.js": "fc0ad43391c3ae78d96368ab9b1f8616af96edb73b46902f14f776f3ccd22aaf",
+  "index.html": "bc383e1645f935542a8370be7dac5a007efc07dfe05c45ba1e36f13aa14d7f65",
+  "transitions.js": "b3017fb74925326eb6602314489ecd4e6b86870181406decc3c0d4f97a1aac82",
+  "apercu.js": "c038867eed12d4ed4d6aaff722872eb22a1af7c1c71dbe47ac3334fe554086b4",
+  "colori.js": "946454bb2e13681345d2d59c5b3b4c663ec40c41054ee459e2d51c757e20a1a8",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
