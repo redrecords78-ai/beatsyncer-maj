@@ -1,11 +1,12 @@
 {
- "version": "2026.12.24.7",
- "note": "Code protégé et nouvelle adresse de mise à jour. Rien ne change dans l'utilisation.",
+ "version": "2026.12.24.8",
+ "note": "Nouvel onglet Colori : équilibrage automatique des plans et 10 styles.",
  "fichiers": {
-  "host.jsx": "6bea1dc793b009a1d5d75d64434c2a1ce2e9c05ecd4b472ac10c537af2b804e4",
-  "index.html": "2515c962b16ab5250371ddbad7f0f1ba141b9c32fc557827ab6b9c25f89c3dc5",
-  "transitions.js": "b1fd6d0b34d63ab97fe223ba3a1679cca8eca5f185e617b86f67c23f50374678",
-  "apercu.js": "b5cf22281f61178c394df04fbf8ae029c4e75efab378725fcf25a4dcb4505287",
+  "host.jsx": "da45e85a8071c129a1b9f3554c3bd2b5c736a9a9b58e322101f309b7e820e8af",
+  "index.html": "0e677562487500bb21b1611c08ff3b7fa813aad194d33a231fee30bdfd72565d",
+  "transitions.js": "049c552fc4de6d1cef71aa1d33df1ac23c16eca1339b31c8818c2b06e36f0ee9",
+  "apercu.js": "2beb8d2b5ea8cb3595c82685f6c95e776248ee0e00e1f20266882e8e3fe56f46",
+  "colori.js": "be2bb0a11fe2a7e179602ddb288d49c80c8e6cf52c7be4b40036ea2605b7e0d6",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36"
  }
 }
