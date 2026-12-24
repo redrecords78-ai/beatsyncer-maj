@@ -1,12 +1,12 @@
 {
- "version": "2026.12.24.17",
- "note": "5 nouvelles transitions : Flash Spectre (couleur au choix), Fouet Flash haut et bas, Mise au Point, Lumière qui Saute.",
+ "version": "2026.12.24.18",
+ "note": "Sons : la vitesse ne change plus la tonalité (au choix), et le temps fort reste calé sur la coupe quand on accélère ou ralentit.",
  "fichiers": {
-  "host.jsx": "e72f822b1e49653a7a003a0e563f5009f58e45094b6b6708af79825a0e66cfe2",
-  "index.html": "bc383e1645f935542a8370be7dac5a007efc07dfe05c45ba1e36f13aa14d7f65",
-  "transitions.js": "b3017fb74925326eb6602314489ecd4e6b86870181406decc3c0d4f97a1aac82",
-  "apercu.js": "c038867eed12d4ed4d6aaff722872eb22a1af7c1c71dbe47ac3334fe554086b4",
-  "colori.js": "946454bb2e13681345d2d59c5b3b4c663ec40c41054ee459e2d51c757e20a1a8",
+  "host.jsx": "cafd40d0ff1e8d40152a2ec659780f92b40d65582bb2b109f1fd6d626f6ef6c9",
+  "index.html": "e9ce33892dc4012b9c8dc5c80b613b47dea85e64d4b5ba063727066850137b1b",
+  "transitions.js": "f432f3cdf3d24991f6dd506ff2099718a0fe1e60c7ad179292fe21d3606518d1",
+  "apercu.js": "6ff833bb506433b659911383a26bc2905b66f4fe4f66205cb7692ef8449c0b2d",
+  "colori.js": "cf0bc05d7051a386155dc35843ed3b703fbfe00764a45c91edd83f51ef77d1ee",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }

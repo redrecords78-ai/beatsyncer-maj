@@ -1340,7 +1340,8 @@ for (_o8 = 0; _o8 < _oo.clips.numItems; _o8++) if (Math.abs(Number(_oo.clips[_o8
 _o6.name = SFX_NOM + _o5.nom; var _op = 1;
 if (Math.abs(_o5.v - 1) > 0.004) {
 var _oq = qe.project.getActiveSequence().getAudioTrackAt(_om), _or = null; for (_o8 = 0; _o8 < _oq.numItems; _o8++) { var _os = _oq.getItemAt(_o8); if (_os && _os.type === "Clip" && String(_os.start.ticks) === String(_o6.start.ticks)) _or = _os; }
-if (_or) _or.setSpeed(_o5.v, "", false, false, false); _op = Number(_o6.getSpeed()) || 1;
+if (_or) _or.setSpeed(_o5.v, "", false, _o5.ton === true, false);
+_op = Number(_o6.getSpeed()) || 1; if (Math.abs(_op - 1) < 0.004 && _or) _op = _o5.v;
 }
 _o6.end = rtT(Number(_o6.start.ticks) + Math.max(_ob, Math.round((_o5.fin - _of) / _op * _oc / _ob) * _ob));
 var _ot = _od - (Number(_o6.start.ticks) + (_o5.pic - _of) / _op * _oc); if (!_of && Math.abs(_ot) > _ob / 2 && Math.abs(_ot) < _oh) { var _ou = new Time(); _ou.ticks = String(Math.round(_ot / _ob) * _ob); _o6.move(_ou); }
