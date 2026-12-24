@@ -1,12 +1,12 @@
 {
- "version": "2026.12.24.9",
+ "version": "2026.12.24.10",
  "note": "Finitions Colori (peau, relief, halo, glow, grain) et aperçu corrigé sur PC.",
  "fichiers": {
   "host.jsx": "f9a72eb9a83fe180c263dfee66ecad194f75f8338895e8061ddc1238ae14d7d0",
-  "index.html": "c89402081ecd12a2919f115a5cea90bbb3f672768dff627b8ba8473464010998",
-  "transitions.js": "dbe4b253e94d57eeba72b1ce9bf6a49dd880fbf65783139f238d3b283ed9727d",
-  "apercu.js": "091dcb917d16b603fa378c542082341b59eb9074bc20c9b144815ed06b301f54",
-  "colori.js": "4e3152f23e8e32d8ba133306736fb62ff1accccd8b53ed640700dd059ec9237c",
+  "index.html": "3e111508a341ea2898ead72b291f17780a58bf363458bc8c60994297558be411",
+  "transitions.js": "c44c910197f4cdc5453b6f3b9579753ba24b9d749d528865865707f6d5b8852d",
+  "apercu.js": "1c35e2cd8c7f60c07514418d1bcd09e26bd4e4c9b8443d88fcdfe7a55a945ad6",
+  "colori.js": "d17d4299069553ba071606175ded4d3a05a13c47860a0c10572bdc12a60b404e",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36"
  }
 }
