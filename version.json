@@ -1,12 +1,12 @@
 {
- "version": "2026.12.24.15",
- "note": "Colori : « Mes styles », garde tes propres réglages et rappelle-les en un clic.",
+ "version": "2026.12.24.16",
+ "note": "Transitions : un nouvel effet se pose au-dessus de l'autre. Il ne remplace que le calque sélectionné.",
  "fichiers": {
-  "host.jsx": "3162b92227c6926f1b7cb9164e3e7315ded03bff2d2889b7c594ed5f478f6b9f",
-  "index.html": "e2513d07174cb557227284706971e35babceff458479dabf7e4955a5980946bc",
-  "transitions.js": "4e12c8abd98cf341f478b5da77b7d3211cec0fbddebf632fcbe1c66130702110",
-  "apercu.js": "94c19292561faf903bdec95a3c64854553698adf82fbd214ce408b430c242790",
-  "colori.js": "5a487fe431fccb4f8ac6263dfeaf013c9810738b4f57eb11ca4caba453a1e9b1",
+  "host.jsx": "e72f822b1e49653a7a003a0e563f5009f58e45094b6b6708af79825a0e66cfe2",
+  "index.html": "f470be8dedc0f6e354ddcc1495e8f87de8e756b5032e480e1f6d94aec917c94e",
+  "transitions.js": "ad505d7da50f94c1af56f8ff44982caf7e071129e76b401614ee84c7f8e096b4",
+  "apercu.js": "8cfce1d1e4825bd85cefc55299914a40bf00ffb584a404fe6d2859741f5b3fd9",
+  "colori.js": "fc0ad43391c3ae78d96368ab9b1f8616af96edb73b46902f14f776f3ccd22aaf",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
