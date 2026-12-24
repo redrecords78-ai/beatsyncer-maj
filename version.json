@@ -1,12 +1,12 @@
 {
- "version": "2026.12.24.14",
- "note": "Colori : ta vraie LUT .cube (Panasonic V-Log vers 709) posée dans un calque, dosage par l'opacité.",
+ "version": "2026.12.24.15",
+ "note": "Colori : « Mes styles », garde tes propres réglages et rappelle-les en un clic.",
  "fichiers": {
   "host.jsx": "3162b92227c6926f1b7cb9164e3e7315ded03bff2d2889b7c594ed5f478f6b9f",
-  "index.html": "cbda71be05b2d636d9a0efb758dd5794fdee4f62f2d7f96c49085eda27a73da4",
-  "transitions.js": "4e311d4ed438f2803a8ba38d4e8dbaafaf567a47eab1b64607586e9471658bb9",
-  "apercu.js": "99027ba8d982123d8b1242e998df83fd3bed8d57311a8fc4131ca30e0cb58137",
-  "colori.js": "cce8f10c20e8bf7e667f3c2975bb5fdacc1d985b74a9682d562168ab092effa6",
+  "index.html": "e2513d07174cb557227284706971e35babceff458479dabf7e4955a5980946bc",
+  "transitions.js": "4e12c8abd98cf341f478b5da77b7d3211cec0fbddebf632fcbe1c66130702110",
+  "apercu.js": "94c19292561faf903bdec95a3c64854553698adf82fbd214ce408b430c242790",
+  "colori.js": "5a487fe431fccb4f8ac6263dfeaf013c9810738b4f57eb11ca4caba453a1e9b1",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
