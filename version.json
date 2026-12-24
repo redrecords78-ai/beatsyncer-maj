@@ -1,13 +1,13 @@
 {
- "version": "2026.12.25.1",
- "note": "Nouvel onglet Lumières : voile, rayon, phare, tache, à placer où tu veux",
+ "version": "2026.12.25.2",
+ "note": "Lumières : boutons toujours visibles, finitions",
  "fichiers": {
   "host.jsx": "b550fe3be861aa084f5c27201f8df177bc857ae36715c4b74a2b57dd6db882cb",
-  "index.html": "312c74e17d78d4027b0b53a5fa5b7e6482bfb244ffb74c4dcd8855e2fa707059",
-  "transitions.js": "6ac629e307c9b086328f5fe9af8740b0609cd9eed64a54f77f88bcc0c081d358",
-  "apercu.js": "45f922a1e8f9e12812241724a2c836ba7970175c5c5860184940d58f43ae4d06",
-  "lumiere.js": "8d621414aabfac9719a44a5b84e716280b1d9c5524b9e1fb8d27a492beb02eae",
-  "colori.js": "96a246e41f0fc6337c36ba43b60ad0149ee7239644dc522bed6a893f2f90d088",
+  "index.html": "9cfcd344b5d15d44dd7224b86db12deb010c7de3b1d918cfdb8c83cf782d126b",
+  "transitions.js": "5520179a8d85b510dcc6ad3e4a64722d92c5d2cf6ec54c418f3631e36235edba",
+  "apercu.js": "06163fdc0b4bb6795c432676cd4f42a1de98a8f6b4aa19734e8b06ff0902b260",
+  "lumiere.js": "803e159981cc870b386d33e7f7de359ce504c07a9d87e5b8ad4c7276eb68986d",
+  "colori.js": "57e13a4f668be6bcb349903705f985fd29172f00a0d8da8a6a4bd70af37be118",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
