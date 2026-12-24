@@ -1,12 +1,12 @@
 {
- "version": "2026.12.24.12",
- "note": "Nouvel onglet Sons : écoute, vitesse, volume et pose calée sur la coupe.",
+ "version": "2026.12.24.13",
+ "note": "Colori : base 709 pour les rushs V-Log Lumix S5, dosage par l'opacité, équilibrage adapté.",
  "fichiers": {
-  "host.jsx": "0bf4cd7b82ff7953f071b8bb1add20d65070a12aebe1dbb0c636abd0df15ebb6",
-  "index.html": "6cbaf05609ee32be5786602133d44ab84850c89d64894d81f05f1916d4df9cf4",
-  "transitions.js": "83a1d47c10b975816407669ef4e8b818fd5d4cf0775d58e33fbafed834630172",
-  "apercu.js": "00450466b5bff957fcadf1b9f23315903d9785e14b3aa96d4a9bc306f85c97c1",
-  "colori.js": "b6c84d9e0dd27fab889442130486f40528974244cc693b443e910f875d6f919e",
+  "host.jsx": "1e20e1ea02e707e70a528a298ba75b60050d9cd8f31c3bc342d1dbdf1ebdb35c",
+  "index.html": "72133e4384b80853b2bc2dd685ee995cafd35e279fbed2582b53b746d3dd7a74",
+  "transitions.js": "7b234b5d0fa18b27898f6616c4c5e21a132efc8140bebcd00f1abfad54a27b26",
+  "apercu.js": "f8d681961ec3f835b0cba52797cf69fcccba59dd7bacd7fe9db1e0db77ca8619",
+  "colori.js": "c7a8ad0b35673e3fe0eb7d82f8d2023f08792e32bf3b4aac488e7acb52fab6a2",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36"
  }
 }
