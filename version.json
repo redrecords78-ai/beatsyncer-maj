@@ -1,12 +1,12 @@
 {
- "version": "2026.12.24.18",
- "note": "Sons : la vitesse ne change plus la tonalité (au choix), et le temps fort reste calé sur la coupe quand on accélère ou ralentit.",
+ "version": "2026.12.24.19",
+ "note": "Interface plus propre : curseurs, boutons alignés, onglet Sons plus clair",
  "fichiers": {
   "host.jsx": "cafd40d0ff1e8d40152a2ec659780f92b40d65582bb2b109f1fd6d626f6ef6c9",
-  "index.html": "e9ce33892dc4012b9c8dc5c80b613b47dea85e64d4b5ba063727066850137b1b",
-  "transitions.js": "f432f3cdf3d24991f6dd506ff2099718a0fe1e60c7ad179292fe21d3606518d1",
-  "apercu.js": "6ff833bb506433b659911383a26bc2905b66f4fe4f66205cb7692ef8449c0b2d",
-  "colori.js": "cf0bc05d7051a386155dc35843ed3b703fbfe00764a45c91edd83f51ef77d1ee",
+  "index.html": "37192cb0548c1db97ef8f2efaaa1a2853ccd509ab2904acbc2c7a49d9982c2d0",
+  "transitions.js": "d8e6269bf7f01cb75a872a9bcbb423bd6493fb41087ee1258ac36159b0346e6a",
+  "apercu.js": "2f4b11f6858e76156aaf8f6876d8561f22ad0c835fe75fb3c63b678d1e8d8150",
+  "colori.js": "9decbc8acae33d4b58ebc9be9c96e5e46b989a56e23d73543d1e2825f02744a4",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
