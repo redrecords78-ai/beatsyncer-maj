@@ -1,13 +1,13 @@
 {
- "version": "2026.12.25.3",
- "note": "Colori : l'image sous le curseur s'affiche en direct",
+ "version": "2026.12.25.4",
+ "note": "Montage du Miroir en un clic, Mes lumières, aperçu direct dans Lumières",
  "fichiers": {
-  "host.jsx": "6f63e08271b6a263a2c35e3ce1114be6dc2ac90cd3a7bf418bacf8e827a3a23f",
-  "index.html": "ab6c39c4cbc34df1bf7c4c010037b49bd32a627899a2921d18a5148c92445b10",
-  "transitions.js": "14fa884a88cf6b8ab81abd02ea0f5db065ed3e7d073575a381da3277ac6455c8",
-  "apercu.js": "dede25e9235c0b8542623dc351520b57f31bec9ee591777217ad6cfe3406406f",
-  "lumiere.js": "c212f8849ae9cd37cfa99ce0d5c63abea2c1f66725b7cab86e53febf16c4d333",
-  "colori.js": "cf555b4c43c98760b7f4367bf53019e3db8f8c2b78fa5fe77a52d319a46dd662",
+  "host.jsx": "4f38acf7b506df128bfdfee9c3cd9ad81987f713f0f82cdff837294e8e28707e",
+  "index.html": "d1d5c1220bb627ef5ec28cec27e0d69c9720876b090866eed98d3e527c0042d0",
+  "transitions.js": "d5ba57b380dc09cf685de379bf5d61edaf5b6d47bc14c657e7ff6d0ed97a6fcb",
+  "apercu.js": "ed891bd1f101b71891a04091862dc52a7cb403492a109a4421cc36a77847313b",
+  "lumiere.js": "bf275552998fb91c5095166cad99414935dca2e0f37ae29c1b357848b70f57f8",
+  "colori.js": "81832c52b2a0622e0e9f73c806427eed626e1aaaac0fad09407ee803f6ae0731",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }

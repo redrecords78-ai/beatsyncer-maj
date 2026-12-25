@@ -1431,3 +1431,20 @@ for (_s9 = _s7.videoTracks.numTracks - 1; _s9 >= 0 && !_s8; _s9--) for (_sa = 0;
 return "OK:" + _s8;
 } catch (_sd) { return "ERR:" + _sd.toString(); }
 }
+function mirInfo() {
+try {
+var _se = [], _sf = ""; try { _sf = new File(app.project.path).parent.fsName; } catch (_sh) {}
+function _sg(_si) { for (var _sj = 0; _sj < _si.children.numItems; _sj++) { var _sk = _si.children[_sj]; if (_sk.type === 2) _sg(_sk); else if (_sk.type === 1) try { var _sl = _sk.getMediaPath(); if (_sl && _se.length < 5000) _se.push(String(_sl)); } catch (_sm) {} } }
+_sg(app.project.rootItem); return rtJson({ dossier: _sf, medias: _se });
+} catch (_sn) { return rtJson({ err: _sn.toString() }); }
+}
+function mirImporte(_so) {
+try {
+var _sp = app.project.rootItem, _sq = null, _sr, _ss = {}, _st = null, _su = app.project.sequences, _sv = 0; for (_sr = 0; _sr < _su.numSequences; _sr++) _ss[_su[_sr].sequenceID] = 1;
+for (_sr = 0; _sr < _sp.children.numItems; _sr++) if (_sp.children[_sr].name === "MIROIR" && _sp.children[_sr].type === 2) _sq = _sp.children[_sr]; if (!_sq) _sq = _sp.createBin("MIROIR");
+app.project.importFiles([new File(_so).fsName], true, _sq, false); _su = app.project.sequences; for (_sr = 0; _sr < _su.numSequences; _sr++) if (!_ss[_su[_sr].sequenceID]) _st = _su[_sr];
+if (!_st) return "ERR:Premiere n'a pas créé la séquence."; app.project.openSequence(_st.sequenceID); var _sw = 0, _sx, _sy;
+for (_sx = 0; _sx < _st.videoTracks.numTracks; _sx++) for (_sy = 0; _sy < _st.videoTracks[_sx].clips.numItems; _sy++) { _sw++; try { if (_st.videoTracks[_sx].clips[_sy].projectItem.isOffline()) _sv++; } catch (_sz) {} }
+return "OK:" + _sw + "/" + _sv + "/" + _st.name;
+} catch (_t0) { return "ERR:" + _t0.toString() + " (ligne " + _t0.line + ")"; }
+}
