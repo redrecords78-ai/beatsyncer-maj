@@ -1,13 +1,13 @@
 {
- "version": "2026.12.25.2",
- "note": "Lumières : boutons toujours visibles, finitions",
+ "version": "2026.12.25.3",
+ "note": "Colori : l'image sous le curseur s'affiche en direct",
  "fichiers": {
-  "host.jsx": "b550fe3be861aa084f5c27201f8df177bc857ae36715c4b74a2b57dd6db882cb",
-  "index.html": "9cfcd344b5d15d44dd7224b86db12deb010c7de3b1d918cfdb8c83cf782d126b",
-  "transitions.js": "5520179a8d85b510dcc6ad3e4a64722d92c5d2cf6ec54c418f3631e36235edba",
-  "apercu.js": "06163fdc0b4bb6795c432676cd4f42a1de98a8f6b4aa19734e8b06ff0902b260",
-  "lumiere.js": "803e159981cc870b386d33e7f7de359ce504c07a9d87e5b8ad4c7276eb68986d",
-  "colori.js": "57e13a4f668be6bcb349903705f985fd29172f00a0d8da8a6a4bd70af37be118",
+  "host.jsx": "6f63e08271b6a263a2c35e3ce1114be6dc2ac90cd3a7bf418bacf8e827a3a23f",
+  "index.html": "ab6c39c4cbc34df1bf7c4c010037b49bd32a627899a2921d18a5148c92445b10",
+  "transitions.js": "14fa884a88cf6b8ab81abd02ea0f5db065ed3e7d073575a381da3277ac6455c8",
+  "apercu.js": "dede25e9235c0b8542623dc351520b57f31bec9ee591777217ad6cfe3406406f",
+  "lumiere.js": "c212f8849ae9cd37cfa99ce0d5c63abea2c1f66725b7cab86e53febf16c4d333",
+  "colori.js": "cf555b4c43c98760b7f4367bf53019e3db8f8c2b78fa5fe77a52d319a46dd662",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
