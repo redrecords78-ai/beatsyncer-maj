@@ -1,14 +1,14 @@
 {
- "version": "2026.12.26.11",
- "note": "La poussière et les objets qui planent suivent maintenant le mouvement de la caméra.",
- "commit": "29766e57dcd965721accce2c0f3450d6bd44c5b2",
+ "version": "2026.12.26.12",
+ "note": "Corrige le ralentissement : le panneau ne coupe plus tes calques et ne demande plus rien à Premiere quand ta souris est ailleurs.",
+ "commit": "b85a266bd37c2196c21dea40dd3bb9cea6a0c97b",
  "fichiers": {
-  "host.jsx": "d818b4ce1b8b1b71c7df1fae4e93ffb3cb86a3c9379c6bb569ba233bcdbd38c5",
-  "index.html": "1212206909a398dd4251221a53b47999ae421ac58e79a4c09187fa476738cd5a",
-  "transitions.js": "9a70e3aa051c053fc62a1d4af60624c12edd00934ac0ae1648833ad36206e563",
-  "apercu.js": "2f64c079cd65227ccd3fbf68b9690d5e40f3aa656fa0cc42cc9579ea0c7651e7",
-  "lumiere.js": "1ac14eab4ceb584e5c908d42639d266c656ae92538e77ad51f55856c0fcafd9f",
-  "colori.js": "04b7726f66c4e3dd7dfe011a6aaaf567a53e716ec16e7f187b100f1eb75c1d1d",
+  "host.jsx": "4093b29856a9618b790375375a8aeca2b174ad6679615a2c41d03f42a05eaae7",
+  "index.html": "3a7671252f744ece5f68a52b8a40064412b4611d888635f6eabdd5222cc9d24e",
+  "transitions.js": "d5f9bd31d294e5cc365180fda3aba07ca4b3da1321c4090e9fd1d5d213975652",
+  "apercu.js": "16740873be85094a5fdbca57bc6d242f054970c864971486d54c47dd23c2310a",
+  "lumiere.js": "379bd1b43f3279253b8234f3f7636c9e41ec2a8a9458e8bd68dd6446f0235713",
+  "colori.js": "c5fecb4ca988f23e6db178b31d3f60ca2219e00ac162d93765872bf5f5b5747d",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
