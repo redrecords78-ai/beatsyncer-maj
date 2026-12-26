@@ -1,14 +1,14 @@
 {
- "version": "2026.12.26.20",
- "note": "Effets posés au sol ou sur un mur : dessine la zone, elle suit la caméra et la perspective. Reflets d eau de retour.",
- "commit": "09c5c76abf88b6fd7d7f7cb39061bf4c27a05627",
+ "version": "2026.12.26.21",
+ "note": "Sur un mur : avec 4 coins, l effet prend la perspective du mur et reste collé dessus quand la caméra bouge.",
+ "commit": "6d1bd735a7ae1d5bdd726b58c60836c9e6032de9",
  "fichiers": {
   "host.jsx": "1ebe278d8f4a8ac8d8351c82c9f4a80642e0e254317a7c44c4499e25963bb24a",
-  "index.html": "a45cb9052c3809950343612d67e533fcf768524a33a8a05ffa9b73551067a54a",
-  "transitions.js": "daef6975c4c0da34bbb970fefcc4aab9d0503496adfb9d4433e98426f42602ca",
-  "apercu.js": "366031617bb9e4c2c7ff2f908be1a88c0d72f835aaf9116b07026dc5b54dab1b",
-  "lumiere.js": "179fcc61de98d96d44b6d86e06c663772c9eae5e11bc09e114d94460a40943b1",
-  "colori.js": "ba432008e5a35db2352d9255b79c1727157efb28199271b80b1ebb689af848b9",
+  "index.html": "d4af56b8a25ec16f2d965929eb5c85f3d0d4c47db0502802666bf4bfd7592316",
+  "transitions.js": "ac38828dad027dd7e936a06d001a261620be6ca4a4ddeafb6c02971af07f4a59",
+  "apercu.js": "9a6ccdd925a2e43c36b03e16b5f075a773edd1d0e3bcaf44c6a703d8d779371c",
+  "lumiere.js": "70c031b60029e4fa7508cfdf02bafd216862fe8af72fde5f34295466beb44761",
+  "colori.js": "c301f4001fe9d68de491fc7370339cbb9534e78cb24696892566eefb55e2b8e7",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
