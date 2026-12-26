@@ -1562,7 +1562,7 @@ function poSous(_xp) {
 var _xq = Number(_xp.getPlayerPosition().ticks), _xr = null, _xs, _xt, _xu, _xv, _xw, _xx, _xy = true;
 for (_xs = 0; _xs < 2 && !_xr; _xs++) for (_xt = _xp.videoTracks.numTracks - 1; _xt >= 0 && !_xr; _xt--) for (_xu = 0; _xu < _xp.videoTracks[_xt].clips.numItems; _xu++) { _xv = _xp.videoTracks[_xt].clips[_xu]; if (poEst(_xv) && (_xs ? Number(_xv.start.ticks) <= _xq && Number(_xv.end.ticks) > _xq : _xv.isSelected())) { _xr = { c: _xv, p: _xt }; break; } }
 if (!_xr) return null; _xx = [_xr.c]; _xw = _xp.videoTracks[_xr.p].clips;
-while (_xy) { _xy = false; for (_xu = 0; _xu < _xw.numItems; _xu++) { _xv = _xw[_xu]; if (_xv.name !== _xr.c.name) continue; if (String(_xv.end.ticks) === String(_xx[0].start.ticks)) { _xx.unshift(_xv); _xy = true; } else if (String(_xv.start.ticks) === String(_xx[_xx.length - 1].end.ticks)) { _xx.push(_xv); _xy = true; } } }
+while (_xy) { _xy = false; for (_xu = 0; _xu < _xw.numItems; _xu++) { _xv = _xw[_xu]; if (_xv.name !== _xr.c.name || _xv.projectItem.nodeId !== _xr.c.projectItem.nodeId) continue; if (String(_xv.end.ticks) === String(_xx[0].start.ticks)) { _xx.unshift(_xv); _xy = true; } else if (String(_xv.start.ticks) === String(_xx[_xx.length - 1].end.ticks)) { _xx.push(_xv); _xy = true; } } }
 return { S: _xx, p: _xr.p };
 }
 function poInfo() {
