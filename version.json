@@ -1,13 +1,14 @@
 {
- "version": "2026.12.26.8",
- "note": "Transitions : l'aperçu caché revient, avec un bouton pour le retrouver",
+ "version": "2026.12.26.9",
+ "note": "Nouvel onglet Particules (poussière, braises, neige, paillettes, halos) avec tes overlays, et bouton « Faire planer dans l'air » dans 3D > Mouvement.",
+ "commit": "fd0022c846013db1b69b926d9669bf84543144a9",
  "fichiers": {
-  "host.jsx": "0b8e198129a9a6e9aa96bf3f3d373619bf66cb9873cb99c96935c68392a98b69",
-  "index.html": "2fe7d43c6e3054a6cba6a0078cd39e0ce21e196d5cb6bd0cfee5f486862af32b",
-  "transitions.js": "47fa7bdfaabdc5b107c6d11b98d46c3be10459308fa43ffbca91d39bc1ad4c87",
-  "apercu.js": "c2988572f7dfdc2b596873b21e3af498d5b05cdbd883583a7e8fe7ccf7661ea7",
-  "lumiere.js": "560e337fd5077ee625730daf04fb68e990bf073a2aec85dd640407fc50b876b2",
-  "colori.js": "9866126a219530461071480eb8eae2be8298a1a112b16132b2e2f19f39abc45f",
+  "host.jsx": "0c1e2c5e8715f56790e7687ec86815e6940f8493ca8bb885cea08fe7fc50d7d2",
+  "index.html": "ba4fc12045577c6344c1329580429f21d637050a4de7c9468864c5dd7eae4cbc",
+  "transitions.js": "6940d9320e602c3bc607276f8da9dfc703d1b5749a3d4ed4329db94d01814ec6",
+  "apercu.js": "70b8843532aa54b0f0dc5d6b2ee9291a879e3a3d8727f58d0834bb2ac0dcbcad",
+  "lumiere.js": "b8b1436a9915a65d60b214bf22aa5a9f6c2a46ff2480d8bd8d372fd00c3152c5",
+  "colori.js": "132d90e97f12113cfc5152c06598115da799d2f19a05cc1e2c4cf749f58815f7",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
