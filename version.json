@@ -1,14 +1,14 @@
 {
- "version": "2026.12.26.9",
- "note": "Nouvel onglet Particules (poussière, braises, neige, paillettes, halos) avec tes overlays, et bouton « Faire planer dans l'air » dans 3D > Mouvement.",
- "commit": "fd0022c846013db1b69b926d9669bf84543144a9",
+ "version": "2026.12.26.10",
+ "note": "La poussière et les objets qui planent suivent maintenant le mouvement de la caméra.",
+ "commit": "a81a52017c9898c77e21bd9bf003cb30b2411fd4",
  "fichiers": {
   "host.jsx": "0c1e2c5e8715f56790e7687ec86815e6940f8493ca8bb885cea08fe7fc50d7d2",
-  "index.html": "ba4fc12045577c6344c1329580429f21d637050a4de7c9468864c5dd7eae4cbc",
-  "transitions.js": "6940d9320e602c3bc607276f8da9dfc703d1b5749a3d4ed4329db94d01814ec6",
-  "apercu.js": "70b8843532aa54b0f0dc5d6b2ee9291a879e3a3d8727f58d0834bb2ac0dcbcad",
-  "lumiere.js": "b8b1436a9915a65d60b214bf22aa5a9f6c2a46ff2480d8bd8d372fd00c3152c5",
-  "colori.js": "132d90e97f12113cfc5152c06598115da799d2f19a05cc1e2c4cf749f58815f7",
+  "index.html": "e15211384ffdd4d22393ab45447adb7ea1b874e41872d6bee5144ed9ae59ec35",
+  "transitions.js": "71375f60f8c653db370c066d34116dbf32a828303f9eb28c31ccc83a95484f98",
+  "apercu.js": "20332627141d2fb097b798650aab55980b8c548d08baa015ed083171f76aa5e6",
+  "lumiere.js": "2c6e79808b3311afabed47d8daa7c47c246f34290054a6e64cc32f729b0e6291",
+  "colori.js": "82eeaeb61421a89879f28cf98d496558ad129dde935e45cb9aa227b32d02bbda",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
