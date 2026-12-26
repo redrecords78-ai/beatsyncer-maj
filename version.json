@@ -1,13 +1,13 @@
 {
- "version": "2026.12.26.5",
- "note": "Onglet 3D : ton image s'affiche derrière l'objet, même sur un objet déjà posé, et suit la tête de lecture",
+ "version": "2026.12.26.6",
+ "note": "Onglet 3D : clique un objet posé pour le modifier, musique et kicks dans l'aperçu, bouton pause",
  "fichiers": {
-  "host.jsx": "466f41da184ccc804a626a54627510a3d28bf0b21da46708f1c0feb2fc4ee933",
-  "index.html": "e4b633457cf70266aae319da61ab5fdffdd748f9e2f7e7e74b0581eb20c2be15",
-  "transitions.js": "5b5c2bbf83b8d9ef842b5ed13e58ff247aa743f04c983d0e0d611f88f168e03a",
-  "apercu.js": "1338df5a0df7fd5ee5916facb5906c41480e0d40de1d9b81e4cb9cbce62f9932",
-  "lumiere.js": "6315c6cfe0e92149227444218feec3ed4391486e823a70ee17fdc4db245c6dc6",
-  "colori.js": "95d1ccc7de29e8e4527b97d446b700fa36c25d05164e0a30e839786d33c88f6a",
+  "host.jsx": "0b8e198129a9a6e9aa96bf3f3d373619bf66cb9873cb99c96935c68392a98b69",
+  "index.html": "6cb9dc8811fd382fe6c2deed145ea957eab7cb5296840aabe0c999e5d597118d",
+  "transitions.js": "c4168ebeea040a5d222d3bedf323c7362d494d6af73731b13d5ad0d12537efb0",
+  "apercu.js": "e203a07b19b02ba8385887c0121d428f59e99d5538efc75c081075be41bae9a9",
+  "lumiere.js": "6192df9ee3ac2de851e070e615d84619a360b1939d720d6a9112971a40fef2d2",
+  "colori.js": "b1e6d4f01cb12771e78083c5d04f5818e339fca7c62e28d5e0c2395cdc43f790",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
