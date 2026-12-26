@@ -1,14 +1,14 @@
 {
- "version": "2026.12.26.14",
- "note": "14 sons percutants maison dans l'onglet Sons, démarrage sur l'onglet Sons corrigé",
- "commit": "79322014a877a83f7c49d6b1789679007e207373",
+ "version": "2026.12.26.15",
+ "note": "Suivi de caméra refait : il reconnaît le décor et ignore l'artiste, guidage par un point",
+ "commit": "c9bbfde7f6fc480217e739504a26926423963085",
  "fichiers": {
   "host.jsx": "cd4534a50000cce216530ff4fe58727cf1467640fa5f3c13bae97a815d34c8fb",
-  "index.html": "c687eefb0e0fa0362eba6c24c405476e9775a11d7f90e4f90ec00fa76dcec376",
-  "transitions.js": "6cf786be19c7684b521586ed37519af2803aaa3e592c8fe9ea1389fb9366b463",
-  "apercu.js": "305b30f0f446e107d0102b7bd380e5612bfff2921ea8818c50166095707878b3",
-  "lumiere.js": "1219c7afe2f1130c3b0bc49170e6fab65e8e198412869fdf5b975bfa1366b9ee",
-  "colori.js": "6676e72693e45b4e8ceb54d50d5b39720c1842957e7fedc38d7bcb9244cbdd59",
+  "index.html": "ea2075f6db20815c0536522c2d6def1625389d4bc86693803cb7d89540e56331",
+  "transitions.js": "a95df355713fa541d15b36a9fe6a58ee7f3bc29ac3e20b720023a2a755946bf5",
+  "apercu.js": "0521f8a0bd0458d2df8137c466296ad1d8d0e7b04dae3dd82781a582d60feeaa",
+  "lumiere.js": "fe987ac892a72c874cbcc4156c03ae9e20df17aa688ed846927b8d2f9b17c6f6",
+  "colori.js": "ae0985b6351a48fed7d5658524a050b180cdaa5ac8b9fda4a0307206d6bd1ec9",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
