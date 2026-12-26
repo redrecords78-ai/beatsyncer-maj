@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.25",
- "note": "Toutes les lampes : prend aussi celles qui entrent dans le cadre ou s allument en cours de plan. Suivi corrigé quand on part du début du plan.",
- "commit": "5ace5490abb540e15ed829b41a0cd46ce4c9d501",
+ "version": "2026.12.27.26",
+ "note": "Particules et objets 3D accrochés à un point du décor : bien plus stables quand la caméra zoome ou tourne.",
+ "commit": "7656cbe5be7dc2fb7da29666a26c2d8e3793cbe7",
  "fichiers": {
   "host.jsx": "1ebe278d8f4a8ac8d8351c82c9f4a80642e0e254317a7c44c4499e25963bb24a",
-  "index.html": "392b89807656314107382699dedf074991f6a40cce5a073fd585eb2612e6853e",
-  "transitions.js": "0dea460889201dab6bcfefd3f440c81d87a34251618a5522eba748319ad0e201",
-  "apercu.js": "1f55b6f04da1159c9417600f6e24ef171e1113e13e606fbb0ed8ea972de831ba",
-  "lumiere.js": "a2d5e1b1c72fa8b748148231cb08515b815458c33cb2e281f92027d1dfe8e3d5",
-  "colori.js": "dddfffb8a8cb68a6d220c618748c341c71d06e7497d8bf42ffaf57671ee0f97a",
+  "index.html": "16144f94691b2395d498d0c6d1017540da454e766ae4538d108caadc0e4295cb",
+  "transitions.js": "f027f459d188d8bfa8ef0c692d265aae557fcdc56c8a39977f7b189da454d4f4",
+  "apercu.js": "8161b5c31f8101659b544b0cd46cbbe1a45d2823f56be1071b8bffa7d9889c1c",
+  "lumiere.js": "994b67bef013f3dc68742a05c64a6e2331678032ef9e878618266061317c56db",
+  "colori.js": "4d192a63ee0beaf6ff78947b4d49bb9d7fa3ad589588a2d4a57d3c56ff1a1bc8",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
