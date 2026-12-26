@@ -1544,3 +1544,27 @@ for (_x3 = 0; _x3 < _wz.videoTracks.numTracks; _x3++) for (_x4 = 0; _x4 < _wz.vi
 return "OK:" + _x2 + "/" + _x1 + "/" + _wz.name;
 } catch (_x6) { return "ERR:" + _x6.toString() + " (ligne " + _x6.line + ")"; }
 }
+function macInfos() {
+try {
+var _x7 = app.project.activeSequence, _x8 = [], _x9 = [], _xa, _xb, _xc, _xd, _xe, _xf, _xg; if (!_x7) return "ERR:Ouvre d'abord une séquence.";
+for (_xe = 0; _xe < 2; _xe++) { _xd = _xe ? _x7.audioTracks : _x7.videoTracks; for (_xa = 0; _xa < _xd.numTracks; _xa++) for (_xb = 0; _xb < _xd[_xa].clips.numItems; _xb++) { if (_x8.length >= 1500) break; _xc = _xd[_xa].clips[_xb]; _x8.push([(_xe ? "A" : "V") + (_xa + 1), _xc.name, Math.round(_xc.start.seconds * 1000) / 1000, Math.round(_xc.end.seconds * 1000) / 1000, Math.round(_xc.inPoint.seconds * 1000) / 1000]); } }
+try { _xf = _x7.markers.getFirstMarker(); _xg = 0; while (_xf && _xg++ < 300) { _x9.push([Math.round(_xf.start.seconds * 1000) / 1000, _xf.name, _xf.comments]); _xf = _x7.markers.getNextMarker(_xf); } } catch (_xh) {}
+return rtJson({ projet: app.project.name, sequence: _x7.name, id: _x7.sequenceID, l: Number(_x7.frameSizeHorizontal), h: Number(_x7.frameSizeVertical), fps: RT_TICKS / Number(_x7.timebase), tete: _x7.getPlayerPosition().seconds, fin: Number(_x7.end) / RT_TICKS, entree: Number(_x7.getInPoint()), sortie: Number(_x7.getOutPoint()), plans: _x8, marqueurs: _x9 });
+} catch (_xi) { return "ERR:" + _xi.toString() + " (ligne " + _xi.line + ")"; }
+}
+function macImage(_xj, _xk) {
+var _xl = app.project.activeSequence, _xm, _xn = "OK"; if (!_xl) return "ERR:Ouvre d'abord une séquence."; _xm = _xl.getPlayerPosition().ticks;
+try { app.enableQE(); if (_xj >= 0) _xl.setPlayerPosition(String(Math.round(_xj * RT_TICKS / Number(_xl.timebase)) * Number(_xl.timebase))); lumPhoto(_xk); } catch (_xo) { _xn = "ERR:" + _xo.toString(); }
+if (_xj >= 0) _xl.setPlayerPosition(_xm);
+return _xn;
+}
+function macVideo(_xp, _xq, _xr) {
+var _xs = app.project.activeSequence, _xt = "ERR:Export impossible.", _xu = ["High Quality 720 HD.epr", "YouTube 720p HD.epr", "Vimeo 720p HD.epr", "02 - Match Source - Low bitrate.epr"], _xv, _xw, _xx, _xy = null, _xz, _y0, _y1, _y2; if (!_xs) return "ERR:Ouvre d'abord une séquence.";
+_y2 = String(app.path).replace(/\\/g, "/").replace(/\/$/, ""); _xv = [_y2 + "/MediaIO", _y2 + "/Contents/MediaIO", _y2.replace(/\/[^\/]*$/, "") + "/MediaIO", _y2.replace(/\/Contents\/.*$/, "/Contents") + "/MediaIO"];
+for (_xw = 0; _xw < _xv.length && !_xy; _xw++) for (_xx = 0; _xx < _xu.length && !_xy; _xx++) { _xz = new File(_xv[_xw] + "/systempresets/4E49434B_48323634/" + _xu[_xx]); if (_xz.exists) _xy = _xz.fsName; }
+if (!_xy) return "ERR:Préréglage d'export introuvable (" + _y2 + ")";
+_y0 = Number(_xs.getInPoint()); _y1 = Number(_xs.getOutPoint());
+try { _xs.setInPoint(_xp); _xs.setOutPoint(_xq); _xz = new File(_xr); _xt = _xs.exportAsMediaDirect(_xz.fsName, _xy, 1); _xt = _xz.exists && _xz.length > 1000 ? "OK" : "ERR:Premiere n'a pas exporté le passage : " + _xt; } catch (_y3) { _xt = "ERR:" + _y3.toString(); }
+try { _xs.setInPoint(_y0); _xs.setOutPoint(_y1); } catch (_y4) {}
+return _xt;
+}

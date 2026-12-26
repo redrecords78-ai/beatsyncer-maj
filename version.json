@@ -1,13 +1,13 @@
 {
- "version": "2026.12.26.2",
- "note": "Onglet 3D : enchaînement calé sur le tempo, ordre des objets, nouveaux objets visibles sans rouvrir le panneau",
+ "version": "2026.12.26.3",
+ "note": "Bouton Envoyer au Mac : image, passage ou demande du Mac, en un clic",
  "fichiers": {
-  "host.jsx": "0896dfc5a19869981994dfa20c84415ccf50059a5b13b82ae1a805c31d04e840",
-  "index.html": "1b1fc5fb2fd1de4e5d2f5b63c0c4df1317ab66bae5068036340fdf2945f39f68",
-  "transitions.js": "4bc29fcfda728ada748e7d77945f4941e4fb57e3fe13a0a487ff297737caeb75",
-  "apercu.js": "ad000038dd7ba4e45ed4687c4cd5bf3f8e10b9034a99a1d64fa2e020ccab16ad",
-  "lumiere.js": "8404524c316c880163df002b675dee05b818c29f23df7438257a8337ad8333b7",
-  "colori.js": "ec7e2c1d94546d249086b9e4666d9eadfcc520193119852ba8cf5121295755d7",
+  "host.jsx": "52fe051b990c220914f3a67971ba32e99a221eacfd137c3fa46d249b9fe55db7",
+  "index.html": "ef44e472bb35cfc130f6e72405917aa2009dea38868ea6cdf54dce3c8ff04b23",
+  "transitions.js": "0c354a1c413f452508081ca3d9d2baf7ccf8b67c2461cae3a63160f237d20461",
+  "apercu.js": "7106202999cdf0fe38c53563b47d0ee685da58ce987d7f7f20cdfdba68c77d3f",
+  "lumiere.js": "506625b8d473c127c51088efc3fde8535d042a205a31e499dfbc9049ccf89ab4",
+  "colori.js": "212205fd4571623613c18deea2f36c474d5af7888d72fddec5f045e096d2982d",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
