@@ -1,13 +1,13 @@
 {
- "version": "2026.12.26.6",
- "note": "Onglet 3D : clique un objet posé pour le modifier, musique et kicks dans l'aperçu, bouton pause",
+ "version": "2026.12.26.7",
+ "note": "Transitions : l'aperçu continue de tourner pendant que tu règles",
  "fichiers": {
   "host.jsx": "0b8e198129a9a6e9aa96bf3f3d373619bf66cb9873cb99c96935c68392a98b69",
-  "index.html": "6cb9dc8811fd382fe6c2deed145ea957eab7cb5296840aabe0c999e5d597118d",
-  "transitions.js": "c4168ebeea040a5d222d3bedf323c7362d494d6af73731b13d5ad0d12537efb0",
-  "apercu.js": "e203a07b19b02ba8385887c0121d428f59e99d5538efc75c081075be41bae9a9",
-  "lumiere.js": "6192df9ee3ac2de851e070e615d84619a360b1939d720d6a9112971a40fef2d2",
-  "colori.js": "b1e6d4f01cb12771e78083c5d04f5818e339fca7c62e28d5e0c2395cdc43f790",
+  "index.html": "a354175dc07456771572c63c04030992a1b9e275a7f782a2ceb1ed082a969c87",
+  "transitions.js": "fb21f5ddca7b7a0eb85df4f92a0d7efbda6c0bf8c2acee44efd86f289182252b",
+  "apercu.js": "b3cf5ab77198ed057a7a7a752945a254f7ac1cbff4f07ae037a45b33e525b4b4",
+  "lumiere.js": "94efac0ff0a64d918d42e1d1ed14c732ef1b988f98e3d3e66c3d6711c8638304",
+  "colori.js": "5cded0ee512abdbb688503cc69aa517da3762d8a99e73fc1da18dd6220e5b049",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
