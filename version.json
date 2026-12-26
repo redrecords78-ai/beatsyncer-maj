@@ -1,14 +1,14 @@
 {
- "version": "2026.12.26.13",
- "note": "Plus de message bleu Image exportée, bouton Adoucir toutes les fins, overlays avec aperçu",
- "commit": "1973eebf70ee563d3e9f81e5cbb91c672efabded",
+ "version": "2026.12.26.14",
+ "note": "14 sons percutants maison dans l'onglet Sons, démarrage sur l'onglet Sons corrigé",
+ "commit": "79322014a877a83f7c49d6b1789679007e207373",
  "fichiers": {
   "host.jsx": "cd4534a50000cce216530ff4fe58727cf1467640fa5f3c13bae97a815d34c8fb",
-  "index.html": "b97f4af12c7aef66aa01e6e20da215f6c01b56915bfa62023c60db406a2fc8bf",
-  "transitions.js": "f8aba3b804876b7594f10fffd4aefbb387ffb28c44385a334ba78e9e3d5cf175",
-  "apercu.js": "58904daee37f0aa845e483de87b273d1f226e99abc4853a7a3e8f56fbb78062e",
-  "lumiere.js": "99bd43596b12e0dc8efe8dd8594a578f21588dc2306f912cbd08362b3602a5dc",
-  "colori.js": "bf6135c0330f7166ced6311800743c3cbed0ce950949e30dfe156949eaaf969b",
+  "index.html": "c687eefb0e0fa0362eba6c24c405476e9775a11d7f90e4f90ec00fa76dcec376",
+  "transitions.js": "6cf786be19c7684b521586ed37519af2803aaa3e592c8fe9ea1389fb9366b463",
+  "apercu.js": "305b30f0f446e107d0102b7bd380e5612bfff2921ea8818c50166095707878b3",
+  "lumiere.js": "1219c7afe2f1130c3b0bc49170e6fab65e8e198412869fdf5b975bfa1366b9ee",
+  "colori.js": "6676e72693e45b4e8ceb54d50d5b39720c1842957e7fedc38d7bcb9244cbdd59",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
