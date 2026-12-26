@@ -1,13 +1,13 @@
 {
- "version": "2026.12.25.4",
- "note": "Montage du Miroir en un clic, Mes lumières, aperçu direct dans Lumières",
+ "version": "2026.12.26.1",
+ "note": "Onglet 3D : arrivée, tenue et départ séparés avec leurs durées, 21 arrivées et 12 tenues, enchaînement d'objets sur un même fond, objets en noir ou blanc, scènes 3D calées sur l'impact",
  "fichiers": {
-  "host.jsx": "4f38acf7b506df128bfdfee9c3cd9ad81987f713f0f82cdff837294e8e28707e",
-  "index.html": "d1d5c1220bb627ef5ec28cec27e0d69c9720876b090866eed98d3e527c0042d0",
-  "transitions.js": "d5ba57b380dc09cf685de379bf5d61edaf5b6d47bc14c657e7ff6d0ed97a6fcb",
-  "apercu.js": "ed891bd1f101b71891a04091862dc52a7cb403492a109a4421cc36a77847313b",
-  "lumiere.js": "bf275552998fb91c5095166cad99414935dca2e0f37ae29c1b357848b70f57f8",
-  "colori.js": "81832c52b2a0622e0e9f73c806427eed626e1aaaac0fad09407ee803f6ae0731",
+  "host.jsx": "0896dfc5a19869981994dfa20c84415ccf50059a5b13b82ae1a805c31d04e840",
+  "index.html": "10ea081b385bec16badd3e87f5166c71562e26dfa05ae953e94630e0a71f7323",
+  "transitions.js": "697a63253693b1bfd67fc4057b8ade812779c1ea134f90758638bdbd6b1234f0",
+  "apercu.js": "69ec9c54406e88e464bb426521357f5a408613cc853dd0145b0f755b96180657",
+  "lumiere.js": "8b8bd7f61cbc7b5825001019f0e1c6039eef72c8dfaf93cb0bb8f1b802297b34",
+  "colori.js": "8b69fcad8ebca9c293cd8a06ba33070cdc3405fa2ef8fd08aa3b6182b16d3674",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
