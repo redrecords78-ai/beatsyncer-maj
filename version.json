@@ -1,13 +1,13 @@
 {
- "version": "2026.12.26.7",
- "note": "Transitions : l'aperçu continue de tourner pendant que tu règles",
+ "version": "2026.12.26.8",
+ "note": "Transitions : l'aperçu caché revient, avec un bouton pour le retrouver",
  "fichiers": {
   "host.jsx": "0b8e198129a9a6e9aa96bf3f3d373619bf66cb9873cb99c96935c68392a98b69",
-  "index.html": "a354175dc07456771572c63c04030992a1b9e275a7f782a2ceb1ed082a969c87",
-  "transitions.js": "fb21f5ddca7b7a0eb85df4f92a0d7efbda6c0bf8c2acee44efd86f289182252b",
-  "apercu.js": "b3cf5ab77198ed057a7a7a752945a254f7ac1cbff4f07ae037a45b33e525b4b4",
-  "lumiere.js": "94efac0ff0a64d918d42e1d1ed14c732ef1b988f98e3d3e66c3d6711c8638304",
-  "colori.js": "5cded0ee512abdbb688503cc69aa517da3762d8a99e73fc1da18dd6220e5b049",
+  "index.html": "2fe7d43c6e3054a6cba6a0078cd39e0ce21e196d5cb6bd0cfee5f486862af32b",
+  "transitions.js": "47fa7bdfaabdc5b107c6d11b98d46c3be10459308fa43ffbca91d39bc1ad4c87",
+  "apercu.js": "c2988572f7dfdc2b596873b21e3af498d5b05cdbd883583a7e8fe7ccf7661ea7",
+  "lumiere.js": "560e337fd5077ee625730daf04fb68e990bf073a2aec85dd640407fc50b876b2",
+  "colori.js": "9866126a219530461071480eb8eae2be8298a1a112b16132b2e2f19f39abc45f",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
