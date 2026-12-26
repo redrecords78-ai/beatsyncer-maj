@@ -1,14 +1,14 @@
 {
- "version": "2026.12.26.15",
- "note": "Suivi de caméra refait : il reconnaît le décor et ignore l'artiste, guidage par un point",
- "commit": "c9bbfde7f6fc480217e739504a26926423963085",
+ "version": "2026.12.26.16",
+ "note": "Suivi refait : lumières collées image par image, objets 3D accrochés au décor, analyse 3 fois plus rapide, reflets ronds et hexagones",
+ "commit": "108d155d2642e8fc89037662173549f0f6f6ef28",
  "fichiers": {
-  "host.jsx": "cd4534a50000cce216530ff4fe58727cf1467640fa5f3c13bae97a815d34c8fb",
-  "index.html": "ea2075f6db20815c0536522c2d6def1625389d4bc86693803cb7d89540e56331",
-  "transitions.js": "a95df355713fa541d15b36a9fe6a58ee7f3bc29ac3e20b720023a2a755946bf5",
-  "apercu.js": "0521f8a0bd0458d2df8137c466296ad1d8d0e7b04dae3dd82781a582d60feeaa",
-  "lumiere.js": "fe987ac892a72c874cbcc4156c03ae9e20df17aa688ed846927b8d2f9b17c6f6",
-  "colori.js": "ae0985b6351a48fed7d5658524a050b180cdaa5ac8b9fda4a0307206d6bd1ec9",
+  "host.jsx": "0f4f46838761a1c3c24a887df04254369b35ae7d19bf09713271b44a79a07d64",
+  "index.html": "cc1722e32b8ccd310e17918ae371f45445234c829335071b6f8b169006568dc9",
+  "transitions.js": "a587de09460700d739854920927d40dd06ee2c6f5e4d59e8e7d6f9909b6dd297",
+  "apercu.js": "2e867b48fc6ccbcb26abf3b5f0397673dfc7aedb96a4739fe0b72a8b71fec440",
+  "lumiere.js": "4c6adf02781f2ee7d22c44ebde19f3d17f21af0c4d8b147d76c5599069caf424",
+  "colori.js": "fcaf012c14d2237e306a46b342873cddc7d11a4c3de28a170fa5ecc028dc7d1e",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
