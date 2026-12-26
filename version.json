@@ -1,13 +1,13 @@
 {
- "version": "2026.12.26.4",
- "note": "Onglet 3D rangé : fond tout en haut, pages Objet, Mouvement, Fond et Taille, objets de projet à part",
+ "version": "2026.12.26.5",
+ "note": "Onglet 3D : ton image s'affiche derrière l'objet, même sur un objet déjà posé, et suit la tête de lecture",
  "fichiers": {
-  "host.jsx": "52fe051b990c220914f3a67971ba32e99a221eacfd137c3fa46d249b9fe55db7",
-  "index.html": "faedd985d19baae5a751ce820c062f0f97c532f9c4c3eadc6e3cddeb948439f8",
-  "transitions.js": "3d02f710e34348416e1e33862beb6ecfb6147aee5104e47d9ac206c0ca2d8191",
-  "apercu.js": "cf67a1e898f1c1b6cb8a8f6da0b2c49b01f5af4a5e382085358ada01ef8ccc7c",
-  "lumiere.js": "4d451bab15c5d357cf1453524c9d2c9e0fedebd7dda4139e8343329c62ca03a6",
-  "colori.js": "3a046a492cf7913d1d6462a88ac4be028c45e32b48658bf04ede51703439e969",
+  "host.jsx": "466f41da184ccc804a626a54627510a3d28bf0b21da46708f1c0feb2fc4ee933",
+  "index.html": "e4b633457cf70266aae319da61ab5fdffdd748f9e2f7e7e74b0581eb20c2be15",
+  "transitions.js": "5b5c2bbf83b8d9ef842b5ed13e58ff247aa743f04c983d0e0d611f88f168e03a",
+  "apercu.js": "1338df5a0df7fd5ee5916facb5906c41480e0d40de1d9b81e4cb9cbce62f9932",
+  "lumiere.js": "6315c6cfe0e92149227444218feec3ed4391486e823a70ee17fdc4db245c6dc6",
+  "colori.js": "95d1ccc7de29e8e4527b97d446b700fa36c25d05164e0a30e839786d33c88f6a",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
