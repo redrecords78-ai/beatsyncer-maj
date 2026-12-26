@@ -1,14 +1,14 @@
 {
- "version": "2026.12.26.21",
- "note": "Sur un mur : avec 4 coins, l effet prend la perspective du mur et reste collé dessus quand la caméra bouge.",
- "commit": "6d1bd735a7ae1d5bdd726b58c60836c9e6032de9",
+ "version": "2026.12.26.22",
+ "note": "Suivi refait : sol et mur suivis d un bloc, bien plus fluides, et ça tient quand quelqu un passe devant. Lumières et objets : tiennent aussi sur les mouvements rapides.",
+ "commit": "eaed35bbac0e2de5ba5f2afa0c2b8cb0ae61076a",
  "fichiers": {
   "host.jsx": "1ebe278d8f4a8ac8d8351c82c9f4a80642e0e254317a7c44c4499e25963bb24a",
-  "index.html": "d4af56b8a25ec16f2d965929eb5c85f3d0d4c47db0502802666bf4bfd7592316",
-  "transitions.js": "ac38828dad027dd7e936a06d001a261620be6ca4a4ddeafb6c02971af07f4a59",
-  "apercu.js": "9a6ccdd925a2e43c36b03e16b5f075a773edd1d0e3bcaf44c6a703d8d779371c",
-  "lumiere.js": "70c031b60029e4fa7508cfdf02bafd216862fe8af72fde5f34295466beb44761",
-  "colori.js": "c301f4001fe9d68de491fc7370339cbb9534e78cb24696892566eefb55e2b8e7",
+  "index.html": "3bbca15d90d51682c1f9af0d7e846f35a0901190392638240947abe8617bbf47",
+  "transitions.js": "1207f10234c1f36142bde0fa0d0904d6246f4c0786199fc98dd2f33b8d0065e9",
+  "apercu.js": "cb2cf1204d40afbb74ee1b45397a6a89841af91663176cb28da940e0d1b12dca",
+  "lumiere.js": "1a44f1e8c19acd8e2d940e4165123cb002b06e63c80cb39a6250784b1dccfc77",
+  "colori.js": "d8fdf45d3d24069a131f5a686957560da175301026e37062a79f99ee1fd1937c",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
