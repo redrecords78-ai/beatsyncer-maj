@@ -1,14 +1,14 @@
 {
- "version": "2026.12.26.18",
- "note": "Overlays refaits : 11 fuites de lumière façon pellicule, 9 poussières, braises, neige et bokeh",
- "commit": "0f8d855ee1e2d402a0725ae86778d4f659e78dac",
+ "version": "2026.12.26.19",
+ "note": "Vrais lens flares suivis image par image (4 styles, 2 couleurs), rubrique Ambiances (gyrophare, stores, néon, orage...), suivi plus stable",
+ "commit": "5f947b1063233ee2ebd2a79221e2aa6899c47ed5",
  "fichiers": {
-  "host.jsx": "0f4f46838761a1c3c24a887df04254369b35ae7d19bf09713271b44a79a07d64",
-  "index.html": "30ff5a11dcfdacc9d0194b3e1744cc64df44709f1aea70d2ea735237154ea088",
-  "transitions.js": "4a71ea002abb328c4a540be3e39088191f3ca26384e3f4e254cc2842c33b6873",
-  "apercu.js": "3999828e8f4c90b83c950dd0e6df674915ab34d314b252d8cebbc47e35ebab63",
-  "lumiere.js": "c17cfe355a1a9f09a8ae58887b5f109d3377444c58c0cf4246958e69b13cc524",
-  "colori.js": "9840179e2024b4d3aa9365525e1daedd7b1b4d90fcca00cb2f9ad8eec8521a75",
+  "host.jsx": "1ebe278d8f4a8ac8d8351c82c9f4a80642e0e254317a7c44c4499e25963bb24a",
+  "index.html": "c5f06a6b53195536173330038ff2b02f5b1102188e4508381678f9e1481cc0b0",
+  "transitions.js": "41d7bbc4af829624f40b31471f8218e0dd6e66ac6c614c7c81b0a65753e965b5",
+  "apercu.js": "8f2b4f08b229c386d452ed9732be0fac30c1da4f7f20d05938d71fd53eec704e",
+  "lumiere.js": "c998709a58accb2b257d3963cf5705e620cdd962741e5f852091f79eb596bfa0",
+  "colori.js": "1253b27d8b9ee654a4bd330e36ba6298c73d36c563e6e76af339f31a59cf1f60",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
