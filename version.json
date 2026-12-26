@@ -1,13 +1,13 @@
 {
- "version": "2026.12.26.3",
- "note": "Bouton Envoyer au Mac : image, passage ou demande du Mac, en un clic",
+ "version": "2026.12.26.4",
+ "note": "Onglet 3D rangé : fond tout en haut, pages Objet, Mouvement, Fond et Taille, objets de projet à part",
  "fichiers": {
   "host.jsx": "52fe051b990c220914f3a67971ba32e99a221eacfd137c3fa46d249b9fe55db7",
-  "index.html": "ef44e472bb35cfc130f6e72405917aa2009dea38868ea6cdf54dce3c8ff04b23",
-  "transitions.js": "0c354a1c413f452508081ca3d9d2baf7ccf8b67c2461cae3a63160f237d20461",
-  "apercu.js": "7106202999cdf0fe38c53563b47d0ee685da58ce987d7f7f20cdfdba68c77d3f",
-  "lumiere.js": "506625b8d473c127c51088efc3fde8535d042a205a31e499dfbc9049ccf89ab4",
-  "colori.js": "212205fd4571623613c18deea2f36c474d5af7888d72fddec5f045e096d2982d",
+  "index.html": "faedd985d19baae5a751ce820c062f0f97c532f9c4c3eadc6e3cddeb948439f8",
+  "transitions.js": "3d02f710e34348416e1e33862beb6ecfb6147aee5104e47d9ac206c0ca2d8191",
+  "apercu.js": "cf67a1e898f1c1b6cb8a8f6da0b2c49b01f5af4a5e382085358ada01ef8ccc7c",
+  "lumiere.js": "4d451bab15c5d357cf1453524c9d2c9e0fedebd7dda4139e8343329c62ca03a6",
+  "colori.js": "3a046a492cf7913d1d6462a88ac4be028c45e32b48658bf04ede51703439e969",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
