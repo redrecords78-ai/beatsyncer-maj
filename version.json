@@ -1,14 +1,14 @@
 {
- "version": "2026.12.26.19",
- "note": "Vrais lens flares suivis image par image (4 styles, 2 couleurs), rubrique Ambiances (gyrophare, stores, néon, orage...), suivi plus stable",
- "commit": "5f947b1063233ee2ebd2a79221e2aa6899c47ed5",
+ "version": "2026.12.26.20",
+ "note": "Effets posés au sol ou sur un mur : dessine la zone, elle suit la caméra et la perspective. Reflets d eau de retour.",
+ "commit": "09c5c76abf88b6fd7d7f7cb39061bf4c27a05627",
  "fichiers": {
   "host.jsx": "1ebe278d8f4a8ac8d8351c82c9f4a80642e0e254317a7c44c4499e25963bb24a",
-  "index.html": "c5f06a6b53195536173330038ff2b02f5b1102188e4508381678f9e1481cc0b0",
-  "transitions.js": "41d7bbc4af829624f40b31471f8218e0dd6e66ac6c614c7c81b0a65753e965b5",
-  "apercu.js": "8f2b4f08b229c386d452ed9732be0fac30c1da4f7f20d05938d71fd53eec704e",
-  "lumiere.js": "c998709a58accb2b257d3963cf5705e620cdd962741e5f852091f79eb596bfa0",
-  "colori.js": "1253b27d8b9ee654a4bd330e36ba6298c73d36c563e6e76af339f31a59cf1f60",
+  "index.html": "a45cb9052c3809950343612d67e533fcf768524a33a8a05ffa9b73551067a54a",
+  "transitions.js": "daef6975c4c0da34bbb970fefcc4aab9d0503496adfb9d4433e98426f42602ca",
+  "apercu.js": "366031617bb9e4c2c7ff2f908be1a88c0d72f835aaf9116b07026dc5b54dab1b",
+  "lumiere.js": "179fcc61de98d96d44b6d86e06c663772c9eae5e11bc09e114d94460a40943b1",
+  "colori.js": "ba432008e5a35db2352d9255b79c1727157efb28199271b80b1ebb689af848b9",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
