@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.24",
- "note": "Deux fois plus rapide : lumières, sol et mur se posent bien plus vite, et changer un réglage ne relit plus le plan.",
- "commit": "2043683e1cb15be1909f9bfa42e1bb1b9db9df55",
+ "version": "2026.12.27.25",
+ "note": "Toutes les lampes : prend aussi celles qui entrent dans le cadre ou s allument en cours de plan. Suivi corrigé quand on part du début du plan.",
+ "commit": "5ace5490abb540e15ed829b41a0cd46ce4c9d501",
  "fichiers": {
   "host.jsx": "1ebe278d8f4a8ac8d8351c82c9f4a80642e0e254317a7c44c4499e25963bb24a",
-  "index.html": "c1170ca09a2ec23cf1620b1e229f4d527b7fbd1a402ae9f6ec2212fd7d305f14",
-  "transitions.js": "2c2ab1e59eda72fcc63e09e0b717cee7a17129c7e000d4ec2a3a36369c17d01a",
-  "apercu.js": "e52d5210a3fa143928ef2ce2a3c5794b92a861db562a6b2c869fd88b7b0b2554",
-  "lumiere.js": "7b8eaf7df684a1e4d0c8b4de7efbde97936a4f3e414f5112ee63dad9d987af59",
-  "colori.js": "b431f2fc47c9b329cbc6f140b3ad931bd89b2376b4833c889797112a24b92dff",
+  "index.html": "392b89807656314107382699dedf074991f6a40cce5a073fd585eb2612e6853e",
+  "transitions.js": "0dea460889201dab6bcfefd3f440c81d87a34251618a5522eba748319ad0e201",
+  "apercu.js": "1f55b6f04da1159c9417600f6e24ef171e1113e13e606fbb0ed8ea972de831ba",
+  "lumiere.js": "a2d5e1b1c72fa8b748148231cb08515b815458c33cb2e281f92027d1dfe8e3d5",
+  "colori.js": "dddfffb8a8cb68a6d220c618748c341c71d06e7497d8bf42ffaf57671ee0f97a",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
