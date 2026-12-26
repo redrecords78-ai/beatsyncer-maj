@@ -1,13 +1,13 @@
 {
- "version": "2026.12.26.1",
- "note": "Onglet 3D : arrivée, tenue et départ séparés avec leurs durées, 21 arrivées et 12 tenues, enchaînement d'objets sur un même fond, objets en noir ou blanc, scènes 3D calées sur l'impact",
+ "version": "2026.12.26.2",
+ "note": "Onglet 3D : enchaînement calé sur le tempo, ordre des objets, nouveaux objets visibles sans rouvrir le panneau",
  "fichiers": {
   "host.jsx": "0896dfc5a19869981994dfa20c84415ccf50059a5b13b82ae1a805c31d04e840",
-  "index.html": "10ea081b385bec16badd3e87f5166c71562e26dfa05ae953e94630e0a71f7323",
-  "transitions.js": "697a63253693b1bfd67fc4057b8ade812779c1ea134f90758638bdbd6b1234f0",
-  "apercu.js": "69ec9c54406e88e464bb426521357f5a408613cc853dd0145b0f755b96180657",
-  "lumiere.js": "8b8bd7f61cbc7b5825001019f0e1c6039eef72c8dfaf93cb0bb8f1b802297b34",
-  "colori.js": "8b69fcad8ebca9c293cd8a06ba33070cdc3405fa2ef8fd08aa3b6182b16d3674",
+  "index.html": "1b1fc5fb2fd1de4e5d2f5b63c0c4df1317ab66bae5068036340fdf2945f39f68",
+  "transitions.js": "4bc29fcfda728ada748e7d77945f4941e4fb57e3fe13a0a487ff297737caeb75",
+  "apercu.js": "ad000038dd7ba4e45ed4687c4cd5bf3f8e10b9034a99a1d64fa2e020ccab16ad",
+  "lumiere.js": "8404524c316c880163df002b675dee05b818c29f23df7438257a8337ad8333b7",
+  "colori.js": "ec7e2c1d94546d249086b9e4666d9eadfcc520193119852ba8cf5121295755d7",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
