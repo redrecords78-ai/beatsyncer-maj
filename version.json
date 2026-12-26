@@ -1,14 +1,14 @@
 {
- "version": "2026.12.26.22",
- "note": "Suivi refait : sol et mur suivis d un bloc, bien plus fluides, et ça tient quand quelqu un passe devant. Lumières et objets : tiennent aussi sur les mouvements rapides.",
- "commit": "eaed35bbac0e2de5ba5f2afa0c2b8cb0ae61076a",
+ "version": "2026.12.26.23",
+ "note": "Lens flares : couleur Auto prise sur la vraie lampe, le flare grossit quand elle approche et se coupe net quand quelqu un passe devant. Nouveau : Toutes les lampes.",
+ "commit": "ba561e6233cf6b7c55cc1fafe2693c53191750e0",
  "fichiers": {
   "host.jsx": "1ebe278d8f4a8ac8d8351c82c9f4a80642e0e254317a7c44c4499e25963bb24a",
-  "index.html": "3bbca15d90d51682c1f9af0d7e846f35a0901190392638240947abe8617bbf47",
-  "transitions.js": "1207f10234c1f36142bde0fa0d0904d6246f4c0786199fc98dd2f33b8d0065e9",
-  "apercu.js": "cb2cf1204d40afbb74ee1b45397a6a89841af91663176cb28da940e0d1b12dca",
-  "lumiere.js": "1a44f1e8c19acd8e2d940e4165123cb002b06e63c80cb39a6250784b1dccfc77",
-  "colori.js": "d8fdf45d3d24069a131f5a686957560da175301026e37062a79f99ee1fd1937c",
+  "index.html": "72bc89f54c58911fdd9bc4439b6072b2bc0f298b9fca0cd26f4b508801be2f57",
+  "transitions.js": "f388cf9bb34e3b8c80e339107d0e469d9103a6e83af54ecfe824cb4c02d7ea51",
+  "apercu.js": "c0a72f0a9cb61b9abdc73dc70f2239d2fb58dc87ef5756841ea9623a4e349d84",
+  "lumiere.js": "6a37746d2b8d001520809b5ff8b6a3035bd6fc9ee64a168372242f150269512e",
+  "colori.js": "29807c059b6519aa06b02638e320eae1f55b7dd048907bc0136bd4101938cddd",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
