@@ -1,14 +1,14 @@
 {
- "version": "2026.12.26.12",
- "note": "Corrige le ralentissement : le panneau ne coupe plus tes calques et ne demande plus rien à Premiere quand ta souris est ailleurs.",
- "commit": "b85a266bd37c2196c21dea40dd3bb9cea6a0c97b",
+ "version": "2026.12.26.13",
+ "note": "Plus de message bleu Image exportée, bouton Adoucir toutes les fins, overlays avec aperçu",
+ "commit": "1973eebf70ee563d3e9f81e5cbb91c672efabded",
  "fichiers": {
-  "host.jsx": "4093b29856a9618b790375375a8aeca2b174ad6679615a2c41d03f42a05eaae7",
-  "index.html": "3a7671252f744ece5f68a52b8a40064412b4611d888635f6eabdd5222cc9d24e",
-  "transitions.js": "d5f9bd31d294e5cc365180fda3aba07ca4b3da1321c4090e9fd1d5d213975652",
-  "apercu.js": "16740873be85094a5fdbca57bc6d242f054970c864971486d54c47dd23c2310a",
-  "lumiere.js": "379bd1b43f3279253b8234f3f7636c9e41ec2a8a9458e8bd68dd6446f0235713",
-  "colori.js": "c5fecb4ca988f23e6db178b31d3f60ca2219e00ac162d93765872bf5f5b5747d",
+  "host.jsx": "cd4534a50000cce216530ff4fe58727cf1467640fa5f3c13bae97a815d34c8fb",
+  "index.html": "b97f4af12c7aef66aa01e6e20da215f6c01b56915bfa62023c60db406a2fc8bf",
+  "transitions.js": "f8aba3b804876b7594f10fffd4aefbb387ffb28c44385a334ba78e9e3d5cf175",
+  "apercu.js": "58904daee37f0aa845e483de87b273d1f226e99abc4853a7a3e8f56fbb78062e",
+  "lumiere.js": "99bd43596b12e0dc8efe8dd8594a578f21588dc2306f912cbd08362b3602a5dc",
+  "colori.js": "bf6135c0330f7166ced6311800743c3cbed0ce950949e30dfe156949eaaf969b",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
