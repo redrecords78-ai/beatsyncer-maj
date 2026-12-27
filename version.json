@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.41",
- "note": "Équilibrer les plans : les néons et les ampoules restent blancs au lieu de virer au jaune ou au cyan.",
- "commit": "3f2773d76fa577d1a1899fd00e76699f1c3f914f",
+ "version": "2026.12.27.42",
+ "note": "Finitions Clip de nuit et Rêve : les lampes et les phares débordent vraiment. Halo et Glow réagissent mieux quand on les monte.",
+ "commit": "7ef6ed69c2d73dacbce22093f39eb4a4eec64be4",
  "fichiers": {
   "host.jsx": "9a25b1fc0582b528f8e985575ccb799f3dd5bb3156b4966d059783592d74e23e",
-  "index.html": "e5ef69443a422b50d371677e71e3532f48a245c5b026da1212c64582202a3bd3",
-  "transitions.js": "a2b3d668e7c8899e8aea25760920f22a5f264c18e51576f720d14fb1797a9ee4",
-  "apercu.js": "947fe110a2170e8e4f4dab98a6e59e478f1f72c43964317167d567088f4b1775",
-  "lumiere.js": "9c88e5dfc59c9a1cf5870b86ef1f96af4780a8ddb3c168a22eb0c6f36504c4c6",
-  "colori.js": "9826ff9f39e524e0dae8fdce087dbb62e6df8d706b8a4719b553a14001b3c410",
+  "index.html": "e33610c479d571d8d462fea1bb35a9ba0e4a6454775ee3d408dd9685bed6a0bd",
+  "transitions.js": "ec6738cc106efba205d0eeea4351cb4e9ea308953e52a15961d8d4efe1ddd12a",
+  "apercu.js": "7f2269fa2c67a96a911eb8fbc07e7a0d5af0870c7bd4f4ed41c3778f1b1cc863",
+  "lumiere.js": "ad0d0691d4b0751312d46e72b531e72323cd2def8d59bfe3f5603234fd35d695",
+  "colori.js": "3602c9eb1a362a0a3c6878248c69b9bea95255094114139e3ca385bda98b0fe5",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
