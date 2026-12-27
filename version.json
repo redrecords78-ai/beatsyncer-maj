@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.43",
- "note": "Textes : réponses plus longues, messages d erreur en français, et ton texte précédent n est plus effacé si une demande échoue.",
- "commit": "2b6c999ea4da4b801989b7ac64be872d0116c393",
+ "version": "2026.12.27.44",
+ "note": "Rythme : une grille corrigée remplace l ancienne au lieu de s y mélanger, et les coupes tombent juste en 29,97 et 59,94 drop frame.",
+ "commit": "85d8b8c5acca312fc3666aba27c9edcd28adfb0c",
  "fichiers": {
-  "host.jsx": "9a25b1fc0582b528f8e985575ccb799f3dd5bb3156b4966d059783592d74e23e",
-  "index.html": "044a153f1e10719eef4e1bb0256f27d08fa90c1ca6a4be00f41f38d9f0b842fb",
-  "transitions.js": "0e9b56f78b1bae7f417ef61c251f6630389de736cefb79aae36a99ae1f87554c",
-  "apercu.js": "dbb2e21d1182e91b82b489327238c95cafc65e7f73a5a28b3ddeeb7fcbde5381",
-  "lumiere.js": "f10d70edf306e4891315423130f545d7c3aeb9bbcf1e832886297dd88dd66c8d",
-  "colori.js": "03d0e4b7a9f50139e6236dc77de14fd07d5f449ef4dfd1155ea435e4f40ba761",
+  "host.jsx": "848e123d7058b5091fba0fc5ae5234b42d8bec02027a7ec81cc15af8505c078d",
+  "index.html": "5352fe35617d88f989e680cf76abc1be7c4e4d1e104dc48c0688f591e81a39e9",
+  "transitions.js": "3314a9e45afcb9614c1c3d1456d8bf490b9a4b8312f445c8e9a2675e4d902640",
+  "apercu.js": "2b3aa21e3a660f65187c1761145f4540c576a3c92f216079652b1bacf0ff32ac",
+  "lumiere.js": "d40ca891c8a8460d5a6c79bf8d7329f3a18b058ac7117cc2f867ca0b6f8545e6",
+  "colori.js": "0de0d76784b303f899e542bbdc82a9c2d5a322f7dcfff5f950382a4c7f6aa0cf",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
