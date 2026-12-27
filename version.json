@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.44",
- "note": "Rythme : une grille corrigée remplace l ancienne au lieu de s y mélanger, et les coupes tombent juste en 29,97 et 59,94 drop frame.",
- "commit": "85d8b8c5acca312fc3666aba27c9edcd28adfb0c",
+ "version": "2026.12.27.45",
+ "note": "Fermer les vides : titres, bruitages et transitions reculent maintenant avec l image, et une musique posée au début ne bouge pas.",
+ "commit": "954c86b0cf9d1a0b90c2ab1edd3e45471dd1c344",
  "fichiers": {
-  "host.jsx": "848e123d7058b5091fba0fc5ae5234b42d8bec02027a7ec81cc15af8505c078d",
-  "index.html": "5352fe35617d88f989e680cf76abc1be7c4e4d1e104dc48c0688f591e81a39e9",
-  "transitions.js": "3314a9e45afcb9614c1c3d1456d8bf490b9a4b8312f445c8e9a2675e4d902640",
-  "apercu.js": "2b3aa21e3a660f65187c1761145f4540c576a3c92f216079652b1bacf0ff32ac",
-  "lumiere.js": "d40ca891c8a8460d5a6c79bf8d7329f3a18b058ac7117cc2f867ca0b6f8545e6",
-  "colori.js": "0de0d76784b303f899e542bbdc82a9c2d5a322f7dcfff5f950382a4c7f6aa0cf",
+  "host.jsx": "e007acf26412769ca8f76e5ae37fb4ebfcc70164e719e93c2dc6693493453f33",
+  "index.html": "f3b4048d68164b2ec6bfc5e3c1dc87cd1e35d925578884715dac1f69029e0a0b",
+  "transitions.js": "bc10350d59597c06a711315df4bd771fa13ab5dfb4866c3044887406afb1f296",
+  "apercu.js": "d0593c859e4a39ae3a607e75fe48d4c8a339f9de3c604c2a0699232581055c92",
+  "lumiere.js": "6cb459966cf069b105a41a2b069c2871b7f7576a679f96498f484684423ab294",
+  "colori.js": "ecd7cf80100b0f3266bdfb4e8cd7e75bdc804a025725271082f4dd5cfd1a53c0",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
