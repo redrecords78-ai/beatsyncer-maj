@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.37",
- "note": "Un flare dont la lampe entre ou sort par le bord de l image s allume et s éteint en douceur, au lieu d un coup.",
- "commit": "3250e8efc8dc5bcbdca81f8c2893bc80dd0d4192",
+ "version": "2026.12.27.38",
+ "note": "Particules : les gros grains flous ont un bord fondu, comme un vrai flocon hors mise au point, au lieu d un rond plat cerné.",
+ "commit": "afd99c83511616832b4a6393c598c31de3e9e89b",
  "fichiers": {
   "host.jsx": "2629805d44d31bf5f9e1cbfc2e8a0b08aa3fe9308af545b682367af252836c21",
-  "index.html": "f6e923c1ec8e8d4628874dc41955a83e2d6ff350dbf7d3cc2e7d3c9647f00b4d",
-  "transitions.js": "d3986ffe88fddc2ab188b8d79c0bdb9553d488fd8a950508ebe94fe24bfc148d",
-  "apercu.js": "4975dfac535cd5c00c3e4f3eb7eca0c410f41afe86f2628aab0e391072eaa985",
-  "lumiere.js": "b18080dcec112d1b196245d1ca94ec0c04c1480e4bcf7ee8680b3a5453c406fa",
-  "colori.js": "ffe80aab61fbc71a4341c9df6894af0d0a4c91619ac68ab680051c4d678411e1",
+  "index.html": "25792371a1f1f10f7f58889bf88682e4a800c0f08124ee8f9373ffca28795fb0",
+  "transitions.js": "f7b5c96d6017cee3ae710283f280595ecac6aeecc599f6f0a0d597af12692a1e",
+  "apercu.js": "5dc2c0db0098ee4bdb2db55bc156208619a0738e50e9760d479fb913e72cc8de",
+  "lumiere.js": "f9de288f290a459b312d98493f071590bd9bc3beebff60c0cea3eb137b51c235",
+  "colori.js": "3f7e481bc6a6d375940cb0a22264c555802bc5cbd609ba795814205aab738017",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
