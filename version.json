@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.27",
- "note": "Particules : le halo des braises s étire avec le mouvement de caméra, et les grains fondent sans bord visible.",
- "commit": "168981bf515353c08d35fcd486ee6431ce90218a",
+ "version": "2026.12.27.28",
+ "note": "Objets 3D : nouveau choix Caméra, Cet endroit. L objet reste collé à ce qu il y a derrière lui, mur ou voiture, sans glisser.",
+ "commit": "dff416caa6170fee487d5b8887998d201b987aab",
  "fichiers": {
   "host.jsx": "1ebe278d8f4a8ac8d8351c82c9f4a80642e0e254317a7c44c4499e25963bb24a",
-  "index.html": "f1d653f57fb5391515194fbd35f8f99c3ff48b7db62c131e9c4f08a95978aedf",
-  "transitions.js": "e4c7ce70ee6ee5eea47df4d5df2f299f51ec7eb6949145428adcf0cb0f8763cf",
-  "apercu.js": "7269d2ff8692e2b5427e7042cb143ce84731eae17f43a3492b39f9ecc26fd7c3",
-  "lumiere.js": "1f80bb59fda88a2e72b4e4f57d6fb67bb0b4c3df43f15f0d7daf4da805ca5542",
-  "colori.js": "c3f85de55ef5baf2926ab13a21972f216a5d8d74a585e7797dfbf1af6f21d934",
+  "index.html": "de7e9c5e1c33e568749e1a8db37328851845954a1a225b3e6560c1c32b0c9c18",
+  "transitions.js": "03ee2a22d968e191c8aec2a405ab3fda817d42cac6d2d68d797238f6b0440649",
+  "apercu.js": "bc41941ec5a28e77fe4310bd530ef76a0b8a6bfe63edf43488f28b0d5b254983",
+  "lumiere.js": "bab6b23bedc4f89522fe2afe28342ce4394bd3a33d8cb4dfe7749c5347e81e46",
+  "colori.js": "02af7bb11fe9eb700ac6c96e3e38e763ecd344b256ef3c42296ea935b5f79251",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
