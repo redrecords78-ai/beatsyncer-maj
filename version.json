@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.53",
- "note": "Transitions : la poignee baisse aussi les reglages, pour voir bien plus de transitions.",
- "commit": "10477b95b7f552241ee30eb4c7d91f90e8dc1a11",
+ "version": "2026.12.27.54",
+ "note": "Nouvel onglet Courbes : pose tes keyframes, choisis une courbe comme dans After, c est fluide sans depasser.",
+ "commit": "dc466323229b8f81e71db539d5859811fd0ab9fe",
  "fichiers": {
-  "host.jsx": "4b70ef3ea48daa88935c79025159544165f44eafa012f86bd667ed7151ca084c",
-  "index.html": "c3ab77e5e0d47011ac25b9184dbd7e9d587ebe764b8a497dd25e4d38f590458e",
-  "transitions.js": "04d87465e1d8f62b8333f41f288f9d609ff8a84f2f670fcce0c3135ed41538ae",
-  "apercu.js": "6a54b69d2f896af141b292bb7be3dfef3283bdd58bd2f9d0444635f31dcb8f80",
-  "lumiere.js": "c41ea5d6af952c0d032b5472bad8a760e05bf905736d2a4ed8793c1ea8bc0beb",
-  "colori.js": "d8c1d3fdfb0373f9443e83be4d2b30a0c5e42442b75a7c12ab57bb1736bd3db3",
+  "host.jsx": "e0f0a53a406d3b20c4cc95b2e409e224703d5ca39245d7945142cbb57a71f309",
+  "index.html": "3b28385c1aac3706c6aba948916c395cbb37536b26a49184738c8fc5919ddc34",
+  "transitions.js": "2cd087c20470ab1d4b401aa7cb72aea1f1df5bc13505f7d98748d9231351bdc4",
+  "apercu.js": "8782c6e6af362ca468997f34cda735bbbccdc9ac40864d935fb08da5e9f16bd3",
+  "lumiere.js": "d74caf16766b202ba197717ed53687259fb3c2706611394b6f017d71c843038e",
+  "colori.js": "1fac04f0a17756787f0acdee482a4760b42025009045fa5f94b06d719f7f23db",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
