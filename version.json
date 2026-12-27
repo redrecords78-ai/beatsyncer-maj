@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.56",
- "note": "Courbes plus sures : tes keyframes d origine ne se perdent plus, plans ralentis justes. Glow et apercu corriges.",
- "commit": "18daee2b41dd010eb815630635dad839550d5910",
+ "version": "2026.12.27.57",
+ "note": "Montage mieux protege : fermer les vides, modifier un overlay ou un objet 3D, sons et coupes corriges.",
+ "commit": "5b2bd72224d1c34479b3f73f939f8bcbe19b0d62",
  "fichiers": {
-  "host.jsx": "931160deee49b671b408c838f8287a583a1516f2016440608aae347ad9e36244",
-  "index.html": "eae23c451c90e0f20641c5e8f248a6b396fab6657a8888b87562cdc02cb77b5c",
-  "transitions.js": "f3c6ed36607872e4c66c7f0e13c7778b37cc0f8b7ca78b08448ebb21cb209321",
-  "apercu.js": "4ac2ff6aff7a28962c45e699027b0b9093d6b60239e451da96f26772b3f2858c",
-  "lumiere.js": "5ef8393b60bd3c44c6cfcd971a535266617e6eba12c1c912ebe44e326c1009a5",
-  "colori.js": "d04b8ee31b62c71a2d5297487ecbb77208a7c01bf775b150cf7099c06a630db9",
+  "host.jsx": "9988b9f0d8b20c75b4df3361787e3b62c2bc00c41d5ff5f383535c2d81b38ffd",
+  "index.html": "fee851c3e5c69ede255db9c5c3bf12c26088f8c353e2499a25bee28a021c250a",
+  "transitions.js": "8e8d6ff46bce7f6eb4f1de0d910ada9e70995ea237a1d9656e14b5b6f5ab49ed",
+  "apercu.js": "306e261d5445590fcaf2a05b9eaaa8f73b9b82471860de7d94d275f848f9a633",
+  "lumiere.js": "6171192b282045777067c5eff3c718e00f2cbfc84b4f4f3d467f70dfb0fdd9d1",
+  "colori.js": "d66a3082f269401a3c8112ac96b9c6e9244de0fe677993762a69e2adec1c0f58",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
