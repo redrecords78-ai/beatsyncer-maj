@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.64",
- "note": "Etirement : quatre flashs en negatif bien visibles",
- "commit": "9128c8b3ebf5a2227986780e94d153405e7d55c3",
+ "version": "2026.12.27.65",
+ "note": "Etirement refait : rythme avant la coupe, negatif noir et blanc sur toute l image",
+ "commit": "5bfba04fc9da092239c175e59a8d1da0882c31a8",
  "fichiers": {
-  "host.jsx": "331e0f4990c2092752753ceb8d2ffb318ae8e61fa3531a7d56bde9482ace08a1",
-  "index.html": "c8fd3c87a0d457a6bf416ef372aa28846c2f99578ba6111f77932ef32c5e5d98",
-  "transitions.js": "d09c10e44c89679a3e41e2612aad373782ded9e0da58a2cead026859499fd14f",
-  "apercu.js": "4dd4b2ae4bc028b4f3335f5cd5e5643056d14f28c2e11530ab6ffef2eeea4c97",
-  "lumiere.js": "66f4fe9e168452c793bf4d420420c02f9d5a0c26bea45f71479dfdbd131c5340",
-  "colori.js": "4afd515496cf54813a9e442ea3fdd0cfafc330ac5955198744cbca531a4df946",
+  "host.jsx": "9896c40302a6a689687d17a2551458d1b8bf8dbcae6f4b333a570f5b967b13d2",
+  "index.html": "bc97eee30d3a22841a4c54cb7c5c98edffcf9a26a140624b2062e6750be37a3d",
+  "transitions.js": "ba3ee7b084f0d75b63f22964904fd35a86ed6b683c5d2209f328821995d6b928",
+  "apercu.js": "dafba90c9c92818de8ad581a8d7556ad310fab877eb0c364ae8c5b1254c8d7b2",
+  "lumiere.js": "1fccfaba703dfe5e588b01613b1e379d8109b8a69e3cd8674267b09c8c480d32",
+  "colori.js": "5e4883373cff56949c7ffa386aef7271e629dc21e536a3006bb1036d0600865a",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
