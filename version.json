@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.55",
- "note": "Nouvelle transition Zoom Explosion Avant : la camera avance au lieu de reculer.",
- "commit": "45ee9be305d258e0cc0fbff845e88019a87258dc",
+ "version": "2026.12.27.56",
+ "note": "Courbes plus sures : tes keyframes d origine ne se perdent plus, plans ralentis justes. Glow et apercu corriges.",
+ "commit": "18daee2b41dd010eb815630635dad839550d5910",
  "fichiers": {
-  "host.jsx": "e0f0a53a406d3b20c4cc95b2e409e224703d5ca39245d7945142cbb57a71f309",
-  "index.html": "65e771636c518ee19a25f4ebd7a041b304f8f3f6d2c4d7b59ea62893fc331080",
-  "transitions.js": "5a23937a15ee31755d6591ad657d63dad8dda3413a6a48f6d9a4e290e23aed94",
-  "apercu.js": "abdcb5913d9ace6c29faa7892c2bdd86305c77afc472277be3c8f47ca10639f9",
-  "lumiere.js": "938edeb876d62841f90954be5eeb765002a04d90f9608fadb3d871b8ed1229f5",
-  "colori.js": "18929c96c1936521bd853349308414edd7f5fda4d1b5f648d8c55493eec9e4e9",
+  "host.jsx": "931160deee49b671b408c838f8287a583a1516f2016440608aae347ad9e36244",
+  "index.html": "eae23c451c90e0f20641c5e8f248a6b396fab6657a8888b87562cdc02cb77b5c",
+  "transitions.js": "f3c6ed36607872e4c66c7f0e13c7778b37cc0f8b7ca78b08448ebb21cb209321",
+  "apercu.js": "4ac2ff6aff7a28962c45e699027b0b9093d6b60239e451da96f26772b3f2858c",
+  "lumiere.js": "5ef8393b60bd3c44c6cfcd971a535266617e6eba12c1c912ebe44e326c1009a5",
+  "colori.js": "d04b8ee31b62c71a2d5297487ecbb77208a7c01bf775b150cf7099c06a630db9",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
