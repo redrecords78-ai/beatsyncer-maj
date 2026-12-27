@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.47",
- "note": "Sélection par cadence : lue directement dans tes fichiers, plus rien à installer, et les ralentis ne prennent plus tous tes rushs en MP4.",
- "commit": "7d2f2ceee79b43750ad831c1557003434b706de9",
+ "version": "2026.12.27.48",
+ "note": "Sons : un conseil quand tu changes la vitesse d un choc, pour qu il reste net et pile sur la coupe.",
+ "commit": "beb341413ae75bfcf767d5295305a2378dc9e453",
  "fichiers": {
-  "host.jsx": "42350ea38ac2be721e7754189cf1d721bf79d3690a4f3f98384d3d9ae4ad1230",
-  "index.html": "68fe94d094204b55aa2ec5cdcddd525c052772baac10101fcf324a611e8ce3f7",
-  "transitions.js": "7914092883d0b51bc8e2b59d459fc9d10ecdb9c923e4c16c92b29ecd6f5be75c",
-  "apercu.js": "b33722b914a8e6f7f0d4c3190ab432b5384ffb279137c27ac9a7c4fa2a0468ab",
-  "lumiere.js": "3df5eeb3046111105a4c14b75dab7517a88135fa147deffc79dd13062441c1b2",
-  "colori.js": "e7ea118b90fe594651b37d589c79d8e9bd5ce3cf111e69d0bac1c32027dd85ae",
+  "host.jsx": "76c4d97fcea5e7a0659964879774faadfb93bd6616138c6a4da98ca55b6830d1",
+  "index.html": "6553bc8899ef65eaeafadde80c12e8d5cb8c5efb8447a65d989eec9586fdd1f0",
+  "transitions.js": "204c1faad6986db7aa1c350c0d0e40ff9d7ffd0a8641e00ec579748a33090d04",
+  "apercu.js": "30f3bfa3d18ce66c3bb87b7ead4114e4157830c4ce8364d5e22c6788ce443485",
+  "lumiere.js": "99f8210416c2c167864a6bee28569fd716719375323998427796567f914b9fb5",
+  "colori.js": "e77527ef6ca16dac01c7c017119fe9292e06311f69b18015a3793cea5d3b651b",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
