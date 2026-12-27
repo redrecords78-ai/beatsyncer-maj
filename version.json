@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.60",
- "note": "Panneau plus leger pour Premiere, sons cales sur leur vrai choc, corrections pour le PC et les sequences qui commencent a 1 h.",
- "commit": "f76b72ba085607feef87382a6161f7b926bb7182",
+ "version": "2026.12.27.61",
+ "note": "Panneau plus soigne : apercu toujours visible meme en petit, onglets lisibles, teintes en arc en ciel.",
+ "commit": "2ad62ecec711afbec5b76cc8dca125351da114f1",
  "fichiers": {
   "host.jsx": "0ff538acc0235babb6ee67ea5a632bd04fdd5dec28f6b440f3e6c85e95a8d45b",
-  "index.html": "d76b63e0e2ee8e694e3fec59a3db244f629c64c0a00fc182783d86e18c74b148",
-  "transitions.js": "8e506fc24fe605b54d8fe9dcdc8c09b9b8a70a32219166c06a6fe6b2d9bab2ea",
-  "apercu.js": "c7d7011dae65d4c225ad89fc3856977dc2fc9b6c2a2221a327f660d882fa7331",
-  "lumiere.js": "5a5ae7cc55eb9514a909c9f695ab52354ae857ed090b049f0a23616a72ab1c64",
-  "colori.js": "9a549b3ba43a77675302e35ab3a07762bd7ef29f8c18b67f636aa74d73003321",
+  "index.html": "148089aa4c87bd3074ca278af9be70a72552b024d6c893b5856652408797ce33",
+  "transitions.js": "6d80598bb7bde6ace2eb69d85a252f7253c86fd1106571233eae701ffd9a9fe0",
+  "apercu.js": "ea85d6ca3dc8a1e104743c6233fb20690dec87967017c7f7a2dde0c7b5801556",
+  "lumiere.js": "cdd2397ed2aed581ea0e01d743d235095e7f933ab086a0c153903a32d2a3da87",
+  "colori.js": "4714defbd82f3a28961ca3c9034ce431f0acf4eb64b237b8f6128e65d37b9d41",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
