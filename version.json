@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.51",
- "note": "Lumiere : Glow des lampes (seules les lampes brillent, dosage et couleur au choix) et suivi des flares bien plus fluide.",
- "commit": "378d14fa0ee008bd270dd568aa32383c223dfea6",
+ "version": "2026.12.27.52",
+ "note": "Les effets se posent la ou est le curseur, plus sur la coupe d a cote. Glow plus fluide sur les plans longs.",
+ "commit": "1464a1c499b531cc1cd79cff520015356e10e82c",
  "fichiers": {
-  "host.jsx": "9da0d9a2ff9cd7000bbaa7dcaf3a9f20d61964bfabb8494eea90510a6ad46f25",
-  "index.html": "c620ebdc9ee9c8da44ba574987254d6cc4eac0a7c1e580c441bf9a5febf853b8",
-  "transitions.js": "cee4d01465d72265a74cc33c4c639c751d2301368969fa5ff475e7299af8d794",
-  "apercu.js": "fa78296e573fbf463b00c134e611062ea4be5e930871c39eaa350d0c3ddfca8a",
-  "lumiere.js": "5371af51e37c488da47cf56be9313e57ae8a8a119a90c786a63e5d9568e4d831",
-  "colori.js": "4bf118ff1bfce1a1ea7db21a2e18be8241b1273d059eab040f729d6a9f4cd206",
+  "host.jsx": "4b70ef3ea48daa88935c79025159544165f44eafa012f86bd667ed7151ca084c",
+  "index.html": "7fb4d898b7a5ee591dbc989369190cf949a86b5c81be310dbbb603732bb5e31d",
+  "transitions.js": "5d50c0da533f140c98cd734cbd462835fa5c1b09e097d0fe0b803e65aa532591",
+  "apercu.js": "013f2a110fefa288df6466d17f963db54ff69ef51590e74f53f85e5420a217da",
+  "lumiere.js": "db40ad4f5e3bd056b8a5abffe3bfcb478f3272c5afa34cb58a982623cb70db92",
+  "colori.js": "c8fbb4595a0adb92bcfee405f9d6513f29a4124d18487435ff41dfe9cb29d458",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
