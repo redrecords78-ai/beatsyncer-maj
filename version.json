@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.59",
- "note": "Transitions plus propres : plus de trou au bord de l image, fins de themes et flous plus doux.",
- "commit": "ad260ae3821092982a4ee6fc52ccb3e59f294a6f",
+ "version": "2026.12.27.60",
+ "note": "Panneau plus leger pour Premiere, sons cales sur leur vrai choc, corrections pour le PC et les sequences qui commencent a 1 h.",
+ "commit": "f76b72ba085607feef87382a6161f7b926bb7182",
  "fichiers": {
-  "host.jsx": "62f7ffae67b1489e315912d62bd875fc27d4e6a01de91174b293b8b3e8fe3915",
-  "index.html": "25f5cb03bce79f27bb477078005c1c60fab411e825b818a4392d4e1d85d46f24",
-  "transitions.js": "43eea6d91e033557a2f344e47510a538f9d595b22e0a9a71faf7e909cc03e9e6",
-  "apercu.js": "fd9da9dd1f6e50b2b804514875713a410cc257533d0b7fd54946cd66d2489811",
-  "lumiere.js": "7f895daa29a9782388fd7f89effb82368f66addfbe52356a6db1d828743a454c",
-  "colori.js": "0ea7f701bdbb129819eb623dd06aafb2c9068bf6a3f1b88ac7f052260c384a3d",
+  "host.jsx": "0ff538acc0235babb6ee67ea5a632bd04fdd5dec28f6b440f3e6c85e95a8d45b",
+  "index.html": "d76b63e0e2ee8e694e3fec59a3db244f629c64c0a00fc182783d86e18c74b148",
+  "transitions.js": "8e506fc24fe605b54d8fe9dcdc8c09b9b8a70a32219166c06a6fe6b2d9bab2ea",
+  "apercu.js": "c7d7011dae65d4c225ad89fc3856977dc2fc9b6c2a2221a327f660d882fa7331",
+  "lumiere.js": "5a5ae7cc55eb9514a909c9f695ab52354ae857ed090b049f0a23616a72ab1c64",
+  "colori.js": "9a549b3ba43a77675302e35ab3a07762bd7ef29f8c18b67f636aa74d73003321",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
