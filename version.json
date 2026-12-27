@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.68",
- "note": "Passage dans un objet : le plan suivant bouge deja dans le trou, plus d image figee",
- "commit": "18db2cfea3161e2fcd2c9081b387e9d1c6cd7226",
+ "version": "2026.12.27.69",
+ "note": "Colori en direct pendant que tu glisses, et plus de fenetre Encodage : le panneau ne prend plus de photo tout seul si l ordi est lent (bouton Mon image)",
+ "commit": "918cf901a3643abd51e93261123706506ec72b06",
  "fichiers": {
-  "host.jsx": "3142576088595143151730fe35435afe3b1957d3310a9471d9866a5edeb54662",
-  "index.html": "cfc9694441bac1a14208764281edf059a81dca0796bfd25d799b1f10d08ce726",
-  "transitions.js": "664f1dec4a424deebb1ebad25719bae2ae94841e99335ea100f1e87315c01071",
-  "apercu.js": "35ce1d8cec143f43aecf9ca350f6e457adfcce9aab47f37e6cc7f9f23647e28e",
-  "lumiere.js": "f6a381445ae803142b3b8545b87051fc0781037fb6ba332194945e4abb5a950e",
-  "colori.js": "a92fcbc4e64aa0cd777c09db667f8ff9417dcd72fd4658c874cabb6af563d13a",
+  "host.jsx": "fd90babdfcfa8f8eaa2d11d067d2b9064809ea2539781084a507f04fbe56f407",
+  "index.html": "29397dc191ae9ba090562e591c4c806a2311a4ced3d711484b9f0f50e4cad983",
+  "transitions.js": "1c0dfe33aa7275b1bccac71e2a40164500e7ae909721caa1e64b99f6fdebceeb",
+  "apercu.js": "01e98ed28a8a43da1b3deac2c47d062b39e2d54eef0bb9b07438583cd77e966c",
+  "lumiere.js": "e8987da920ac80ec8a9d789c9ca363a05a95769f4386e615219a9f1d4aae59a0",
+  "colori.js": "aa1be18d0f9641ab3b04a9ffb5671aea7befa6bb57f1ce43b088b6966de9d824",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
