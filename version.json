@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.54",
- "note": "Nouvel onglet Courbes : pose tes keyframes, choisis une courbe comme dans After, c est fluide sans depasser.",
- "commit": "dc466323229b8f81e71db539d5859811fd0ab9fe",
+ "version": "2026.12.27.55",
+ "note": "Nouvelle transition Zoom Explosion Avant : la camera avance au lieu de reculer.",
+ "commit": "45ee9be305d258e0cc0fbff845e88019a87258dc",
  "fichiers": {
   "host.jsx": "e0f0a53a406d3b20c4cc95b2e409e224703d5ca39245d7945142cbb57a71f309",
-  "index.html": "3b28385c1aac3706c6aba948916c395cbb37536b26a49184738c8fc5919ddc34",
-  "transitions.js": "2cd087c20470ab1d4b401aa7cb72aea1f1df5bc13505f7d98748d9231351bdc4",
-  "apercu.js": "8782c6e6af362ca468997f34cda735bbbccdc9ac40864d935fb08da5e9f16bd3",
-  "lumiere.js": "d74caf16766b202ba197717ed53687259fb3c2706611394b6f017d71c843038e",
-  "colori.js": "1fac04f0a17756787f0acdee482a4760b42025009045fa5f94b06d719f7f23db",
+  "index.html": "65e771636c518ee19a25f4ebd7a041b304f8f3f6d2c4d7b59ea62893fc331080",
+  "transitions.js": "5a23937a15ee31755d6591ad657d63dad8dda3413a6a48f6d9a4e290e23aed94",
+  "apercu.js": "abdcb5913d9ace6c29faa7892c2bdd86305c77afc472277be3c8f47ca10639f9",
+  "lumiere.js": "938edeb876d62841f90954be5eeb765002a04d90f9608fadb3d871b8ed1229f5",
+  "colori.js": "18929c96c1936521bd853349308414edd7f5fda4d1b5f648d8c55493eec9e4e9",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
