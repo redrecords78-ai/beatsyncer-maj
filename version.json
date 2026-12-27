@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.38",
- "note": "Particules : les gros grains flous ont un bord fondu, comme un vrai flocon hors mise au point, au lieu d un rond plat cerné.",
- "commit": "afd99c83511616832b4a6393c598c31de3e9e89b",
+ "version": "2026.12.27.39",
+ "note": "Objets 3D : le réglage qui assombrit le fond enlève exactement ce qu il affiche. Avant, il écrasait les ombres.",
+ "commit": "4e45a6c92d560faa37521d6c781701ff314c359b",
  "fichiers": {
-  "host.jsx": "2629805d44d31bf5f9e1cbfc2e8a0b08aa3fe9308af545b682367af252836c21",
-  "index.html": "25792371a1f1f10f7f58889bf88682e4a800c0f08124ee8f9373ffca28795fb0",
-  "transitions.js": "f7b5c96d6017cee3ae710283f280595ecac6aeecc599f6f0a0d597af12692a1e",
-  "apercu.js": "5dc2c0db0098ee4bdb2db55bc156208619a0738e50e9760d479fb913e72cc8de",
-  "lumiere.js": "f9de288f290a459b312d98493f071590bd9bc3beebff60c0cea3eb137b51c235",
-  "colori.js": "3f7e481bc6a6d375940cb0a22264c555802bc5cbd609ba795814205aab738017",
+  "host.jsx": "9a25b1fc0582b528f8e985575ccb799f3dd5bb3156b4966d059783592d74e23e",
+  "index.html": "52b645f0f7f4ac1fe751f7a9024b8e2d5bae097e274abafeb1880fde781df6ed",
+  "transitions.js": "5f958aab719299d26a01f0a81f7b640d86f17421d91ecc2e4ce2e1f254c9d245",
+  "apercu.js": "898caa2ef4c2cf44aefdf7a2d24192eb953448647901c0316b256c9c07487dbd",
+  "lumiere.js": "5038890058af6891ba05e189dc3859d3e4569b64b132c4b306bac7c9859aa4f4",
+  "colori.js": "4fba78864f9f79657d10c62179e4fc0c1c2baf806801f636f80e3e00d84151f1",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
