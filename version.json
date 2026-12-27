@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.33",
- "note": "Nouveau dans Lumières : Reflet au sol. La lumière du flare tombe sur le vrai sol, sous la lampe. Place le petit trait blanc là où le sol commence. Corrigé aussi : un flare pouvait baisser un instant quand la lampe approchait.",
- "commit": "7be698e398c2b618d50e86469cb07ea4aa3e7d2a",
+ "version": "2026.12.27.34",
+ "note": "Reflet au sol : le trait se place tout seul, sur chaque plan. Trouver une lumière et Toutes les lampes ne prennent plus une carrosserie, une casquette ou une affiche claire pour une lampe. Pose un peu plus rapide avec toutes les lampes.",
+ "commit": "11ca13333284f59a71093d08615bf8201dfc546f",
  "fichiers": {
   "host.jsx": "2629805d44d31bf5f9e1cbfc2e8a0b08aa3fe9308af545b682367af252836c21",
-  "index.html": "4f97f5f7f89e5ebdc119da7728bb33c8904e2ba11089aec4245608a73c199169",
-  "transitions.js": "29308146aef89d762870c7a9e85b1cb27e6027ce7a0e9ea20be9959c68bdad99",
-  "apercu.js": "44dfdcbbd12a030782f5711157cdab58e029a1bc90b75bf9b7621f81a0ea31a4",
-  "lumiere.js": "3b3999b30bf149c713f6038356481f25ced9533b8cb76178d66561f781325ab7",
-  "colori.js": "02672a6c020a9b39799410ee0666f9f050a8d52ae1c737aec64038510d4f3871",
+  "index.html": "e85cb1105186ee53932a704fc4c9bb010787b3ec99da5778dc457d45cccaabff",
+  "transitions.js": "28c346b7ab97ff2c2c8b002279d473099f5003c34543209ac11f68705c985ea1",
+  "apercu.js": "8bb28e4e22e52d7f1daa35f1e94fe7ad17384defbe432c9f013a2d3601b58ed8",
+  "lumiere.js": "1a9a15da04c6d2ced66fa51338886687f8c122bea9861603acc950ffda1eccf6",
+  "colori.js": "377b77c10967cbc0e011ca46c583ac48dde39ffe11fd1fbe23abd9a944968ef0",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
