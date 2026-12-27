@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.57",
- "note": "Montage mieux protege : fermer les vides, modifier un overlay ou un objet 3D, sons et coupes corriges.",
- "commit": "5b2bd72224d1c34479b3f73f939f8bcbe19b0d62",
+ "version": "2026.12.27.58",
+ "note": "Colori bien plus fluide et 5 nouveaux styles. Nouvel effet Contour dans Lumieres. Glow sans traces en plein jour.",
+ "commit": "61fed5f5ca2dc435182a3da5293f3186e0c67338",
  "fichiers": {
-  "host.jsx": "9988b9f0d8b20c75b4df3361787e3b62c2bc00c41d5ff5f383535c2d81b38ffd",
-  "index.html": "fee851c3e5c69ede255db9c5c3bf12c26088f8c353e2499a25bee28a021c250a",
-  "transitions.js": "8e8d6ff46bce7f6eb4f1de0d910ada9e70995ea237a1d9656e14b5b6f5ab49ed",
-  "apercu.js": "306e261d5445590fcaf2a05b9eaaa8f73b9b82471860de7d94d275f848f9a633",
-  "lumiere.js": "6171192b282045777067c5eff3c718e00f2cbfc84b4f4f3d467f70dfb0fdd9d1",
-  "colori.js": "d66a3082f269401a3c8112ac96b9c6e9244de0fe677993762a69e2adec1c0f58",
+  "host.jsx": "62f7ffae67b1489e315912d62bd875fc27d4e6a01de91174b293b8b3e8fe3915",
+  "index.html": "588d51bb402689ae54ab86e172e0b65952bc4af1646821fee07378032e8db77b",
+  "transitions.js": "7a92bfa3518592b99a35e3a21934b12a9af606c869ae88e62cc4692592527006",
+  "apercu.js": "14521d44b537ee8f441fd16e7b8806cb54cef68addef91ca70034bc9f7401924",
+  "lumiere.js": "2aba983196fed32a85191a3f48e59be8662fc9eb9ce28387d620f000c569f085",
+  "colori.js": "e45114587d7fd5d50ad44cef0159c937c8607da68c5d2e2518115b5c4fe4163c",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
