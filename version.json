@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.26",
- "note": "Particules et objets 3D accrochés à un point du décor : bien plus stables quand la caméra zoome ou tourne.",
- "commit": "7656cbe5be7dc2fb7da29666a26c2d8e3793cbe7",
+ "version": "2026.12.27.27",
+ "note": "Particules : le halo des braises s étire avec le mouvement de caméra, et les grains fondent sans bord visible.",
+ "commit": "168981bf515353c08d35fcd486ee6431ce90218a",
  "fichiers": {
   "host.jsx": "1ebe278d8f4a8ac8d8351c82c9f4a80642e0e254317a7c44c4499e25963bb24a",
-  "index.html": "16144f94691b2395d498d0c6d1017540da454e766ae4538d108caadc0e4295cb",
-  "transitions.js": "f027f459d188d8bfa8ef0c692d265aae557fcdc56c8a39977f7b189da454d4f4",
-  "apercu.js": "8161b5c31f8101659b544b0cd46cbbe1a45d2823f56be1071b8bffa7d9889c1c",
-  "lumiere.js": "994b67bef013f3dc68742a05c64a6e2331678032ef9e878618266061317c56db",
-  "colori.js": "4d192a63ee0beaf6ff78947b4d49bb9d7fa3ad589588a2d4a57d3c56ff1a1bc8",
+  "index.html": "f1d653f57fb5391515194fbd35f8f99c3ff48b7db62c131e9c4f08a95978aedf",
+  "transitions.js": "e4c7ce70ee6ee5eea47df4d5df2f299f51ec7eb6949145428adcf0cb0f8763cf",
+  "apercu.js": "7269d2ff8692e2b5427e7042cb143ce84731eae17f43a3492b39f9ecc26fd7c3",
+  "lumiere.js": "1f80bb59fda88a2e72b4e4f57d6fb67bb0b4c3df43f15f0d7daf4da805ca5542",
+  "colori.js": "c3f85de55ef5baf2926ab13a21972f216a5d8d74a585e7797dfbf1af6f21d934",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
