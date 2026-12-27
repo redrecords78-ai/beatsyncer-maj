@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.49",
- "note": "Rushs : bouton Remettre comme avant apres Fermer les vides et Caler sur le drop, car Ctrl+Z ne les annule pas.",
- "commit": "70fff9a23c1222bc2aed35d76f295a63ab8c9445",
+ "version": "2026.12.27.50",
+ "note": "Lumiere : l apercu reste fixe en haut, seules les options defilent.",
+ "commit": "adeef820f6898f6a59280882afd10199cfb83911",
  "fichiers": {
   "host.jsx": "2c8ffd50cc5f16e7c384286cc7de9b08b9153ac8d1b7c3c5aea003f132716413",
-  "index.html": "9303e7a6740e3f5c4577125e6c93448387dfe3f79b3b46593446d7629f0b50c8",
-  "transitions.js": "b4ea3064c6ba288034ae1c118f3905a39c3a7435706c917bc96cc92fd08c6af8",
-  "apercu.js": "bd3243ad2221b9ac6fd73c89b25cbb247a64d406e603faf221f3b585274f9d72",
-  "lumiere.js": "f0d91f7e56f4ce463c6e8d70077894dab22293885e1eca42b93c384f61b01dd5",
-  "colori.js": "acb3a5ea8aa132d2508a7495251f4d738e4cc221bf87bcac35cd4ccebc44a4f9",
+  "index.html": "7876d8fbf5f8fcc52325e0ca9bef1096082fa7e6572d80664c7b1fa4a9f0b612",
+  "transitions.js": "db28f2a4f1b79925a0de5f6dbdc55c2ed9c1f9569be072870279e702219c247d",
+  "apercu.js": "15ada970ba0d21612d226b2be988a581874a25192b7fb29706f824c5f04febca",
+  "lumiere.js": "703fbf8538cb055b787842cfe627a34ffe677ec5183708362f215dafff23cf79",
+  "colori.js": "fa168c28342d1dfd079b9de39d543a448028d37a800cf01631025efa6ccd9029",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
