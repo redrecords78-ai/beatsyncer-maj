@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.31",
- "note": "Le panneau ne dérange plus Premiere pendant qu il travaille, et Envoyer au Mac joint un bilan des durées et des erreurs.",
- "commit": "ef7a87d9615a7576b418544957d15ea587295fde",
+ "version": "2026.12.27.32",
+ "note": "Important : le suivi lisait parfois l image d à côté. Corrigé pour les flares, les particules et les objets 3D. Repose ceux qui glissaient.",
+ "commit": "29b89dfeb012646ba92efbfe196c328d9c64d748",
  "fichiers": {
-  "host.jsx": "25a317dd02ad81bd0e2127d970657534d4c0a7630e5ef984cec63ded2ed5f1be",
-  "index.html": "fbc687b14f3fb0b8529f1b529d0e7c24a6cd5b936ca5e5a56ff9234f304a2f21",
-  "transitions.js": "ae3f386d9b52d08302c64fe8af12b12bad6c0a52dffc1ce374c0a08996c21e16",
-  "apercu.js": "eea526f56b42d74dca862d8b5936263e9729ce1a552faa6e2e737e22d74d46a1",
-  "lumiere.js": "8e6f54259cc656cce35b48c7776c4dad55222eec6489feddcb8262253cce129d",
-  "colori.js": "4606e6f5ee2fb35eacb1c8f0cadf36afd0bddf4bd487c4e1979c538eb58f38f1",
+  "host.jsx": "2629805d44d31bf5f9e1cbfc2e8a0b08aa3fe9308af545b682367af252836c21",
+  "index.html": "a34d92cb902642da1fe719775e3a47be91f70af8c9ef767492c16fb8ea694bf6",
+  "transitions.js": "71fe291b358fa55aa43d85b7406d11ea5a42e60cabced70097b6763bcdd6735a",
+  "apercu.js": "e949cd589a2ee6ca74e093c6d02ac614b037ab6720393fec2b935882e71365fc",
+  "lumiere.js": "7958a6505e6d1e9b66a17f6bd6f9133c1053136031ae977b5cbe5ffb0eb4ffb9",
+  "colori.js": "44bcdf0504cab62993dee1fe4b5fb5df02c23d7030242922f27a23e675af2543",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
