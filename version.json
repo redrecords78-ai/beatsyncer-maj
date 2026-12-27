@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.34",
- "note": "Reflet au sol : le trait se place tout seul, sur chaque plan. Trouver une lumière et Toutes les lampes ne prennent plus une carrosserie, une casquette ou une affiche claire pour une lampe. Pose un peu plus rapide avec toutes les lampes.",
- "commit": "11ca13333284f59a71093d08615bf8201dfc546f",
+ "version": "2026.12.27.35",
+ "note": "Les flares accrochent maintenant les feux rouges et les lumières colorées, avec leur vraie couleur en Auto. Trouver une lumière ne propose plus une casquette ou un parapluie quand il n y a pas de lampe.",
+ "commit": "ae54269fb7df2ed05250346178ed4dba4a400b8d",
  "fichiers": {
   "host.jsx": "2629805d44d31bf5f9e1cbfc2e8a0b08aa3fe9308af545b682367af252836c21",
-  "index.html": "e85cb1105186ee53932a704fc4c9bb010787b3ec99da5778dc457d45cccaabff",
-  "transitions.js": "28c346b7ab97ff2c2c8b002279d473099f5003c34543209ac11f68705c985ea1",
-  "apercu.js": "8bb28e4e22e52d7f1daa35f1e94fe7ad17384defbe432c9f013a2d3601b58ed8",
-  "lumiere.js": "1a9a15da04c6d2ced66fa51338886687f8c122bea9861603acc950ffda1eccf6",
-  "colori.js": "377b77c10967cbc0e011ca46c583ac48dde39ffe11fd1fbe23abd9a944968ef0",
+  "index.html": "732f3119fdbb8c1036c019810a682990f941c66b04a62a226eda00249e480b4a",
+  "transitions.js": "cf985590f4fa7ceab534a444d101ed9bdfaa00641d894a03ab5e6338ae325cc1",
+  "apercu.js": "7d4aaabdff9b4451302981b65376c508e43579da7d78b581239566d653c2e1d2",
+  "lumiere.js": "f8e621a1f7350cbf9207cb79275e49699989807d6766050ce2d1670cb7390675",
+  "colori.js": "5918816f5b160718958c3757513c00630235ca42301882e65ff90839a0006fd7",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
