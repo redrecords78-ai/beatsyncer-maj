@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.58",
- "note": "Colori bien plus fluide et 5 nouveaux styles. Nouvel effet Contour dans Lumieres. Glow sans traces en plein jour.",
- "commit": "61fed5f5ca2dc435182a3da5293f3186e0c67338",
+ "version": "2026.12.27.59",
+ "note": "Transitions plus propres : plus de trou au bord de l image, fins de themes et flous plus doux.",
+ "commit": "ad260ae3821092982a4ee6fc52ccb3e59f294a6f",
  "fichiers": {
   "host.jsx": "62f7ffae67b1489e315912d62bd875fc27d4e6a01de91174b293b8b3e8fe3915",
-  "index.html": "588d51bb402689ae54ab86e172e0b65952bc4af1646821fee07378032e8db77b",
-  "transitions.js": "7a92bfa3518592b99a35e3a21934b12a9af606c869ae88e62cc4692592527006",
-  "apercu.js": "14521d44b537ee8f441fd16e7b8806cb54cef68addef91ca70034bc9f7401924",
-  "lumiere.js": "2aba983196fed32a85191a3f48e59be8662fc9eb9ce28387d620f000c569f085",
-  "colori.js": "e45114587d7fd5d50ad44cef0159c937c8607da68c5d2e2518115b5c4fe4163c",
+  "index.html": "25f5cb03bce79f27bb477078005c1c60fab411e825b818a4392d4e1d85d46f24",
+  "transitions.js": "43eea6d91e033557a2f344e47510a538f9d595b22e0a9a71faf7e909cc03e9e6",
+  "apercu.js": "fd9da9dd1f6e50b2b804514875713a410cc257533d0b7fd54946cd66d2489811",
+  "lumiere.js": "7f895daa29a9782388fd7f89effb82368f66addfbe52356a6db1d828743a454c",
+  "colori.js": "0ea7f701bdbb129819eb623dd06aafb2c9068bf6a3f1b88ac7f052260c384a3d",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
