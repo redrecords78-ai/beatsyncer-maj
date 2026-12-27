@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.46",
- "note": "Caler sur le drop : les ralentis tombent juste, deux rushs ne se montent plus dessus, et le bon marqueur est pris quand un rush est découpé.",
- "commit": "d67a9b8cbd2c34d9ba1f0e10ef1597fbc4fbce27",
+ "version": "2026.12.27.47",
+ "note": "Sélection par cadence : lue directement dans tes fichiers, plus rien à installer, et les ralentis ne prennent plus tous tes rushs en MP4.",
+ "commit": "7d2f2ceee79b43750ad831c1557003434b706de9",
  "fichiers": {
-  "host.jsx": "d025876cbf7ed92aa7a2058be1777e5619ece2b3dd1a32176ff232684ca80600",
-  "index.html": "492204016f70866c0358d7557f09823955abf0d82e31dabbfd50651583c5f0ea",
-  "transitions.js": "0d0f009ca2fb7f30d536c91b5e59067ae44ba3472a25e276678144dae8b5c4b8",
-  "apercu.js": "c741d734360c1c95ec21d173ac5248f42530892d9e7ed1adf98b99fd946293a3",
-  "lumiere.js": "a5bd2b0d8e606397f53d5e77020de1c00428b3c7833e033c468ddb0236682a58",
-  "colori.js": "158ae71527e80b134b0d597aae49b65d070cf67d119e8ee2065ea05435501f5b",
+  "host.jsx": "42350ea38ac2be721e7754189cf1d721bf79d3690a4f3f98384d3d9ae4ad1230",
+  "index.html": "68fe94d094204b55aa2ec5cdcddd525c052772baac10101fcf324a611e8ce3f7",
+  "transitions.js": "7914092883d0b51bc8e2b59d459fc9d10ecdb9c923e4c16c92b29ecd6f5be75c",
+  "apercu.js": "b33722b914a8e6f7f0d4c3190ab432b5384ffb279137c27ac9a7c4fa2a0468ab",
+  "lumiere.js": "3df5eeb3046111105a4c14b75dab7517a88135fa147deffc79dd13062441c1b2",
+  "colori.js": "e7ea118b90fe594651b37d589c79d8e9bd5ce3cf111e69d0bac1c32027dd85ae",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
