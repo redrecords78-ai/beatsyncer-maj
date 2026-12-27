@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.63",
- "note": "Trois transitions Etirement et Bandes Cassees, braises plus longues",
- "commit": "af297374d7927410c14e2f14f82dbb1bd251648b",
+ "version": "2026.12.27.64",
+ "note": "Etirement : quatre flashs en negatif bien visibles",
+ "commit": "9128c8b3ebf5a2227986780e94d153405e7d55c3",
  "fichiers": {
   "host.jsx": "331e0f4990c2092752753ceb8d2ffb318ae8e61fa3531a7d56bde9482ace08a1",
-  "index.html": "4e7095a36295610c1b7c53a7e2777877ea0e6272e480be4d03727f34e00833e5",
-  "transitions.js": "7b42d6179a83e6e7d1fc22259619b0c54fae4b33c9a4918cdd8bde5b0029abcb",
-  "apercu.js": "dd99b1d15f717a56faab02eb58e17c4f07b0f27c4aa6319e6f0c6163ddc0a999",
-  "lumiere.js": "469dcf78dd81a5dde88838f341c8e7a7e5968788af5c164ba335b6bde2358edb",
-  "colori.js": "d1b036e9455f49589450649909da49ba7b9f834c3b5802c968e817decbc7b947",
+  "index.html": "c8fd3c87a0d457a6bf416ef372aa28846c2f99578ba6111f77932ef32c5e5d98",
+  "transitions.js": "d09c10e44c89679a3e41e2612aad373782ded9e0da58a2cead026859499fd14f",
+  "apercu.js": "4dd4b2ae4bc028b4f3335f5cd5e5643056d14f28c2e11530ab6ffef2eeea4c97",
+  "lumiere.js": "66f4fe9e168452c793bf4d420420c02f9d5a0c26bea45f71479dfdbd131c5340",
+  "colori.js": "4afd515496cf54813a9e442ea3fdd0cfafc330ac5955198744cbca531a4df946",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
