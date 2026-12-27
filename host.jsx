@@ -1477,6 +1477,7 @@ _t2.name = SFX_NOM + _t1.nom; var _tl = 1;
 if (Math.abs(_t1.v - 1) > 0.004) {
 var _tm = qe.project.getActiveSequence().getAudioTrackAt(_ti), _tn = null; for (_t4 = 0; _t4 < _tm.numItems; _t4++) { var _to = _tm.getItemAt(_t4); if (_to && _to.type === "Clip" && String(_to.start.ticks) === String(_t2.start.ticks)) _tn = _to; }
 if (_tn) _tn.setSpeed(_t1.v, "", false, _t1.ton === true, false);
+for (_t4 = 0; _t4 < _tk.clips.numItems; _t4++) if (Math.abs(Number(_tk.clips[_t4].start.ticks) - _ta) < _t7 / 2) _t2 = _tk.clips[_t4];
 _tl = Number(_t2.getSpeed()) || 1; if (Math.abs(_tl - 1) < 0.004 && _tn) _tl = _t1.v;
 }
 _t2.end = rtT(Number(_t2.start.ticks) + Math.max(_t7, Math.round((_t1.fin - _tb) / _tl * _t8 / _t7) * _t7));
