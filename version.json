@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.48",
- "note": "Sons : un conseil quand tu changes la vitesse d un choc, pour qu il reste net et pile sur la coupe.",
- "commit": "beb341413ae75bfcf767d5295305a2378dc9e453",
+ "version": "2026.12.27.49",
+ "note": "Rushs : bouton Remettre comme avant apres Fermer les vides et Caler sur le drop, car Ctrl+Z ne les annule pas.",
+ "commit": "70fff9a23c1222bc2aed35d76f295a63ab8c9445",
  "fichiers": {
-  "host.jsx": "76c4d97fcea5e7a0659964879774faadfb93bd6616138c6a4da98ca55b6830d1",
-  "index.html": "6553bc8899ef65eaeafadde80c12e8d5cb8c5efb8447a65d989eec9586fdd1f0",
-  "transitions.js": "204c1faad6986db7aa1c350c0d0e40ff9d7ffd0a8641e00ec579748a33090d04",
-  "apercu.js": "30f3bfa3d18ce66c3bb87b7ead4114e4157830c4ce8364d5e22c6788ce443485",
-  "lumiere.js": "99f8210416c2c167864a6bee28569fd716719375323998427796567f914b9fb5",
-  "colori.js": "e77527ef6ca16dac01c7c017119fe9292e06311f69b18015a3793cea5d3b651b",
+  "host.jsx": "2c8ffd50cc5f16e7c384286cc7de9b08b9153ac8d1b7c3c5aea003f132716413",
+  "index.html": "9303e7a6740e3f5c4577125e6c93448387dfe3f79b3b46593446d7629f0b50c8",
+  "transitions.js": "b4ea3064c6ba288034ae1c118f3905a39c3a7435706c917bc96cc92fd08c6af8",
+  "apercu.js": "bd3243ad2221b9ac6fd73c89b25cbb247a64d406e603faf221f3b585274f9d72",
+  "lumiere.js": "f0d91f7e56f4ce463c6e8d70077894dab22293885e1eca42b93c384f61b01dd5",
+  "colori.js": "acb3a5ea8aa132d2508a7495251f4d738e4cc221bf87bcac35cd4ccebc44a4f9",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
