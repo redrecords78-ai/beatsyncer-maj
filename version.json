@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.29",
- "note": "Objets 3D et particules : le panneau prévient quand l endroit choisi est difficile à suivre.",
- "commit": "b8dd05623a73847766b02f2828ab0eea0aad167a",
+ "version": "2026.12.27.30",
+ "note": "Accrocher un objet ou des particules à un point du décor est plus rapide, avec le même résultat.",
+ "commit": "f49829e1228e17228fce185c7406180f5c8735d6",
  "fichiers": {
   "host.jsx": "1ebe278d8f4a8ac8d8351c82c9f4a80642e0e254317a7c44c4499e25963bb24a",
-  "index.html": "eee22498bcffe223e03733aceae19f998f4fb3b44574c8e2ed49db81c0ebd011",
-  "transitions.js": "9b21c5a59fe81054ffa2e8b6ebfa2fd20d9d80e099196301671ef98418e87063",
-  "apercu.js": "8e571e9a3e6d0e64513edffccde408877f3ab74e3403cc9f145923bb72eba593",
-  "lumiere.js": "0538fd3c530507c9d88a05305c0cb955f09c3f2eb3a3d0ea2cf52ed590b24eec",
-  "colori.js": "ec554df28b97a2b25e1d321bd5edd4a08110a4c9df99350bebc0324aa53a3d67",
+  "index.html": "4dfa9ab1ef4ace7a19741ea062dc9fc57537d7a25d30fbd7df1466407b64dc1c",
+  "transitions.js": "82abf0ca6f5459f6c02883ad93795c34387faed19061c846aa19a596e17207b4",
+  "apercu.js": "0231a01c4f9688a8d8dcdf7cc4fe15494d289f291e021bd9ae70418bcd26fcc2",
+  "lumiere.js": "eddd98c31b69d286113babdc2c30559a92f7a91b5d5cf35506daaa26e40ad376",
+  "colori.js": "2f9755e6d9b82625cb2c37ae16613fb52f94e92f07b2ba5ec7c748632a905a5a",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
