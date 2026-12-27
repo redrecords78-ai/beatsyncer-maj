@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.40",
- "note": "Zoom Explosion, Zoom Aspiré, Zoom Arrière et Zoom Avant : l image nette ne se voit plus en transparence juste avant la coupe.",
- "commit": "9988b3cd5d326b883694838f6c9d24d362a65f58",
+ "version": "2026.12.27.41",
+ "note": "Équilibrer les plans : les néons et les ampoules restent blancs au lieu de virer au jaune ou au cyan.",
+ "commit": "3f2773d76fa577d1a1899fd00e76699f1c3f914f",
  "fichiers": {
   "host.jsx": "9a25b1fc0582b528f8e985575ccb799f3dd5bb3156b4966d059783592d74e23e",
-  "index.html": "a3781d8fcdd82586b13ec3040598c0478a1d839616c7179609006f7e4137bc50",
-  "transitions.js": "48b31fa2ae613095f587f2d8121e76b2182c3da05768d6afd3d3c297b6629ee1",
-  "apercu.js": "429ea30d0354e895a4bee657a1cdc01903c060480b5a8363cdab073d01ab2294",
-  "lumiere.js": "e223d8bc63231c9e2b863431fc76a276ec709d5993d7c98f873fa7ca85fe715f",
-  "colori.js": "8be0bf96990991ca16eff132f9791f1c8089e24a3ca85e88d25fc74a723759ff",
+  "index.html": "e5ef69443a422b50d371677e71e3532f48a245c5b026da1212c64582202a3bd3",
+  "transitions.js": "a2b3d668e7c8899e8aea25760920f22a5f264c18e51576f720d14fb1797a9ee4",
+  "apercu.js": "947fe110a2170e8e4f4dab98a6e59e478f1f72c43964317167d567088f4b1775",
+  "lumiere.js": "9c88e5dfc59c9a1cf5870b86ef1f96af4780a8ddb3c168a22eb0c6f36504c4c6",
+  "colori.js": "9826ff9f39e524e0dae8fdce087dbb62e6df8d706b8a4719b553a14001b3c410",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
