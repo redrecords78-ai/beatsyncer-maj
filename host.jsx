@@ -1549,7 +1549,7 @@ if (!_w7 || !_w8) { if (_vl) _vl.remove(false, false); return "ERR:Effets du sty
 for (_vp = 0; _vp < _vk.cdl.length; _vp++) coNote(_w7, [[_vp, _vk.cdl[_vp]]], _w9);
 coNote(_w8, _vk.lum, _w9);
 for (_vp = 0; _vp < _vu.length; _vp++) if (_w0 = coTrouveFx(_vt, _vu[_vp])) coNoteFx(_w0.k, _vu[_vp], _w9);
-coNote(_vt.components[0], [[0, _vk.force]], _w9); coEcrisTout(_w9, true); if (_vt.name !== _vk.nom) _vt.name = _vk.nom; if (rtOff(_vt)) _vt.disabled = false;
+coNote(_vt.components[0], [[0, _vk.force]], _w9); coEcrisTout(_w9, true); if (_vk.vite !== 2 && _vt.name !== _vk.nom) _vt.name = _vk.nom;  if (rtOff(_vt)) _vt.disabled = false;
 return "OK:" + Math.round(Number(_vt.end.ticks) / _vo) + "/" + Math.round(Number(_vk.fin) / _vo) + "/" + _vy.join(",");
 } catch (_wa) { try { if (_vl) _vl.remove(false, false); } catch (_wb) {} return "ERR:" + _wa.toString() + " (ligne " + _wa.line + ")"; }
 }
