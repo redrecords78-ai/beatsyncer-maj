@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.65",
- "note": "Etirement refait : rythme avant la coupe, negatif noir et blanc sur toute l image",
- "commit": "5bfba04fc9da092239c175e59a8d1da0882c31a8",
+ "version": "2026.12.27.66",
+ "note": "Passage dans un objet : dessine le trou, la camera plonge dedans. Courbes : choix Tout, Position ou Echelle",
+ "commit": "91316d32c83e96e717e0d951cecbab141161dbf3",
  "fichiers": {
-  "host.jsx": "9896c40302a6a689687d17a2551458d1b8bf8dbcae6f4b333a570f5b967b13d2",
-  "index.html": "bc97eee30d3a22841a4c54cb7c5c98edffcf9a26a140624b2062e6750be37a3d",
-  "transitions.js": "ba3ee7b084f0d75b63f22964904fd35a86ed6b683c5d2209f328821995d6b928",
-  "apercu.js": "dafba90c9c92818de8ad581a8d7556ad310fab877eb0c364ae8c5b1254c8d7b2",
-  "lumiere.js": "1fccfaba703dfe5e588b01613b1e379d8109b8a69e3cd8674267b09c8c480d32",
-  "colori.js": "5e4883373cff56949c7ffa386aef7271e629dc21e536a3006bb1036d0600865a",
+  "host.jsx": "3142576088595143151730fe35435afe3b1957d3310a9471d9866a5edeb54662",
+  "index.html": "885b5acefe1b685d0a0fa027f60d4921494e489f1bd615f9dccb9bff487d7b8b",
+  "transitions.js": "3e345ea9d77f0e88228c28ecbed4c3db6d0bbbabe05cfd36ba4f53859312f32e",
+  "apercu.js": "ed9e250e3a3e2c4d99250148f3eeac537d95b413db12f40a206de990386bec75",
+  "lumiere.js": "8cd64dc62084fe770be89424250451d1371e5d0edc4b4bf8a8c2cd43d6b9978d",
+  "colori.js": "6acf11049da88267b8207439374d4e0367d98dbaf4184d8da7932d15a22a778f",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
