@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.30",
- "note": "Accrocher un objet ou des particules à un point du décor est plus rapide, avec le même résultat.",
- "commit": "f49829e1228e17228fce185c7406180f5c8735d6",
+ "version": "2026.12.27.31",
+ "note": "Le panneau ne dérange plus Premiere pendant qu il travaille, et Envoyer au Mac joint un bilan des durées et des erreurs.",
+ "commit": "ef7a87d9615a7576b418544957d15ea587295fde",
  "fichiers": {
-  "host.jsx": "1ebe278d8f4a8ac8d8351c82c9f4a80642e0e254317a7c44c4499e25963bb24a",
-  "index.html": "4dfa9ab1ef4ace7a19741ea062dc9fc57537d7a25d30fbd7df1466407b64dc1c",
-  "transitions.js": "82abf0ca6f5459f6c02883ad93795c34387faed19061c846aa19a596e17207b4",
-  "apercu.js": "0231a01c4f9688a8d8dcdf7cc4fe15494d289f291e021bd9ae70418bcd26fcc2",
-  "lumiere.js": "eddd98c31b69d286113babdc2c30559a92f7a91b5d5cf35506daaa26e40ad376",
-  "colori.js": "2f9755e6d9b82625cb2c37ae16613fb52f94e92f07b2ba5ec7c748632a905a5a",
+  "host.jsx": "25a317dd02ad81bd0e2127d970657534d4c0a7630e5ef984cec63ded2ed5f1be",
+  "index.html": "fbc687b14f3fb0b8529f1b529d0e7c24a6cd5b936ca5e5a56ff9234f304a2f21",
+  "transitions.js": "ae3f386d9b52d08302c64fe8af12b12bad6c0a52dffc1ce374c0a08996c21e16",
+  "apercu.js": "eea526f56b42d74dca862d8b5936263e9729ce1a552faa6e2e737e22d74d46a1",
+  "lumiere.js": "8e6f54259cc656cce35b48c7776c4dad55222eec6489feddcb8262253cce129d",
+  "colori.js": "4606e6f5ee2fb35eacb1c8f0cadf36afd0bddf4bd487c4e1979c538eb58f38f1",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
