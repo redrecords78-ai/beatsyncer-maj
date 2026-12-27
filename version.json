@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.45",
- "note": "Fermer les vides : titres, bruitages et transitions reculent maintenant avec l image, et une musique posée au début ne bouge pas.",
- "commit": "954c86b0cf9d1a0b90c2ab1edd3e45471dd1c344",
+ "version": "2026.12.27.46",
+ "note": "Caler sur le drop : les ralentis tombent juste, deux rushs ne se montent plus dessus, et le bon marqueur est pris quand un rush est découpé.",
+ "commit": "d67a9b8cbd2c34d9ba1f0e10ef1597fbc4fbce27",
  "fichiers": {
-  "host.jsx": "e007acf26412769ca8f76e5ae37fb4ebfcc70164e719e93c2dc6693493453f33",
-  "index.html": "f3b4048d68164b2ec6bfc5e3c1dc87cd1e35d925578884715dac1f69029e0a0b",
-  "transitions.js": "bc10350d59597c06a711315df4bd771fa13ab5dfb4866c3044887406afb1f296",
-  "apercu.js": "d0593c859e4a39ae3a607e75fe48d4c8a339f9de3c604c2a0699232581055c92",
-  "lumiere.js": "6cb459966cf069b105a41a2b069c2871b7f7576a679f96498f484684423ab294",
-  "colori.js": "ecd7cf80100b0f3266bdfb4e8cd7e75bdc804a025725271082f4dd5cfd1a53c0",
+  "host.jsx": "d025876cbf7ed92aa7a2058be1777e5619ece2b3dd1a32176ff232684ca80600",
+  "index.html": "492204016f70866c0358d7557f09823955abf0d82e31dabbfd50651583c5f0ea",
+  "transitions.js": "0d0f009ca2fb7f30d536c91b5e59067ae44ba3472a25e276678144dae8b5c4b8",
+  "apercu.js": "c741d734360c1c95ec21d173ac5248f42530892d9e7ed1adf98b99fd946293a3",
+  "lumiere.js": "a5bd2b0d8e606397f53d5e77020de1c00428b3c7833e033c468ddb0236682a58",
+  "colori.js": "158ae71527e80b134b0d597aae49b65d070cf67d119e8ee2065ea05435501f5b",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
