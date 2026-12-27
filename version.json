@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.67",
- "note": "Courbes : clique deux de tes points et la courbe ne se fait qu entre eux",
- "commit": "b990716f6daa00d9635ccb359368a20bdbece8fe",
+ "version": "2026.12.27.68",
+ "note": "Passage dans un objet : le plan suivant bouge deja dans le trou, plus d image figee",
+ "commit": "18db2cfea3161e2fcd2c9081b387e9d1c6cd7226",
  "fichiers": {
   "host.jsx": "3142576088595143151730fe35435afe3b1957d3310a9471d9866a5edeb54662",
-  "index.html": "7411d0f00c272e6d92841e9e91de612935556ed4d8c8bda38173f3e54ad5ff9c",
-  "transitions.js": "0671e8ebb26910732119f4a53e5fb5fb1ccf2a0b1c46da100bfa103cd7780f74",
-  "apercu.js": "ccc8d0b3389920cccc498a24f48e9bcdaae9234013449e495bab727d1093ff1f",
-  "lumiere.js": "61f20e6e62b16f9c374a3f360cfff69da9f8914d79c7032b9b60d7bfb96031e8",
-  "colori.js": "aef9e532a03ed7ba91fb5f758733a8daf3cd0e1a9e8bf817efb679ef02a81563",
+  "index.html": "cfc9694441bac1a14208764281edf059a81dca0796bfd25d799b1f10d08ce726",
+  "transitions.js": "664f1dec4a424deebb1ebad25719bae2ae94841e99335ea100f1e87315c01071",
+  "apercu.js": "35ce1d8cec143f43aecf9ca350f6e457adfcce9aab47f37e6cc7f9f23647e28e",
+  "lumiere.js": "f6a381445ae803142b3b8545b87051fc0781037fb6ba332194945e4abb5a950e",
+  "colori.js": "a92fcbc4e64aa0cd777c09db667f8ff9417dcd72fd4658c874cabb6af563d13a",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
