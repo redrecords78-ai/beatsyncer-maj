@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.66",
- "note": "Passage dans un objet : dessine le trou, la camera plonge dedans. Courbes : choix Tout, Position ou Echelle",
- "commit": "91316d32c83e96e717e0d951cecbab141161dbf3",
+ "version": "2026.12.27.67",
+ "note": "Courbes : clique deux de tes points et la courbe ne se fait qu entre eux",
+ "commit": "b990716f6daa00d9635ccb359368a20bdbece8fe",
  "fichiers": {
   "host.jsx": "3142576088595143151730fe35435afe3b1957d3310a9471d9866a5edeb54662",
-  "index.html": "885b5acefe1b685d0a0fa027f60d4921494e489f1bd615f9dccb9bff487d7b8b",
-  "transitions.js": "3e345ea9d77f0e88228c28ecbed4c3db6d0bbbabe05cfd36ba4f53859312f32e",
-  "apercu.js": "ed9e250e3a3e2c4d99250148f3eeac537d95b413db12f40a206de990386bec75",
-  "lumiere.js": "8cd64dc62084fe770be89424250451d1371e5d0edc4b4bf8a8c2cd43d6b9978d",
-  "colori.js": "6acf11049da88267b8207439374d4e0367d98dbaf4184d8da7932d15a22a778f",
+  "index.html": "7411d0f00c272e6d92841e9e91de612935556ed4d8c8bda38173f3e54ad5ff9c",
+  "transitions.js": "0671e8ebb26910732119f4a53e5fb5fb1ccf2a0b1c46da100bfa103cd7780f74",
+  "apercu.js": "ccc8d0b3389920cccc498a24f48e9bcdaae9234013449e495bab727d1093ff1f",
+  "lumiere.js": "61f20e6e62b16f9c374a3f360cfff69da9f8914d79c7032b9b60d7bfb96031e8",
+  "colori.js": "aef9e532a03ed7ba91fb5f758733a8daf3cd0e1a9e8bf817efb679ef02a81563",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
