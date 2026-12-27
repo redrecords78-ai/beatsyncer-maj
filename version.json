@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.52",
- "note": "Les effets se posent la ou est le curseur, plus sur la coupe d a cote. Glow plus fluide sur les plans longs.",
- "commit": "1464a1c499b531cc1cd79cff520015356e10e82c",
+ "version": "2026.12.27.53",
+ "note": "Transitions : la poignee baisse aussi les reglages, pour voir bien plus de transitions.",
+ "commit": "10477b95b7f552241ee30eb4c7d91f90e8dc1a11",
  "fichiers": {
   "host.jsx": "4b70ef3ea48daa88935c79025159544165f44eafa012f86bd667ed7151ca084c",
-  "index.html": "7fb4d898b7a5ee591dbc989369190cf949a86b5c81be310dbbb603732bb5e31d",
-  "transitions.js": "5d50c0da533f140c98cd734cbd462835fa5c1b09e097d0fe0b803e65aa532591",
-  "apercu.js": "013f2a110fefa288df6466d17f963db54ff69ef51590e74f53f85e5420a217da",
-  "lumiere.js": "db40ad4f5e3bd056b8a5abffe3bfcb478f3272c5afa34cb58a982623cb70db92",
-  "colori.js": "c8fbb4595a0adb92bcfee405f9d6513f29a4124d18487435ff41dfe9cb29d458",
+  "index.html": "c3ab77e5e0d47011ac25b9184dbd7e9d587ebe764b8a497dd25e4d38f590458e",
+  "transitions.js": "04d87465e1d8f62b8333f41f288f9d609ff8a84f2f670fcce0c3135ed41538ae",
+  "apercu.js": "6a54b69d2f896af141b292bb7be3dfef3283bdd58bd2f9d0444635f31dcb8f80",
+  "lumiere.js": "c41ea5d6af952c0d032b5472bad8a760e05bf905736d2a4ed8793c1ea8bc0beb",
+  "colori.js": "d8c1d3fdfb0373f9443e83be4d2b30a0c5e42442b75a7c12ab57bb1736bd3db3",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
