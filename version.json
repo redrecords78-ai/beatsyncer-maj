@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.62",
- "note": "Flares mieux accroches : grillage, phares qui approchent, lampe qui sort et revient.",
- "commit": "8076f74fdb1adf25df05c735aeebe68cc45a6cf5",
+ "version": "2026.12.27.63",
+ "note": "Trois transitions Etirement et Bandes Cassees, braises plus longues",
+ "commit": "af297374d7927410c14e2f14f82dbb1bd251648b",
  "fichiers": {
-  "host.jsx": "0ff538acc0235babb6ee67ea5a632bd04fdd5dec28f6b440f3e6c85e95a8d45b",
-  "index.html": "60c530be77283d9e6063d0919be3ab87e2c49619ae25359f3a9dd0fb9632fb43",
-  "transitions.js": "bd8d9a1ec9804bd9cf8cb1e37430af5bd097e74c00f2d38f27d0ba2b717b9adf",
-  "apercu.js": "cd4439d02fbdc930c22878475103546c3ed20b46bdb73a34575134d52ec1a766",
-  "lumiere.js": "c4c466934800995fb5de7b2d88fdd183bfbc25d04a952b159be6e8078a0d4cac",
-  "colori.js": "46a34b318f4d7e672b773ae994e5fbd7f47dd5a0d8d2640a8bcca5c24f64a93c",
+  "host.jsx": "331e0f4990c2092752753ceb8d2ffb318ae8e61fa3531a7d56bde9482ace08a1",
+  "index.html": "4e7095a36295610c1b7c53a7e2777877ea0e6272e480be4d03727f34e00833e5",
+  "transitions.js": "7b42d6179a83e6e7d1fc22259619b0c54fae4b33c9a4918cdd8bde5b0029abcb",
+  "apercu.js": "dd99b1d15f717a56faab02eb58e17c4f07b0f27c4aa6319e6f0c6163ddc0a999",
+  "lumiere.js": "469dcf78dd81a5dde88838f341c8e7a7e5968788af5c164ba335b6bde2358edb",
+  "colori.js": "d1b036e9455f49589450649909da49ba7b9f834c3b5802c968e817decbc7b947",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
