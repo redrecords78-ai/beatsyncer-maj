@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.28",
- "note": "Objets 3D : nouveau choix Caméra, Cet endroit. L objet reste collé à ce qu il y a derrière lui, mur ou voiture, sans glisser.",
- "commit": "dff416caa6170fee487d5b8887998d201b987aab",
+ "version": "2026.12.27.29",
+ "note": "Objets 3D et particules : le panneau prévient quand l endroit choisi est difficile à suivre.",
+ "commit": "b8dd05623a73847766b02f2828ab0eea0aad167a",
  "fichiers": {
   "host.jsx": "1ebe278d8f4a8ac8d8351c82c9f4a80642e0e254317a7c44c4499e25963bb24a",
-  "index.html": "de7e9c5e1c33e568749e1a8db37328851845954a1a225b3e6560c1c32b0c9c18",
-  "transitions.js": "03ee2a22d968e191c8aec2a405ab3fda817d42cac6d2d68d797238f6b0440649",
-  "apercu.js": "bc41941ec5a28e77fe4310bd530ef76a0b8a6bfe63edf43488f28b0d5b254983",
-  "lumiere.js": "bab6b23bedc4f89522fe2afe28342ce4394bd3a33d8cb4dfe7749c5347e81e46",
-  "colori.js": "02af7bb11fe9eb700ac6c96e3e38e763ecd344b256ef3c42296ea935b5f79251",
+  "index.html": "eee22498bcffe223e03733aceae19f998f4fb3b44574c8e2ed49db81c0ebd011",
+  "transitions.js": "9b21c5a59fe81054ffa2e8b6ebfa2fd20d9d80e099196301671ef98418e87063",
+  "apercu.js": "8e571e9a3e6d0e64513edffccde408877f3ab74e3403cc9f145923bb72eba593",
+  "lumiere.js": "0538fd3c530507c9d88a05305c0cb955f09c3f2eb3a3d0ea2cf52ed590b24eec",
+  "colori.js": "ec554df28b97a2b25e1d321bd5edd4a08110a4c9df99350bebc0324aa53a3d67",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
