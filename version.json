@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.61",
- "note": "Panneau plus soigne : apercu toujours visible meme en petit, onglets lisibles, teintes en arc en ciel.",
- "commit": "2ad62ecec711afbec5b76cc8dca125351da114f1",
+ "version": "2026.12.27.62",
+ "note": "Flares mieux accroches : grillage, phares qui approchent, lampe qui sort et revient.",
+ "commit": "8076f74fdb1adf25df05c735aeebe68cc45a6cf5",
  "fichiers": {
   "host.jsx": "0ff538acc0235babb6ee67ea5a632bd04fdd5dec28f6b440f3e6c85e95a8d45b",
-  "index.html": "148089aa4c87bd3074ca278af9be70a72552b024d6c893b5856652408797ce33",
-  "transitions.js": "6d80598bb7bde6ace2eb69d85a252f7253c86fd1106571233eae701ffd9a9fe0",
-  "apercu.js": "ea85d6ca3dc8a1e104743c6233fb20690dec87967017c7f7a2dde0c7b5801556",
-  "lumiere.js": "cdd2397ed2aed581ea0e01d743d235095e7f933ab086a0c153903a32d2a3da87",
-  "colori.js": "4714defbd82f3a28961ca3c9034ce431f0acf4eb64b237b8f6128e65d37b9d41",
+  "index.html": "60c530be77283d9e6063d0919be3ab87e2c49619ae25359f3a9dd0fb9632fb43",
+  "transitions.js": "bd8d9a1ec9804bd9cf8cb1e37430af5bd097e74c00f2d38f27d0ba2b717b9adf",
+  "apercu.js": "cd4439d02fbdc930c22878475103546c3ed20b46bdb73a34575134d52ec1a766",
+  "lumiere.js": "c4c466934800995fb5de7b2d88fdd183bfbc25d04a952b159be6e8078a0d4cac",
+  "colori.js": "46a34b318f4d7e672b773ae994e5fbd7f47dd5a0d8d2640a8bcca5c24f64a93c",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
