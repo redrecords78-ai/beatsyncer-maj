@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.73",
- "note": "Exporter : bouton Verifier avant export. Il cherche les trous noirs, plans desactives, fichiers manquants, restes de coupe, textes superposes et le son qui finit trop tot. Clique une ligne pour y aller.",
- "commit": "c298d97e8525d77969b38baf48038d8d4d35ac3b",
+ "version": "2026.12.27.74",
+ "note": "Courbes : zoom avant, zoom arriere et coup de zoom en un clic, copier un mouvement sur d autres plans",
+ "commit": "5a747c56d2b762ef8759e10e93cbed5e65a21b84",
  "fichiers": {
-  "host.jsx": "48ed3dd48d698330937266494c0b40e62d9a8d1c8c6657072f88d6972a3d51ac",
-  "index.html": "b6934f5207790429f0c7505441474239342e45915ba705f9be9751b0e595cd51",
-  "transitions.js": "659e7d9a7a821a1610a8d2198ff82540a47c3d6ef7c407ce75698edf91d3b818",
-  "apercu.js": "ea518f21033e102d93f0dca5a2fe091b881d23e1e13cf6b2e8ac041a2b2ecfde",
-  "lumiere.js": "81dd7eca45b68be48bc53c9485e2aaf91c730f8e61cb87b378a9ba8e25d68938",
-  "colori.js": "032a6a7b8a5fd6c588cdcc2f0599b613d88d5dac0c6a67b446ce3a8e52f3062e",
+  "host.jsx": "4dc420d6cc899e5680351ea02cff287765b8e3f4e0534a76afd020952763837b",
+  "index.html": "4c7ba804cb4cbdc7f57c95e533457b9e2939d6a2490aeaa703e98dd58250ce95",
+  "transitions.js": "6dae2149d6fe631961e53966e37d2be5c1ae2eccce8d37ab665a4f7e7a073b42",
+  "apercu.js": "a3a7a7ccc9ddb8eaf9afc0781e210a7a614c9431241eaac4e21fb68d29e5353f",
+  "lumiere.js": "e1dee37300e57b9c7e4ee1b9b7b499120f9351bd08dda2b2935660575fedf932",
+  "colori.js": "0ce27d13994f10b8f9d7cc5af30204349bb74261989799cb36db96b048438f69",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
