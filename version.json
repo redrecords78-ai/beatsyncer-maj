@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.72",
- "note": "Courbes : choisis Echelle ou Position, glisse un point pour le decaler. Colori : style Ultra net, curseur Nettete. Equilibrer : ta LUT sur ton calque est prise en compte, croix pour annuler un seul plan.",
- "commit": "7383cb9f8887ff811a8ed16dddad125a9a825ba5",
+ "version": "2026.12.27.73",
+ "note": "Exporter : bouton Verifier avant export. Il cherche les trous noirs, plans desactives, fichiers manquants, restes de coupe, textes superposes et le son qui finit trop tot. Clique une ligne pour y aller.",
+ "commit": "c298d97e8525d77969b38baf48038d8d4d35ac3b",
  "fichiers": {
-  "host.jsx": "03eb882dff43a615942965999be06590f4a093e77b6d3a2c5a156fbd95b467fb",
-  "index.html": "9cb702aa1a46c97716752b61f8ad8188fc02f58c1acf281ffcb3fd6a0bcfdffa",
-  "transitions.js": "9e04085d79bc60a07db1dcd83c420de97db40a7a59ddf057e84f7184c999cf65",
-  "apercu.js": "ab80099545307fd19104b38bafaaf5b820a41c563e7865491305127bae82d194",
-  "lumiere.js": "2d96fd2e301082a416b23c0cec1c320be28366ea412919d2f0a800f4a5b69065",
-  "colori.js": "e04645e51318a22f4711890b0937a1e4158dd60ae6e503204daed983e7eb41bd",
+  "host.jsx": "48ed3dd48d698330937266494c0b40e62d9a8d1c8c6657072f88d6972a3d51ac",
+  "index.html": "b6934f5207790429f0c7505441474239342e45915ba705f9be9751b0e595cd51",
+  "transitions.js": "659e7d9a7a821a1610a8d2198ff82540a47c3d6ef7c407ce75698edf91d3b818",
+  "apercu.js": "ea518f21033e102d93f0dca5a2fe091b881d23e1e13cf6b2e8ac041a2b2ecfde",
+  "lumiere.js": "81dd7eca45b68be48bc53c9485e2aaf91c730f8e61cb87b378a9ba8e25d68938",
+  "colori.js": "032a6a7b8a5fd6c588cdcc2f0599b613d88d5dac0c6a67b446ce3a8e52f3062e",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
