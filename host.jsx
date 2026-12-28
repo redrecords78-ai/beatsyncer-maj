@@ -1843,7 +1843,7 @@ function d3Enleve() {
 try { var _18h = app.project.activeSequence; if (!_18h) return "ERR:Ouvre une séquence d'abord."; var _18i = d3Sous(_18h); if (!_18i) return "OK:0"; d3Retire(_18i); return "OK:" + _18i.S.length; } catch (_18j) { return "ERR:" + _18j.toString(); }
 }
 var PO_NOM = "PARTICULES · ", PO_OVE = "OVERLAY · ", PO_REG = "OVERLAY IMAGE · ";
-function poEst(_18k) { return _18k.name.indexOf(PO_NOM) === 0 || _18k.name.indexOf(PO_OVE) === 0 || _18k.name.indexOf(PO_REG) === 0; }
+function poEst(_18k) { return _18k.name.indexOf(PO_NOM) === 0 || _18k.name.indexOf(PO_OVE) === 0 || _18k.name.indexOf(PO_REG) === 0 || _18k.name.indexOf(SIL_NOM) === 0; }
 function poSous(_18l) {
 var _18m = Number(_18l.getPlayerPosition().ticks), _18n = null, _18o, _18p, _18q, _18r, _18s = true, _18t = rtParNom(_18l, [PO_NOM, PO_OVE]);
 for (_18o = 0; _18o < 2 && !_18n; _18o++) for (_18p = 0; _18p < _18t.length; _18p++) { _18q = _18t[_18p].c; if (_18o ? Number(_18q.start.ticks) <= _18m && Number(_18q.end.ticks) > _18m : _18q.isSelected()) { _18n = _18t[_18p]; break; } }
@@ -1856,129 +1856,215 @@ if (_18v[0].name.indexOf(PO_OVE) !== 0) return null; var _18x = PO_REG + _18v[0]
 for (_191 = 0; _191 < _190.length; _191++) { _192 = _190[_191].c; if (_190[_191].p >= _18w || _192.name !== _18x || !rtAdj(_192)) continue; _193 = Number(_192.start.ticks); _194 = Number(_192.end.ticks); if (Math.min(_18z, _194) - Math.max(_18y, _193) > (_194 - _193) / 2 && (!_195 || _190[_191].p > _195.p)) _195 = _190[_191]; }
 return _195;
 }
-function poRegard(_196, _197, _198, _199, _19a) {
-var _19b = rtModele(_196), _19c = Number(_196.timebase), _19d = _196.videoTracks[_198], _19e = null, _19f, _19g, _19h, _19i, _19j, _19k, _19l; if (!_19b) throw new Error("Calque modèle absent.");
-for (_19f = 0; _19f < _197.fx.length; _19f++) if (!coEffet(_197.fx[_19f].noms)) throw new Error("Effet absent de ce Premiere : " + _197.fx[_19f].noms[0]);
-_19b.setInPoint(0, 4); _19b.setOutPoint((_19a - _199) / RT_TICKS, 4); _19d.overwriteClip(_19b, rtT(_199)); for (_19f = 0; _19f < _19d.clips.numItems; _19f++) if (Math.abs(Number(_19d.clips[_19f].start.ticks) - _199) < _19c / 2) _19e = _19d.clips[_19f]; if (!_19e) throw new Error("Calque d'effets non posé.");
-try {
-_19e.name = PO_REG + _197.nom; if (Math.abs(Number(_19e.end.ticks) - _19a) > _19c / 2) _19e.end = rtT(_19a);
-for (_19f = 0; _19f < _197.fx.length; _19f++) {
-_19j = _197.fx[_19f]; _19h = coPoseFx(_19e, _198, coEffet(_19j.noms)); if (!_19h || _19h.matchName !== _19j.m) throw new Error("Effet non posé : " + _19j.noms[0]);
-for (_19g = 0; _19j.v && _19g < _19j.v.length; _19g++) _19h.properties[_19j.v[_19g][0]].setValue(_19j.v[_19g][1], false);
-for (_19g = 0; _19j.coul && _19g < _19j.coul.length; _19g++) _19h.properties[_19j.coul[_19g][0]].setColorValue(255, _19j.coul[_19g][1], _19j.coul[_19g][2], _19j.coul[_19g][3], false);
-for (_19g = 0; _19j.anim && _19g < _19j.anim.length; _19g++) { _19k = _19h.properties[_19j.anim[_19g][0]]; _19k.setTimeVarying(true); for (_19i = 0; _19i < _19j.anim[_19g][1].length; _19i++) { _19l = new Time(); _19l.seconds = _19e.inPoint.seconds + _19j.anim[_19g][1][_19i][0] * _19c / RT_TICKS; _19k.addKey(_19l); _19k.setValueAtKey(_19l, _19j.anim[_19g][1][_19i][1], false); } }
+function poTemps(_196, _197) {
+var _198 = {}, _199 = null, _19a, _19b, _19c, _19d, _19e, _19f, _19g; _197 /= RT_TICKS;
+for (_19b = 0; _19b < _196.audioTracks.numTracks; _19b++) for (_19c = 0; _19c < _196.audioTracks[_19b].clips.numItems; _19c++) { _19d = _196.audioTracks[_19b].clips[_19c]; _19e = ""; try { _19e = String(_19d.projectItem.getMediaPath()); } catch (_19h) {} if (!/\.(wav|mp3|aiff?|m4a|aac|flac)$/i.test(_19e) || _19d.name.indexOf(SFX_NOM) === 0 || rtOff(_19d)) continue; if (!_198[_19e]) _198[_19e] = { d: 0, L: [] }; _198[_19e].d += _19d.end.seconds - _19d.start.seconds; _198[_19e].L.push(_19d); }
+for (_19a in _198) if (_198.hasOwnProperty(_19a) && _198[_19a].d >= 8 && (!_199 || _198[_19a].d > _199.d)) _199 = _198[_19a]; if (!_199) return _197;
+for (_19b = 0; _19b < _199.L.length; _19b++) { _19d = _199.L[_19b]; _19g = _19d.start.seconds <= _197 + .001 ? _197 - _19d.start.seconds : 1e6 + _19d.start.seconds - _197; if (!_19f || (_19d.end.seconds > _197 ? _19g : _19g + 1e5) < _19f.d) _19f = { d: _19d.end.seconds > _197 ? _19g : _19g + 1e5, c: _19d }; }
+return Math.max(0, _19f.c.inPoint.seconds + _197 - _19f.c.start.seconds);
 }
-_19e.components[0].properties[0].setValue(_197.op, true);
-} catch (_19m) { _19e.remove(false, false); throw _19m; }
-return _19e;
+function poRegard(_19i, _19j, _19k, _19l, _19m) {
+var _19n = rtModele(_19i), _19o = Number(_19i.timebase), _19p = _19i.videoTracks[_19k], _19q = null, _19r, _19s, _19t, _19u, _19v, _19w, _19x; if (!_19n) throw new Error("Calque modèle absent.");
+for (_19r = 0; _19r < _19j.fx.length; _19r++) if (!coEffet(_19j.fx[_19r].noms)) throw new Error("Effet absent de ce Premiere : " + _19j.fx[_19r].noms[0]);
+_19n.setInPoint(0, 4); _19n.setOutPoint((_19m - _19l) / RT_TICKS, 4); _19p.overwriteClip(_19n, rtT(_19l)); for (_19r = 0; _19r < _19p.clips.numItems; _19r++) if (Math.abs(Number(_19p.clips[_19r].start.ticks) - _19l) < _19o / 2) _19q = _19p.clips[_19r]; if (!_19q) throw new Error("Calque d'effets non posé.");
+try {
+_19q.name = PO_REG + _19j.nom; if (Math.abs(Number(_19q.end.ticks) - _19m) > _19o / 2) _19q.end = rtT(_19m);
+for (_19r = 0; _19r < _19j.fx.length; _19r++) {
+_19v = _19j.fx[_19r]; _19t = coPoseFx(_19q, _19k, coEffet(_19v.noms)); if (!_19t || _19t.matchName !== _19v.m) throw new Error("Effet non posé : " + _19v.noms[0]);
+for (_19s = 0; _19v.v && _19s < _19v.v.length; _19s++) _19t.properties[_19v.v[_19s][0]].setValue(_19v.v[_19s][1], false);
+for (_19s = 0; _19v.coul && _19s < _19v.coul.length; _19s++) _19t.properties[_19v.coul[_19s][0]].setColorValue(255, _19v.coul[_19s][1], _19v.coul[_19s][2], _19v.coul[_19s][3], false);
+for (_19s = 0; _19v.anim && _19s < _19v.anim.length; _19s++) { _19w = _19t.properties[_19v.anim[_19s][0]]; _19w.setTimeVarying(true); for (_19u = 0; _19u < _19v.anim[_19s][1].length; _19u++) { _19x = new Time(); _19x.seconds = _19q.inPoint.seconds + _19v.anim[_19s][1][_19u][0] * _19o / RT_TICKS; _19w.addKey(_19x); _19w.setValueAtKey(_19x, _19v.anim[_19s][1][_19u][1], false); } }
+}
+_19q.components[0].properties[0].setValue(_19j.op, true);
+} catch (_19y) { _19q.remove(false, false); throw _19y; }
+return _19q;
 }
 function poIci() {
-try { var _19n = app.project.activeSequence, _19o = Number(_19n.getPlayerPosition().ticks), _19p = "OK:", _19q, _19r, _19s; for (_19q = 0; _19q < _19n.videoTracks.numTracks; _19q++) for (_19r = 0; _19r < _19n.videoTracks[_19q].clips.numItems; _19r++) { _19s = _19n.videoTracks[_19q].clips[_19r]; if (Number(_19s.start.ticks) <= _19o && Number(_19s.end.ticks) > _19o && !rtOff(_19s)) { if (lumEst(_19s)) _19p += "L"; else if (poEst(_19s)) _19p += "P"; } } return _19p; } catch (_19t) { return "OK:"; }
+try { var _19z = app.project.activeSequence, _1a0 = Number(_19z.getPlayerPosition().ticks), _1a1 = "OK:", _1a2, _1a3, _1a4; for (_1a2 = 0; _1a2 < _19z.videoTracks.numTracks; _1a2++) for (_1a3 = 0; _1a3 < _19z.videoTracks[_1a2].clips.numItems; _1a3++) { _1a4 = _19z.videoTracks[_1a2].clips[_1a3]; if (Number(_1a4.start.ticks) <= _1a0 && Number(_1a4.end.ticks) > _1a0 && !rtOff(_1a4)) { if (lumEst(_1a4)) _1a1 += "L"; else if (poEst(_1a4)) _1a1 += "P"; } } return _1a1; } catch (_1a5) { return "OK:"; }
 }
 function poInfo() {
 try {
-var _19u = app.project.activeSequence, _19v, _19w = ""; if (!_19u) return "NON"; _19v = poSous(_19u); if (!_19v) return "RIEN"; try { _19w = new File(_19v.S[0].projectItem.getMediaPath()).name; } catch (_19x) {}
-return rtJson({ nom: _19v.S[0].name, f: decodeURIComponent(_19w), s: String(_19v.S[0].start.ticks), e: String(_19v.S[_19v.S.length - 1].end.ticks), op: Number(_19v.S[0].components[0].properties[0].getValue()) });
-} catch (_19y) { return "NON"; }
+var _1a6 = app.project.activeSequence, _1a7, _1a8 = ""; if (!_1a6) return "NON"; _1a7 = poSous(_1a6); if (!_1a7) return "RIEN"; try { _1a8 = new File(_1a7.S[0].projectItem.getMediaPath()).name; } catch (_1a9) {}
+return rtJson({ nom: _1a7.S[0].name, f: decodeURIComponent(_1a8), s: String(_1a7.S[0].start.ticks), e: String(_1a7.S[_1a7.S.length - 1].end.ticks), op: Number(_1a7.S[0].components[0].properties[0].getValue()) });
+} catch (_1aa) { return "NON"; }
 }
-function poItem(_19z, _1a0, _1a1) {
-var _1a2 = app.project.rootItem, _1a3 = null, _1a4, _1a5 = new File(_19z).fsName, _1a6, _1a7, _1a8 = _1a0 ? "RED PARTICULES" : "RED OVERLAYS"; for (_1a4 = 0; _1a4 < _1a2.children.numItems; _1a4++) if (_1a2.children[_1a4].name === _1a8 && _1a2.children[_1a4].type === 2) _1a3 = _1a2.children[_1a4];
-if (!_1a3) _1a3 = _1a2.createBin(_1a8);
-function _1a9() { for (var _1aa = _1a3.children.numItems - 1; _1aa >= 0; _1aa--) try { if (rtMeme(_1a3.children[_1aa].getMediaPath(), _1a5)) return _1a3.children[_1aa]; } catch (_1ab) {} return null; }
-_1a6 = _1a9(); if (_1a6) return _1a6; if (!new File(_19z).exists) return null; app.project.importFiles([_1a5], true, _1a3, !!_1a0); _1a6 = _1a9(); if (!_1a6) return null;
-if (_1a0) { _1a7 = _1a6.getFootageInterpretation(); if (Math.abs(_1a7.frameRate - _1a1) > 0.0005) { _1a7.frameRate = _1a1; _1a6.setFootageInterpretation(_1a7); } }
-try { _1a6.setScaleToFrameSize(); } catch (_1ac) {}
-return _1a6;
+function poItem(_1ab, _1ac, _1ad) {
+var _1ae = app.project.rootItem, _1af = null, _1ag, _1ah = new File(_1ab).fsName, _1ai, _1aj, _1ak = _1ac ? "RED PARTICULES" : "RED OVERLAYS"; for (_1ag = 0; _1ag < _1ae.children.numItems; _1ag++) if (_1ae.children[_1ag].name === _1ak && _1ae.children[_1ag].type === 2) _1af = _1ae.children[_1ag];
+if (!_1af) _1af = _1ae.createBin(_1ak);
+function _1al() { for (var _1am = _1af.children.numItems - 1; _1am >= 0; _1am--) try { if (rtMeme(_1af.children[_1am].getMediaPath(), _1ah)) return _1af.children[_1am]; } catch (_1an) {} return null; }
+_1ai = _1al(); if (_1ai) return _1ai; if (!new File(_1ab).exists) return null; app.project.importFiles([_1ah], true, _1af, !!_1ac); _1ai = _1al(); if (!_1ai) return null;
+if (_1ac) { _1aj = _1ai.getFootageInterpretation(); if (Math.abs(_1aj.frameRate - _1ad) > 0.0005) { _1aj.frameRate = _1ad; _1ai.setFootageInterpretation(_1aj); } }
+try { _1ai.setScaleToFrameSize(); } catch (_1ao) {}
+return _1ai;
 }
-function poPose(_1ad) {
-var _1ae = [], _1af, _1ag = "", _1ah = -1;
+function poPose(_1ap) {
+var _1aq = [], _1ar, _1as = "", _1at = -1;
 try {
-var _1ai = app.project.activeSequence, _1aj, _1ak, _1al, _1am, _1an, _1ao, _1ap, _1aq, _1ar, _1as, _1at, _1au; if (!_1ai || _1ai.sequenceID !== _1ad.id) return "ERR:La séquence a changé."; _1ak = Number(_1ai.timebase);
-_1as = poItem(_1ad.f, _1ad.suite, RT_TICKS / _1ak); if (!_1as) return "ERR:Fichier introuvable."; _1al = Number(_1ad.s); _1am = Number(_1ad.e);
-if (_1ad.suite) _1ao = _1ad.n; else { try { _1as.clearInPoint(); _1as.clearOutPoint(); } catch (_1aw) {} _1ao = Math.floor((_1as.getOutPoint().seconds - _1as.getInPoint().seconds) * RT_TICKS / _1ak + 0.01); } if (!(_1ao > 0)) return "ERR:Durée du fichier illisible.";
-if ((_1am - _1al) / _1ak / _1ao > 60) return "ERR:Trop long à remplir avec ce fichier : choisis un plan plus court.";
-if (_1ad.remplace) { _1aj = poSous(_1ai); if (!_1aj) return "ERR:Mets la tête de lecture sur un calque déjà posé."; if (_1ad.vs && (String(_1aj.S[0].start.ticks) !== _1ad.vs || String(_1aj.S[_1aj.S.length - 1].end.ticks) !== _1ad.ve)) return "ERR:La tête de lecture ou la sélection a changé : remets-toi sur le calque et recommence."; _1ap = _1aj.p; _1aq = _1ai.videoTracks[_1ap]; _1au = _1aq.isLocked() || !!_1ad.regard && !_1aj.R; if (_1aj.R) { _1ah = _1aj.R.p; if (_1ai.videoTracks[_1ah].isLocked()) return "ERR:La piste V" + (_1ah + 1) + " est verrouillée."; } for (_1ar = 0; _1ar < _1aq.clips.numItems; _1ar++) if (Number(_1aq.clips[_1ar].start.ticks) < _1am - _1ak / 2 && Number(_1aq.clips[_1ar].end.ticks) > _1al + _1ak / 2) { for (_1an = 0, _1af = false; _1an < _1aj.S.length; _1an++) if (_1aj.S[_1an].nodeId === _1aq.clips[_1ar].nodeId) _1af = true; if (!_1af) _1au = true; } _1af = null;
-for (_1ar = _1aj.S.length - 1; _1ar >= 0; _1ar--) _1aj.S[_1ar].remove(false, false); if (_1aj.R) _1aj.R.c.remove(false, false); _1ag = " L'ancien a été retiré : fais Ctrl+Z pour le retrouver."; if (_1au) { _1ap = d3Pistes(_1ai, _1al, _1am, _1ad.regard ? 2 : 1); if (!_1ap) return "ERR:Ajoute une piste vidéo libre au-dessus." + _1ag; _1ah = _1ap[0]; _1ap = _1ap[_1ap.length - 1]; } }
-else { _1ap = d3Pistes(_1ai, _1al, _1am, _1ad.regard ? 2 : 1); if (!_1ap) return "ERR:Ajoute une piste vidéo libre au-dessus."; _1ah = _1ap[0]; _1ap = _1ap[_1ap.length - 1]; }
-_1aq = _1ai.videoTracks[_1ap]; try { var _1av = _1ai.getSelection(); for (_1ar = 0; _1av && _1ar < _1av.length; _1ar++) _1av[_1ar].setSelected(false, false); } catch (_1ax) {}
-if (_1ad.regard) { _1ad.regard.nom = _1ad.nom; _1ad.regard.op = _1ad.op; _1ae.push(poRegard(_1ai, _1ad.regard, _1ah, _1al, _1am)); }
-for (_1an = _1al; _1an < _1am - _1ak / 2; _1an += _1ao * _1ak) {
-_1at = Math.min(_1am, _1an + _1ao * _1ak); _1as.setInPoint(0, 4); _1as.setOutPoint((_1at - _1an - _1ak / 4) / RT_TICKS, 4); _1aq.overwriteClip(_1as, rtT(_1an)); _1af = null; for (_1ar = 0; _1ar < _1aq.clips.numItems; _1ar++) if (Math.abs(Number(_1aq.clips[_1ar].start.ticks) - _1an) < _1ak / 2) _1af = _1aq.clips[_1ar];
-if (!_1af) throw new Error("Calque non posé."); _1ae.push(_1af); _1af.end = rtT(_1at); if (Math.abs(Number(_1af.end.ticks) - _1at) > _1ak) throw new Error("Longueur refusée par Premiere.");
-_1af.name = (_1ad.suite ? PO_NOM : PO_OVE) + _1ad.nom; _1af.components[0].properties[1].setValue(_1ad.fus, false); _1af.components[0].properties[0].setValue(_1ad.op, false); _1af.components[1].properties[1].setValue(_1ad.ech, _1at >= _1am - _1ak / 2);
+var _1au = app.project.activeSequence, _1av, _1aw, _1ax, _1ay, _1az, _1b0, _1b1, _1b2, _1b3, _1b4, _1b5, _1b6; if (!_1au || _1au.sequenceID !== _1ap.id) return "ERR:La séquence a changé."; _1aw = Number(_1au.timebase);
+_1b4 = poItem(_1ap.f, _1ap.suite, RT_TICKS / _1aw); if (!_1b4) return "ERR:Fichier introuvable."; _1ax = Number(_1ap.s); _1ay = Number(_1ap.e);
+if (_1ap.suite) _1b0 = _1ap.n; else { try { _1b4.clearInPoint(); _1b4.clearOutPoint(); } catch (_1b9) {} _1b0 = Math.floor((_1b4.getOutPoint().seconds - _1b4.getInPoint().seconds) * RT_TICKS / _1aw + 0.01); } if (!(_1b0 > 0)) return "ERR:Durée du fichier illisible.";
+if ((_1ay - _1ax) / _1aw / _1b0 > 60) return "ERR:Trop long à remplir avec ce fichier : choisis un plan plus court.";
+if (_1ap.remplace) { _1av = poSous(_1au); if (!_1av) return "ERR:Mets la tête de lecture sur un calque déjà posé."; if (_1ap.vs && (String(_1av.S[0].start.ticks) !== _1ap.vs || String(_1av.S[_1av.S.length - 1].end.ticks) !== _1ap.ve)) return "ERR:La tête de lecture ou la sélection a changé : remets-toi sur le calque et recommence."; _1b1 = _1av.p; _1b2 = _1au.videoTracks[_1b1]; _1b6 = _1b2.isLocked() || !!_1ap.regard && !_1av.R; if (_1av.R) { _1at = _1av.R.p; if (_1au.videoTracks[_1at].isLocked()) return "ERR:La piste V" + (_1at + 1) + " est verrouillée."; } for (_1b3 = 0; _1b3 < _1b2.clips.numItems; _1b3++) if (Number(_1b2.clips[_1b3].start.ticks) < _1ay - _1aw / 2 && Number(_1b2.clips[_1b3].end.ticks) > _1ax + _1aw / 2) { for (_1az = 0, _1ar = false; _1az < _1av.S.length; _1az++) if (_1av.S[_1az].nodeId === _1b2.clips[_1b3].nodeId) _1ar = true; if (!_1ar) _1b6 = true; } _1ar = null;
+for (_1b3 = _1av.S.length - 1; _1b3 >= 0; _1b3--) _1av.S[_1b3].remove(false, false); if (_1av.R) _1av.R.c.remove(false, false); _1as = " L'ancien a été retiré : fais Ctrl+Z pour le retrouver."; if (_1b6) { _1b1 = d3Pistes(_1au, _1ax, _1ay, _1ap.regard ? 2 : 1); if (!_1b1) return "ERR:Ajoute une piste vidéo libre au-dessus." + _1as; _1at = _1b1[0]; _1b1 = _1b1[_1b1.length - 1]; } }
+else { _1b1 = d3Pistes(_1au, _1ax, _1ay, _1ap.regard ? 2 : 1); if (!_1b1) return "ERR:Ajoute une piste vidéo libre au-dessus."; _1at = _1b1[0]; _1b1 = _1b1[_1b1.length - 1]; }
+_1b2 = _1au.videoTracks[_1b1]; try { var _1b7 = _1au.getSelection(); for (_1b3 = 0; _1b7 && _1b3 < _1b7.length; _1b3++) _1b7[_1b3].setSelected(false, false); } catch (_1ba) {}
+if (_1ap.regard) { _1ap.regard.nom = _1ap.nom; _1ap.regard.op = _1ap.op; _1aq.push(poRegard(_1au, _1ap.regard, _1at, _1ax, _1ay)); }
+var _1b8 = _1ap.regard ? Math.round(poTemps(_1au, _1ax) * RT_TICKS / _1aw) % _1b0 : 0;
+for (_1az = _1ax; _1az < _1ay - _1aw / 2; _1az = _1b5, _1b8 = 0) {
+_1b5 = Math.min(_1ay, _1az + (_1b0 - _1b8) * _1aw); _1b4.setInPoint((_1b8 + (_1b8 ? .25 : 0)) * _1aw / RT_TICKS, 4); _1b4.setOutPoint((_1b8 * _1aw + _1b5 - _1az - _1aw / 4) / RT_TICKS, 4); _1b2.overwriteClip(_1b4, rtT(_1az)); _1ar = null; for (_1b3 = 0; _1b3 < _1b2.clips.numItems; _1b3++) if (Math.abs(Number(_1b2.clips[_1b3].start.ticks) - _1az) < _1aw / 2) _1ar = _1b2.clips[_1b3];
+if (!_1ar) throw new Error("Calque non posé."); _1aq.push(_1ar); _1ar.end = rtT(_1b5); if (Math.abs(Number(_1ar.end.ticks) - _1b5) > _1aw) throw new Error("Longueur refusée par Premiere.");
+_1ar.name = (_1ap.suite ? PO_NOM : PO_OVE) + _1ap.nom; _1ar.components[0].properties[1].setValue(_1ap.fus, false); _1ar.components[0].properties[0].setValue(_1ap.op, false); _1ar.components[1].properties[1].setValue(_1ap.ech, _1b5 >= _1ay - _1aw / 2);
 }
-return "OK:" + _1ap + "/" + (_1ae.length - (_1ad.regard ? 1 : 0));
-} catch (_1ay) { for (_1au = 0; _1au < _1ae.length; _1au++) try { _1ae[_1au].remove(false, false); } catch (_1az) {} return "ERR:" + _1ay.toString() + " (ligne " + _1ay.line + ")." + _1ag; }
+return "OK:" + _1b1 + "/" + (_1aq.length - (_1ap.regard ? 1 : 0));
+} catch (_1bb) { for (_1b6 = 0; _1b6 < _1aq.length; _1b6++) try { _1aq[_1b6].remove(false, false); } catch (_1bc) {} return "ERR:" + _1bb.toString() + " (ligne " + _1bb.line + ")." + _1as; }
 }
-function poEnleve() { try { var _1b0 = app.project.activeSequence, _1b1, _1b2; if (!_1b0) return "ERR:Ouvre une séquence d'abord."; _1b1 = poSous(_1b0); if (!_1b1) return "OK:0"; for (_1b2 = _1b1.S.length - 1; _1b2 >= 0; _1b2--) _1b1.S[_1b2].remove(false, false); if (_1b1.R) _1b1.R.c.remove(false, false); return "OK:1"; } catch (_1b3) { return "ERR:" + _1b3.toString(); } }
+function poEnleve() { try { var _1bd = app.project.activeSequence, _1be, _1bf; if (!_1bd) return "ERR:Ouvre une séquence d'abord."; _1be = poSous(_1bd); if (!_1be) return "OK:0"; for (_1bf = _1be.S.length - 1; _1bf >= 0; _1bf--) _1be.S[_1bf].remove(false, false); if (_1be.R) _1be.R.c.remove(false, false); return "OK:1"; } catch (_1bg) { return "ERR:" + _1bg.toString(); } }
 var PAS_NOM = "PASSAGE · ";
-function pasLa(_1b4, _1b5) {
-var _1b6 = rtParNom(_1b4, [PAS_NOM]), _1b7, _1b8 = Number(_1b4.timebase); for (_1b7 = 0; _1b7 < _1b6.length; _1b7++) if (Number(_1b6[_1b7].c.start.ticks) < _1b5 + _1b8 && Number(_1b6[_1b7].c.end.ticks) > _1b5 - _1b8) return _1b6[_1b7]; return null;
+function pasLa(_1bh, _1bi) {
+var _1bj = rtParNom(_1bh, [PAS_NOM]), _1bk, _1bl = Number(_1bh.timebase); for (_1bk = 0; _1bk < _1bj.length; _1bk++) if (Number(_1bj[_1bk].c.start.ticks) < _1bi + _1bl && Number(_1bj[_1bk].c.end.ticks) > _1bi - _1bl) return _1bj[_1bk]; return null;
 }
-function pasImages(_1b9, _1ba, _1bb, _1bc, _1bd, _1be) {
-var _1bf = app.project.activeSequence, _1bg = [], _1bh = [], _1bi, _1bj, _1bk, _1bl = "OK", _1bm = null, _1bn;
+function pasImages(_1bm, _1bn, _1bo, _1bp, _1bq, _1br) {
+var _1bs = app.project.activeSequence, _1bt = [], _1bu = [], _1bv, _1bw, _1bx, _1by = "OK", _1bz = null, _1c0;
 try {
-if (!_1bf || _1bf.sequenceID !== _1b9) return "ERR:La séquence a changé."; _1ba = Number(_1ba); _1bn = Number(_1bf.timebase); _1bi = rtParNom(_1bf, [PAS_NOM, "RED "]);
-for (_1bj = 0; _1bj < _1bi.length; _1bj++) { _1bk = _1bi[_1bj].c; if ((_1bi[_1bj].nom.indexOf(PAS_NOM) === 0 || rtEstRed(_1bk)) && !rtOff(_1bk) && Number(_1bk.start.ticks) < _1ba + _1bn && Number(_1bk.end.ticks) > _1ba - _1bn) { _1bk.disabled = true; _1bg.push(_1bk); } }
-for (_1bj = 0; _1bj < _1bc; _1bj++) _1bh.push(_1bd + (_1bb + _1bj)); app.enableQE();
-if (!rtSuite(_1bf, _1ba + _1bb * _1bn, _1bc, _1bh, "jpg", _1be)) { _1bm = _1bf.getPlayerPosition().ticks; for (_1bj = 0; _1bj < _1bc; _1bj++) { _1bf.setPlayerPosition(String(_1ba + (_1bb + _1bj) * _1bn)); lumPhoto(_1bh[_1bj], !_1be); } }
-} catch (_1bo) { _1bl = "ERR:" + _1bo.toString(); }
-for (_1bj = 0; _1bj < _1bg.length; _1bj++) try { _1bg[_1bj].disabled = false; } catch (_1bp) {}
-if (_1bm !== null) try { _1bf.setPlayerPosition(String(_1bm)); } catch (_1bq) {}
-return _1bl;
+if (!_1bs || _1bs.sequenceID !== _1bm) return "ERR:La séquence a changé."; _1bn = Number(_1bn); _1c0 = Number(_1bs.timebase); _1bv = rtParNom(_1bs, [PAS_NOM, "RED "]);
+for (_1bw = 0; _1bw < _1bv.length; _1bw++) { _1bx = _1bv[_1bw].c; if ((_1bv[_1bw].nom.indexOf(PAS_NOM) === 0 || rtEstRed(_1bx)) && !rtOff(_1bx) && Number(_1bx.start.ticks) < _1bn + _1c0 && Number(_1bx.end.ticks) > _1bn - _1c0) { _1bx.disabled = true; _1bt.push(_1bx); } }
+for (_1bw = 0; _1bw < _1bp; _1bw++) _1bu.push(_1bq + (_1bo + _1bw)); app.enableQE();
+if (!rtSuite(_1bs, _1bn + _1bo * _1c0, _1bp, _1bu, "jpg", _1br)) { _1bz = _1bs.getPlayerPosition().ticks; for (_1bw = 0; _1bw < _1bp; _1bw++) { _1bs.setPlayerPosition(String(_1bn + (_1bo + _1bw) * _1c0)); lumPhoto(_1bu[_1bw], !_1br); } }
+} catch (_1c1) { _1by = "ERR:" + _1c1.toString(); }
+for (_1bw = 0; _1bw < _1bt.length; _1bw++) try { _1bt[_1bw].disabled = false; } catch (_1c2) {}
+if (_1bz !== null) try { _1bs.setPlayerPosition(String(_1bz)); } catch (_1c3) {}
+return _1by;
 }
-function pasPose(_1br) {
-var _1bs = null;
+function pasPose(_1c4) {
+var _1c5 = null;
 try {
-var _1bt = app.project.activeSequence, _1bu, _1bv, _1bw, _1bx, _1by, _1bz, _1c0, _1c1 = false, _1c2, _1c3, _1c4; if (!_1bt || _1bt.sequenceID !== _1br.id) return "ERR:La séquence a changé."; _1bu = Number(_1bt.timebase); _1bx = Number(_1br.x);
-for (_1by = 0; _1by < _1bt.videoTracks.numTracks && !_1c1; _1by++) for (_1bz = 0; _1bz < _1bt.videoTracks[_1by].clips.numItems; _1bz++) if (Math.abs(Number(_1bt.videoTracks[_1by].clips[_1bz].start.ticks) - _1bx) < _1bu / 2) { _1c1 = true; break; }
-if (!_1c1) return "ERR:La coupe a bougé : ferme et rouvre le passage."; _1c4 = poItem(_1br.f, true, RT_TICKS / _1bu); if (!_1c4) return "ERR:Film introuvable.";
-_1bv = _1bx + _1br.de * _1bu; _1bw = _1bv + _1br.n * _1bu; _1c2 = pasLa(_1bt, _1bx); if (_1c2) _1c2.c.remove(false, false); _1c3 = d3Pistes(_1bt, _1bv, _1bw, 1); if (!_1c3) return "ERR:Ajoute une piste vidéo libre au-dessus."; _1c0 = _1bt.videoTracks[_1c3[0]];
-_1c4.setInPoint(0, 4); _1c4.setOutPoint((_1br.n - .25) * _1bu / RT_TICKS, 4); _1c0.overwriteClip(_1c4, rtT(_1bv)); for (_1by = 0; _1by < _1c0.clips.numItems; _1by++) if (Math.abs(Number(_1c0.clips[_1by].start.ticks) - _1bv) < _1bu / 2) _1bs = _1c0.clips[_1by]; if (!_1bs) return "ERR:Passage non posé.";
-_1bs.end = rtT(_1bw); if (Math.abs(Number(_1bs.end.ticks) - _1bw) > _1bu / 2) { _1bs.remove(false, false); return "ERR:Longueur refusée par Premiere."; } _1bs.name = PAS_NOM + "dans l'objet";
-try { var _1c5 = _1bt.getSelection(); for (_1by = 0; _1c5 && _1by < _1c5.length; _1by++) _1c5[_1by].setSelected(false, false); _1bs.setSelected(false, true); } catch (_1c6) {}
-return "OK:" + _1c3[0];
-} catch (_1c7) { try { if (_1bs) _1bs.remove(false, false); } catch (_1c8) {} return "ERR:" + _1c7.toString() + " (ligne " + _1c7.line + ")"; }
+var _1c6 = app.project.activeSequence, _1c7, _1c8, _1c9, _1ca, _1cb, _1cc, _1cd, _1ce = false, _1cf, _1cg, _1ch; if (!_1c6 || _1c6.sequenceID !== _1c4.id) return "ERR:La séquence a changé."; _1c7 = Number(_1c6.timebase); _1ca = Number(_1c4.x);
+for (_1cb = 0; _1cb < _1c6.videoTracks.numTracks && !_1ce; _1cb++) for (_1cc = 0; _1cc < _1c6.videoTracks[_1cb].clips.numItems; _1cc++) if (Math.abs(Number(_1c6.videoTracks[_1cb].clips[_1cc].start.ticks) - _1ca) < _1c7 / 2) { _1ce = true; break; }
+if (!_1ce) return "ERR:La coupe a bougé : ferme et rouvre le passage."; _1ch = poItem(_1c4.f, true, RT_TICKS / _1c7); if (!_1ch) return "ERR:Film introuvable.";
+_1c8 = _1ca + _1c4.de * _1c7; _1c9 = _1c8 + _1c4.n * _1c7; _1cf = pasLa(_1c6, _1ca); if (_1cf) _1cf.c.remove(false, false); _1cg = d3Pistes(_1c6, _1c8, _1c9, 1); if (!_1cg) return "ERR:Ajoute une piste vidéo libre au-dessus."; _1cd = _1c6.videoTracks[_1cg[0]];
+_1ch.setInPoint(0, 4); _1ch.setOutPoint((_1c4.n - .25) * _1c7 / RT_TICKS, 4); _1cd.overwriteClip(_1ch, rtT(_1c8)); for (_1cb = 0; _1cb < _1cd.clips.numItems; _1cb++) if (Math.abs(Number(_1cd.clips[_1cb].start.ticks) - _1c8) < _1c7 / 2) _1c5 = _1cd.clips[_1cb]; if (!_1c5) return "ERR:Passage non posé.";
+_1c5.end = rtT(_1c9); if (Math.abs(Number(_1c5.end.ticks) - _1c9) > _1c7 / 2) { _1c5.remove(false, false); return "ERR:Longueur refusée par Premiere."; } _1c5.name = PAS_NOM + "dans l'objet";
+try { var _1ci = _1c6.getSelection(); for (_1cb = 0; _1ci && _1cb < _1ci.length; _1cb++) _1ci[_1cb].setSelected(false, false); _1c5.setSelected(false, true); } catch (_1cj) {}
+return "OK:" + _1cg[0];
+} catch (_1ck) { try { if (_1c5) _1c5.remove(false, false); } catch (_1cl) {} return "ERR:" + _1ck.toString() + " (ligne " + _1ck.line + ")"; }
 }
-function pasEnleve(_1c9, _1ca) { try { var _1cb = app.project.activeSequence, _1cc; if (!_1cb || _1cb.sequenceID !== _1c9) return "ERR:La séquence a changé."; _1cc = pasLa(_1cb, Number(_1ca)); if (!_1cc) return "OK:0"; _1cc.c.remove(false, true); return "OK:1"; } catch (_1cd) { return "ERR:" + _1cd.toString(); } }
+function pasEnleve(_1cm, _1cn) { try { var _1co = app.project.activeSequence, _1cp; if (!_1co || _1co.sequenceID !== _1cm) return "ERR:La séquence a changé."; _1cp = pasLa(_1co, Number(_1cn)); if (!_1cp) return "OK:0"; _1cp.c.remove(false, true); return "OK:1"; } catch (_1cq) { return "ERR:" + _1cq.toString(); } }
 function mirInfo() {
 try {
-var _1ce = [], _1cf = ""; try { _1cf = new File(rtChemin(app.project.path)).parent.fsName; } catch (_1ch) {}
-function _1cg(_1ci) { for (var _1cj = 0; _1cj < _1ci.children.numItems; _1cj++) { var _1ck = _1ci.children[_1cj]; if (_1ck.type === 2) _1cg(_1ck); else if (_1ck.type === 1) try { var _1cl = _1ck.getMediaPath(); if (_1cl && _1ce.length < 5000) _1ce.push(rtChemin(_1cl)); } catch (_1cm) {} } }
-_1cg(app.project.rootItem); return rtJson({ dossier: _1cf, medias: _1ce });
-} catch (_1cn) { return rtJson({ err: _1cn.toString() }); }
+var _1cr = [], _1cs = ""; try { _1cs = new File(rtChemin(app.project.path)).parent.fsName; } catch (_1cu) {}
+function _1ct(_1cv) { for (var _1cw = 0; _1cw < _1cv.children.numItems; _1cw++) { var _1cx = _1cv.children[_1cw]; if (_1cx.type === 2) _1ct(_1cx); else if (_1cx.type === 1) try { var _1cy = _1cx.getMediaPath(); if (_1cy && _1cr.length < 5000) _1cr.push(rtChemin(_1cy)); } catch (_1cz) {} } }
+_1ct(app.project.rootItem); return rtJson({ dossier: _1cs, medias: _1cr });
+} catch (_1d0) { return rtJson({ err: _1d0.toString() }); }
 }
-function mirImporte(_1co) {
+function mirImporte(_1d1) {
 try {
-var _1cp = app.project.rootItem, _1cq = null, _1cr, _1cs = {}, _1ct = null, _1cu = app.project.sequences, _1cv = 0; for (_1cr = 0; _1cr < _1cu.numSequences; _1cr++) _1cs[_1cu[_1cr].sequenceID] = 1;
-for (_1cr = 0; _1cr < _1cp.children.numItems; _1cr++) if (_1cp.children[_1cr].name === "MIROIR" && _1cp.children[_1cr].type === 2) _1cq = _1cp.children[_1cr]; if (!_1cq) _1cq = _1cp.createBin("MIROIR");
-app.project.importFiles([new File(_1co).fsName], true, _1cq, false); _1cu = app.project.sequences; for (_1cr = 0; _1cr < _1cu.numSequences; _1cr++) if (!_1cs[_1cu[_1cr].sequenceID]) _1ct = _1cu[_1cr];
-if (!_1ct) return "ERR:Premiere n'a pas créé la séquence."; app.project.openSequence(_1ct.sequenceID); var _1cw = 0, _1cx, _1cy;
-for (_1cx = 0; _1cx < _1ct.videoTracks.numTracks; _1cx++) for (_1cy = 0; _1cy < _1ct.videoTracks[_1cx].clips.numItems; _1cy++) { _1cw++; try { if (_1ct.videoTracks[_1cx].clips[_1cy].projectItem.isOffline()) _1cv++; } catch (_1cz) {} }
-return "OK:" + _1cw + "/" + _1cv + "/" + _1ct.name;
-} catch (_1d0) { return "ERR:" + _1d0.toString() + " (ligne " + _1d0.line + ")"; }
+var _1d2 = app.project.rootItem, _1d3 = null, _1d4, _1d5 = {}, _1d6 = null, _1d7 = app.project.sequences, _1d8 = 0; for (_1d4 = 0; _1d4 < _1d7.numSequences; _1d4++) _1d5[_1d7[_1d4].sequenceID] = 1;
+for (_1d4 = 0; _1d4 < _1d2.children.numItems; _1d4++) if (_1d2.children[_1d4].name === "MIROIR" && _1d2.children[_1d4].type === 2) _1d3 = _1d2.children[_1d4]; if (!_1d3) _1d3 = _1d2.createBin("MIROIR");
+app.project.importFiles([new File(_1d1).fsName], true, _1d3, false); _1d7 = app.project.sequences; for (_1d4 = 0; _1d4 < _1d7.numSequences; _1d4++) if (!_1d5[_1d7[_1d4].sequenceID]) _1d6 = _1d7[_1d4];
+if (!_1d6) return "ERR:Premiere n'a pas créé la séquence."; app.project.openSequence(_1d6.sequenceID); var _1d9 = 0, _1da, _1db;
+for (_1da = 0; _1da < _1d6.videoTracks.numTracks; _1da++) for (_1db = 0; _1db < _1d6.videoTracks[_1da].clips.numItems; _1db++) { _1d9++; try { if (_1d6.videoTracks[_1da].clips[_1db].projectItem.isOffline()) _1d8++; } catch (_1dc) {} }
+return "OK:" + _1d9 + "/" + _1d8 + "/" + _1d6.name;
+} catch (_1dd) { return "ERR:" + _1dd.toString() + " (ligne " + _1dd.line + ")"; }
 }
+var SIL_NOM = "SILHOUETTE · ";
+function silChoisi(_1de) {
+var _1df = Number(_1de.getPlayerPosition().ticks), _1dg, _1dh, _1di, _1dj = [], _1dk = []; for (_1dg = 0; _1dg < _1de.videoTracks.numTracks; _1dg++) for (_1dh = 0; _1dh < _1de.videoTracks[_1dg].clips.numItems; _1dh++) { _1di = _1de.videoTracks[_1dg].clips[_1dh]; if (Number(_1di.start.ticks) > _1df || Number(_1di.end.ticks) <= _1df || !coFilme(_1di)) continue; _1dj.push({ c: _1di, p: _1dg }); if (_1di.isSelected()) _1dk.push({ c: _1di, p: _1dg }); }
+if (_1dk.length === 1 && _1dk[0].p > 0) return _1dk[0]; return _1dj.length > 1 ? _1dj[_1dj.length - 1] : null;
+}
+function silLa(_1dl, _1dm) { var _1dn = rtParNom(_1dl, [SIL_NOM]), _1do, _1dp = []; for (_1do = 0; _1do < _1dn.length; _1do++) if (Number(_1dn[_1do].c.start.ticks) <= _1dm && Number(_1dn[_1do].c.end.ticks) > _1dm) _1dp.push(_1dn[_1do].c); return _1dp; }
+function silEnleve() { try { var _1dq = app.project.activeSequence, _1dr, _1ds; if (!_1dq) return "ERR:Ouvre une séquence d'abord."; _1dr = silLa(_1dq, Number(_1dq.getPlayerPosition().ticks)); for (_1ds = _1dr.length - 1; _1ds >= 0; _1ds--) _1dr[_1ds].remove(false, false); return "OK:" + _1dr.length; } catch (_1dt) { return "ERR:" + _1dt.toString(); } }
+function silDecoupe(_1du, _1dv) {
+var _1dw = "", _1dx, _1dy = app.project.rootItem, _1dz = null, _1e0, _1e1, _1e2 = [], _1e3 = [], _1e4 = Number(_1du.getInPoint()), _1e5 = Number(_1du.getOutPoint()), _1e6; try { _1dw = String(_1dv.c.nodeId); } catch (_1e7) {}
+_1dx = "RED DECOUPE " + _1dw + " " + Math.round(_1dv.c.start.seconds * 100) + "-" + Math.round(_1dv.c.end.seconds * 100);
+for (_1e0 = 0; _1e0 < _1dy.children.numItems; _1e0++) if (_1dy.children[_1e0].name === "RED SILHOUETTES" && _1dy.children[_1e0].type === 2) _1dz = _1dy.children[_1e0]; if (!_1dz) _1dz = _1dy.createBin("RED SILHOUETTES");
+try {
+for (_1e1 = 0; _1e1 < _1du.videoTracks.numTracks; _1e1++) { _1e2.push(_1du.videoTracks[_1e1].isTargeted()); _1du.videoTracks[_1e1].setTargeted(_1e1 === _1dv.p, true); } for (_1e1 = 0; _1e1 < _1du.audioTracks.numTracks; _1e1++) { _1e3.push(_1du.audioTracks[_1e1].isTargeted()); _1du.audioTracks[_1e1].setTargeted(false, true); }
+_1du.setInPoint(rtPile(_1dv.c.start.seconds)); _1du.setOutPoint(rtPile(_1dv.c.end.seconds)); _1e6 = _1du.createSubsequence(false);
+} finally {
+for (_1e1 = 0; _1e1 < _1e2.length; _1e1++) _1du.videoTracks[_1e1].setTargeted(_1e2[_1e1], true); for (_1e1 = 0; _1e1 < _1e3.length; _1e1++) _1du.audioTracks[_1e1].setTargeted(_1e3[_1e1], true); _1du.setInPoint(_1e4 > 0 ? rtPile(_1e4) : _1e4); _1du.setOutPoint(_1e5 > 0 ? rtPile(_1e5) : _1e5);
+}
+if (_1e6) for (_1e1 = 0; _1e1 < _1e6.videoTracks.numTracks; _1e1++) if (_1e6.videoTracks[_1e1].clips.numItems && _1e6.videoTracks[_1e1].isMuted()) _1e6.videoTracks[_1e1].setMute(0);
+if (!_1e6 || !_1e6.projectItem) throw new Error("Premiere n'a pas pu isoler le plan découpé"); _1e6.name = _1dx; try { _1e6.projectItem.moveBin(_1dz); } catch (_1e8) {} return _1e6.projectItem;
+}
+function silPistes(_1e9, _1ea, _1eb, _1ec) {
+var _1ed = Number(_1e9.timebase), _1ee, _1ef, _1eg, _1eh = _1e9.videoTracks.numTracks > _1ea + 3, _1ei = _1e9.videoTracks.numTracks;
+for (_1ee = _1ea + 1; _1eh && _1ee <= _1ea + 3; _1ee++) { if (_1e9.videoTracks[_1ee].isLocked() || _1e9.videoTracks[_1ee].isMuted()) _1eh = false; _1eg = _1e9.videoTracks[_1ee].clips; for (_1ef = 0; _1eh && _1ef < _1eg.numItems; _1ef++) if (Number(_1eg[_1ef].start.ticks) < _1ec - _1ed / 2 && Number(_1eg[_1ef].end.ticks) > _1eb + _1ed / 2) _1eh = false; }
+if (!_1eh) { app.enableQE(); qe.project.getActiveSequence().addTracks(3, _1ea + 1, 0); if (_1e9.videoTracks.numTracks !== _1ei + 3) return null; for (_1ee = _1ea + 1; _1ee <= _1ea + 3; _1ee++) if (_1e9.videoTracks[_1ee].clips.numItems) return null; }
+return [_1ea + 1, _1ea + 2, _1ea + 3];
+}
+function silSons(_1ej, _1ek, _1el) {
+var _1em, _1en, _1eo; for (_1em = 0; _1em < _1el.length; _1em++) _1ek.getAudioTrackAt(_1em).setLock(_1el[_1em]);
+for (_1em = _1ej.audioTracks.numTracks - 1; _1em >= _1el.length; _1em--) { _1eo = _1ej.audioTracks[_1em].clips; for (_1en = _1eo.numItems - 1; _1en >= 0; _1en--) if (_1eo[_1en].name.indexOf("RED DECOUPE") === 0 || _1eo[_1en].name.indexOf(SIL_NOM) === 0) _1eo[_1en].remove(false, false); if (!_1eo.numItems) _1ek.removeAudioTrack(_1em); }
+}
+function silPose(_1ep) {
+var _1eq = [], _1er = app.project.activeSequence, _1es, _1et, _1eu, _1ev, _1ew, _1ex, _1ey, _1ez, _1f0, _1f1, _1f2, _1f3, _1f4, _1f5 = [], _1f6, _1f7 = 0;
+try {
+if (!_1er || _1er.sequenceID !== _1ep.id) return "ERR:La séquence a changé."; _1es = Number(_1er.timebase); _1et = Number(_1er.getPlayerPosition().ticks); _1et = Math.round(_1et / _1es) * _1es; _1eu = silChoisi(_1er); if (!_1eu) return "ERR:plan";
+if (!coEffet(["Teinte", "Tint"]) || !coEffet(["Flou accéléré", "Fast Blur"])) return "ERR:Effet Teinte ou Flou accéléré absent de ce Premiere.";
+_1f2 = _1et; _1f3 = Math.min(_1f2 + _1ep.n * _1es, Number(_1eu.c.end.ticks)); _1f1 = Math.round((_1f3 - _1f2) / _1es); if (_1f1 < 3) return "ERR:Trop près de la fin du plan découpé : recule un peu la tête de lecture."; _1f4 = (_1f2 - Number(_1eu.c.start.ticks)) / RT_TICKS;
+_1ew = silLa(_1er, _1et); _1ev = silDecoupe(_1er, _1eu); for (_1ey = _1ew.length - 1; _1ey >= 0; _1ey--) _1ew[_1ey].remove(false, false);
+_1ex = silPistes(_1er, _1eu.p, _1f2, _1f3); if (!_1ex) throw new Error("Ajoute 3 pistes vidéo juste au-dessus du plan découpé.");
+app.enableQE(); _1f6 = qe.project.getActiveSequence(); for (_1ey = 0; _1ey < _1er.audioTracks.numTracks; _1ey++) { _1f5.push(_1er.audioTracks[_1ey].isLocked()); _1f6.getAudioTrackAt(_1ey).setLock(true); }
+for (_1ez = 0; _1ez < 3; _1ez++) {
+_1ev.setInPoint(_1f4 + .25 * _1es / RT_TICKS, 4); _1ev.setOutPoint(_1f4 + (_1f1 - .25) * _1es / RT_TICKS, 4); var _1f8 = _1er.videoTracks[_1ex[_1ez]]; _1f8.overwriteClip(_1ev, rtT(_1f2)); _1f0 = null; for (_1ey = 0; _1ey < _1f8.clips.numItems; _1ey++) if (Math.abs(Number(_1f8.clips[_1ey].start.ticks) - _1f2) < _1es / 2) _1f0 = _1f8.clips[_1ey]; if (!_1f0) throw new Error("Calque non posé."); _1eq.push(_1f0);
+_1f0.end = rtT(_1f3); _1f0.name = SIL_NOM + ["lueur", "lumière", "personne"][_1ez]; if (_1ez === 2) continue;
+var _1f9 = coPoseFx(_1f0, _1ex[_1ez], coEffet(["Teinte", "Tint"])), _1fa = _1ez ? _1ep.sil : _1ep.halo; if (!_1f9) throw new Error("Teinte non posée."); _1f9.properties[0].setColorValue(255, _1fa[0], _1fa[1], _1fa[2], false); _1f9.properties[1].setColorValue(255, _1fa[0], _1fa[1], _1fa[2], false); _1f9.properties[2].setValue(100, false);
+_1f9 = coPoseFx(_1f0, _1ex[_1ez], coEffet(["Flou accéléré", "Fast Blur"])); if (!_1f9) throw new Error("Flou non posé."); _1f9.properties[0].setValue((_1ez ? 5 : 95) * _1ep.ech, false); _1f9.properties[2].setValue(false, false);
+_1f0.components[0].properties[1].setValue(22, false); var _1fb = _1f0.components[1].properties[0], _1fc = _1f0.components[0].properties[0], _1fd, _1fe; _1fb.setTimeVarying(true); _1fc.setTimeVarying(true);
+for (_1fe = 0; _1fe < _1f1; _1fe++) { _1fd = new Time(); _1fd.seconds = _1f0.inPoint.seconds + _1fe * _1es / RT_TICKS; _1fb.addKey(_1fd); _1fb.setValueAtKey(_1fd, [.5 + _1ep.X[_1fe], .5], false); _1fc.addKey(_1fd); _1fc.setValueAtKey(_1fd, _1ep.O[_1fe], _1ez === 1 && _1fe === _1f1 - 1); }
+}
+silSons(_1er, _1f6, _1f5);
+return "OK:" + (_1ex[2] + 1) + "/" + _1f1 + "/" + _1eu.c.name;
+} catch (_1ff) { for (_1ey = _1eq.length - 1; _1ey >= 0; _1ey--) try { _1eq[_1ey].remove(false, false); } catch (_1fg) {} if (_1f6) try { silSons(_1er, _1f6, _1f5); } catch (_1fh) {} return "ERR:" + _1ff.toString() + " (ligne " + _1ff.line + ")"; }
+}
+function expInfo() {
+try {
+var _1fi = app.project.activeSequence, _1fj = "", _1fk, _1fl, _1fm; if (!_1fi) return "ERR:Ouvre d'abord une séquence."; try { _1fm = new File(rtChemin(app.project.path)); if (_1fm.exists) _1fj = _1fm.parent.fsName; } catch (_1fn) {}
+_1fk = Number(_1fi.getInPoint()); _1fl = Number(_1fi.getOutPoint()); _1fm = Number(_1fi.end) / RT_TICKS; if (!(_1fk >= 0)) _1fk = 0; if (!(_1fl > _1fk) || _1fl > _1fm) _1fl = _1fm;
+return rtJson({ id: _1fi.sequenceID, nom: _1fi.name, w: Number(_1fi.frameSizeHorizontal), h: Number(_1fi.frameSizeVertical), fps: RT_TICKS / Number(_1fi.timebase), fin: _1fm, entree: _1fk, sortie: _1fl, dossier: _1fj });
+} catch (_1fo) { return "ERR:" + _1fo.toString() + " (ligne " + _1fo.line + ")"; }
+}
+function expReglage(_1fp, _1fq) {
+var _1fr = String(app.path).replace(/\\/g, "/").replace(/\/$/, ""), _1fs = [_1fr + "/MediaIO", _1fr + "/Contents/MediaIO", _1fr.replace(/\/[^\/]*$/, "") + "/MediaIO", _1fr.replace(/\/Contents\/.*$/, "/Contents") + "/MediaIO"], _1ft = _1fp.master ? ["3F3F3F3F_4D6F6F56/Apple ProRes 422 HQ.epr"] : ["4E49434B_48323634/YouTube 2160p 4K.epr", "4E49434B_48323634/High Quality 2160 4K.epr", "4E49434B_48323634/Vimeo 2160p 4k.epr"], _1fu, _1fv, _1fw = null, _1fx, _1fy;
+function _1fz(_1g0, _1g1) { var _1g2 = _1fx.indexOf(">" + _1g0 + "<"), _1g3 = _1fx.lastIndexOf("<ExporterParam ", _1g2), _1g4 = _1fx.indexOf("</ExporterParam>", _1g2), _1g5 = _1g2 < 0 ? -1 : _1fx.indexOf("<ParamValue>", _1g3); if (_1g5 < 0 || _1g5 > _1g4) throw new Error("réglage " + _1g0); _1fx = _1fx.substring(0, _1g5 + 12) + _1g1 + _1fx.substring(_1fx.indexOf("</ParamValue>", _1g5)); }
+for (_1fv = 0; _1fv < _1ft.length && !_1fw; _1fv++) for (_1fu = 0; _1fu < _1fs.length && !_1fw; _1fu++) { _1fy = new File(_1fs[_1fu] + "/systempresets/" + _1ft[_1fv]); if (_1fy.exists) _1fw = _1fy; }
+if (!_1fw) throw new Error("réglage de base introuvable dans ce Premiere");
+_1fw.encoding = "UTF-8"; _1fw.open("r"); _1fx = _1fw.read(); _1fw.close(); _1fz("ADBEVideoWidth", _1fp.w); _1fz("ADBEVideoHeight", _1fp.h); _1fz("ADBEVideoFPS", String(_1fq.timebase));
+if (!_1fp.master) { _1fz("ADBEVideoBitrateEncoding", 1); _1fz("ADBEVideoTargetBitrate", _1fp.debit + "."); _1fz("ADBEVideoMaxBitrate", Math.round(_1fp.debit * 1.35) + "."); }
+_1fx = _1fx.replace("<UseMaximumRenderQuality>false<", "<UseMaximumRenderQuality>true<");
+_1fy = new File(Folder.temp.fsName + "/red-export-" + (_1fp.master ? "master" : _1fp.debit) + "-" + _1fp.w + "x" + _1fp.h + ".epr"); _1fy.encoding = "UTF-8"; _1fy.open("w"); _1fy.write(_1fx); _1fy.close(); if (!_1fy.exists || _1fy.length < 1000) throw new Error("réglage non écrit"); return _1fy.fsName;
+}
+function expFait(_1g6) {
+try {
+var _1g7 = app.project.activeSequence, _1g8, _1g9, _1ga, _1gb = 1, _1gc = _1g6.master ? ".mov" : ".mp4", _1gd; if (!_1g7 || _1g7.sequenceID !== _1g6.id) return "ERR:La séquence a changé, recommence.";
+_1g9 = new Folder(_1g6.dossier); if (!_1g9.exists && !_1g9.create()) return "ERR:Dossier impossible à créer : " + _1g6.dossier; _1g8 = expReglage(_1g6, _1g7);
+do { _1ga = new File(_1g9.fsName + "/" + _1g6.nom + (_1gb > 1 ? " " + _1gb : "") + _1gc); _1gb++; } while (_1ga.exists);
+_1gd = _1g7.exportAsMediaDirect(_1ga.fsName, _1g8, _1g6.entre ? 1 : 0); _1ga = new File(_1ga.fsName); if (!_1ga.exists || _1ga.length < 1000) return "ERR:Export arrêté ou refusé par Premiere (" + _1gd + ").";
+return "OK:" + _1ga.length + "|" + _1ga.fsName;
+} catch (_1ge) { return "ERR:" + _1ge.toString() + " (ligne " + _1ge.line + ")"; }
+}
+function expOuvre(_1gf) { try { return new Folder(_1gf).execute() ? "OK" : "ERR"; } catch (_1gg) { return "ERR:" + _1gg.toString(); } }
 function macInfos() {
 try {
-var _1d1 = app.project.activeSequence, _1d2 = [], _1d3 = [], _1d4, _1d5, _1d6, _1d7, _1d8, _1d9, _1da; if (!_1d1) return "ERR:Ouvre d'abord une séquence.";
-for (_1d8 = 0; _1d8 < 2; _1d8++) { _1d7 = _1d8 ? _1d1.audioTracks : _1d1.videoTracks; for (_1d4 = 0; _1d4 < _1d7.numTracks; _1d4++) for (_1d5 = 0; _1d5 < _1d7[_1d4].clips.numItems; _1d5++) { if (_1d2.length >= 1500) break; _1d6 = _1d7[_1d4].clips[_1d5]; _1d2.push([(_1d8 ? "A" : "V") + (_1d4 + 1), _1d6.name, Math.round(_1d6.start.seconds * 1000) / 1000, Math.round(_1d6.end.seconds * 1000) / 1000, Math.round(_1d6.inPoint.seconds * 1000) / 1000]); } }
-try { _1d9 = _1d1.markers.getFirstMarker(); _1da = 0; while (_1d9 && _1da++ < 300) { _1d3.push([Math.round(_1d9.start.seconds * 1000) / 1000, _1d9.name, _1d9.comments]); _1d9 = _1d1.markers.getNextMarker(_1d9); } } catch (_1db) {}
-return rtJson({ projet: app.project.name, sequence: _1d1.name, id: _1d1.sequenceID, l: Number(_1d1.frameSizeHorizontal), h: Number(_1d1.frameSizeVertical), fps: RT_TICKS / Number(_1d1.timebase), tete: _1d1.getPlayerPosition().seconds, fin: Number(_1d1.end) / RT_TICKS, entree: Number(_1d1.getInPoint()), sortie: Number(_1d1.getOutPoint()), plans: _1d2, marqueurs: _1d3 });
-} catch (_1dc) { return "ERR:" + _1dc.toString() + " (ligne " + _1dc.line + ")"; }
+var _1gh = app.project.activeSequence, _1gi = [], _1gj = [], _1gk, _1gl, _1gm, _1gn, _1go, _1gp, _1gq; if (!_1gh) return "ERR:Ouvre d'abord une séquence.";
+for (_1go = 0; _1go < 2; _1go++) { _1gn = _1go ? _1gh.audioTracks : _1gh.videoTracks; for (_1gk = 0; _1gk < _1gn.numTracks; _1gk++) for (_1gl = 0; _1gl < _1gn[_1gk].clips.numItems; _1gl++) { if (_1gi.length >= 1500) break; _1gm = _1gn[_1gk].clips[_1gl]; _1gi.push([(_1go ? "A" : "V") + (_1gk + 1), _1gm.name, Math.round(_1gm.start.seconds * 1000) / 1000, Math.round(_1gm.end.seconds * 1000) / 1000, Math.round(_1gm.inPoint.seconds * 1000) / 1000]); } }
+try { _1gp = _1gh.markers.getFirstMarker(); _1gq = 0; while (_1gp && _1gq++ < 300) { _1gj.push([Math.round(_1gp.start.seconds * 1000) / 1000, _1gp.name, _1gp.comments]); _1gp = _1gh.markers.getNextMarker(_1gp); } } catch (_1gr) {}
+return rtJson({ projet: app.project.name, sequence: _1gh.name, id: _1gh.sequenceID, l: Number(_1gh.frameSizeHorizontal), h: Number(_1gh.frameSizeVertical), fps: RT_TICKS / Number(_1gh.timebase), tete: _1gh.getPlayerPosition().seconds, fin: Number(_1gh.end) / RT_TICKS, entree: Number(_1gh.getInPoint()), sortie: Number(_1gh.getOutPoint()), plans: _1gi, marqueurs: _1gj });
+} catch (_1gs) { return "ERR:" + _1gs.toString() + " (ligne " + _1gs.line + ")"; }
 }
-function macImage(_1dd, _1de) {
-var _1df = app.project.activeSequence, _1dg, _1dh = "OK"; if (!_1df) return "ERR:Ouvre d'abord une séquence."; _1dg = _1df.getPlayerPosition().ticks;
-try { app.enableQE(); if (_1dd >= 0) _1df.setPlayerPosition(String(Math.round(_1dd * RT_TICKS / Number(_1df.timebase)) * Number(_1df.timebase))); lumPhoto(_1de, true); } catch (_1di) { _1dh = "ERR:" + _1di.toString(); }
-if (_1dd >= 0) _1df.setPlayerPosition(_1dg);
-return _1dh;
+function macImage(_1gt, _1gu) {
+var _1gv = app.project.activeSequence, _1gw, _1gx = "OK"; if (!_1gv) return "ERR:Ouvre d'abord une séquence."; _1gw = _1gv.getPlayerPosition().ticks;
+try { app.enableQE(); if (_1gt >= 0) _1gv.setPlayerPosition(String(Math.round(_1gt * RT_TICKS / Number(_1gv.timebase)) * Number(_1gv.timebase))); lumPhoto(_1gu, true); } catch (_1gy) { _1gx = "ERR:" + _1gy.toString(); }
+if (_1gt >= 0) _1gv.setPlayerPosition(_1gw);
+return _1gx;
 }
-function macVideo(_1dj, _1dk, _1dl) {
-var _1dm = app.project.activeSequence, _1dn = "ERR:Export impossible.", _1do = ["High Quality 720 HD.epr", "YouTube 720p HD.epr", "Vimeo 720p HD.epr", "02 - Match Source - Low bitrate.epr"], _1dp, _1dq, _1dr, _1ds = null, _1dt, _1du, _1dv, _1dw; if (!_1dm) return "ERR:Ouvre d'abord une séquence.";
-_1dw = String(app.path).replace(/\\/g, "/").replace(/\/$/, ""); _1dp = [_1dw + "/MediaIO", _1dw + "/Contents/MediaIO", _1dw.replace(/\/[^\/]*$/, "") + "/MediaIO", _1dw.replace(/\/Contents\/.*$/, "/Contents") + "/MediaIO"];
-for (_1dq = 0; _1dq < _1dp.length && !_1ds; _1dq++) for (_1dr = 0; _1dr < _1do.length && !_1ds; _1dr++) { _1dt = new File(_1dp[_1dq] + "/systempresets/4E49434B_48323634/" + _1do[_1dr]); if (_1dt.exists) _1ds = _1dt.fsName; }
-if (!_1ds) return "ERR:Préréglage d'export introuvable (" + _1dw + ")";
-_1du = Number(_1dm.getInPoint()); _1dv = Number(_1dm.getOutPoint());
-try { _1dm.setInPoint(rtPile(_1dj)); _1dm.setOutPoint(rtPile(_1dk)); _1dt = new File(_1dl); _1dn = _1dm.exportAsMediaDirect(_1dt.fsName, _1ds, 1); _1dn = _1dt.exists && _1dt.length > 1000 ? "OK" : "ERR:Premiere n'a pas exporté le passage : " + _1dn; } catch (_1dx) { _1dn = "ERR:" + _1dx.toString(); }
-try { _1dm.setInPoint(rtPile(_1du)); _1dm.setOutPoint(rtPile(_1dv)); } catch (_1dy) {}
-return _1dn;
+function macVideo(_1gz, _1h0, _1h1) {
+var _1h2 = app.project.activeSequence, _1h3 = "ERR:Export impossible.", _1h4 = ["High Quality 720 HD.epr", "YouTube 720p HD.epr", "Vimeo 720p HD.epr", "02 - Match Source - Low bitrate.epr"], _1h5, _1h6, _1h7, _1h8 = null, _1h9, _1ha, _1hb, _1hc; if (!_1h2) return "ERR:Ouvre d'abord une séquence.";
+_1hc = String(app.path).replace(/\\/g, "/").replace(/\/$/, ""); _1h5 = [_1hc + "/MediaIO", _1hc + "/Contents/MediaIO", _1hc.replace(/\/[^\/]*$/, "") + "/MediaIO", _1hc.replace(/\/Contents\/.*$/, "/Contents") + "/MediaIO"];
+for (_1h6 = 0; _1h6 < _1h5.length && !_1h8; _1h6++) for (_1h7 = 0; _1h7 < _1h4.length && !_1h8; _1h7++) { _1h9 = new File(_1h5[_1h6] + "/systempresets/4E49434B_48323634/" + _1h4[_1h7]); if (_1h9.exists) _1h8 = _1h9.fsName; }
+if (!_1h8) return "ERR:Préréglage d'export introuvable (" + _1hc + ")";
+_1ha = Number(_1h2.getInPoint()); _1hb = Number(_1h2.getOutPoint());
+try { _1h2.setInPoint(rtPile(_1gz)); _1h2.setOutPoint(rtPile(_1h0)); _1h9 = new File(_1h1); _1h3 = _1h2.exportAsMediaDirect(_1h9.fsName, _1h8, 1); _1h3 = _1h9.exists && _1h9.length > 1000 ? "OK" : "ERR:Premiere n'a pas exporté le passage : " + _1h3; } catch (_1hd) { _1h3 = "ERR:" + _1hd.toString(); }
+try { _1h2.setInPoint(rtPile(_1ha)); _1h2.setOutPoint(rtPile(_1hb)); } catch (_1he) {}
+return _1h3;
 }
