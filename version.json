@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.69",
- "note": "Colori en direct pendant que tu glisses, et plus de fenetre Encodage : le panneau ne prend plus de photo tout seul si l ordi est lent (bouton Mon image)",
- "commit": "918cf901a3643abd51e93261123706506ec72b06",
+ "version": "2026.12.27.70",
+ "note": "Particules, Overlays, VHS : camera de surveillance verte et cadre camescope",
+ "commit": "569832c5ab2d7757e90182171319741731f481cb",
  "fichiers": {
-  "host.jsx": "fd90babdfcfa8f8eaa2d11d067d2b9064809ea2539781084a507f04fbe56f407",
-  "index.html": "29397dc191ae9ba090562e591c4c806a2311a4ced3d711484b9f0f50e4cad983",
-  "transitions.js": "1c0dfe33aa7275b1bccac71e2a40164500e7ae909721caa1e64b99f6fdebceeb",
-  "apercu.js": "01e98ed28a8a43da1b3deac2c47d062b39e2d54eef0bb9b07438583cd77e966c",
-  "lumiere.js": "e8987da920ac80ec8a9d789c9ca363a05a95769f4386e615219a9f1d4aae59a0",
-  "colori.js": "aa1be18d0f9641ab3b04a9ffb5671aea7befa6bb57f1ce43b088b6966de9d824",
+  "host.jsx": "df70d6120ca9550c9cf5bf55ddb7870cbaf4027580fdfdc6dd064cfbed2f3247",
+  "index.html": "6f2b8c6c6b1173d79ef5ffa9bae1627e9e828b1e69be25c447a9cf4a970a60fe",
+  "transitions.js": "8eba739f2d254aea3ffa5c8423464c1a7a67989d9a3b590b641e606c9280f518",
+  "apercu.js": "1a0559a6c487729fb00d46c1c1a6ab005e6f76160a8c3dce6498f1cdb5806d23",
+  "lumiere.js": "777db768db90232c7f949078563a2060e053f9eba654017642b381a85da18196",
+  "colori.js": "fdcbaf9fad29d3473d2e253c05e71ade2281db99c517d20f7da68a3c9f1b464a",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
