@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.71",
- "note": "Export en un clic, compteur des cameras cale sur le morceau, silhouette de lumiere",
- "commit": "5c763261dc7f7655a63b7e1f3fc9832b60dd4859",
+ "version": "2026.12.27.72",
+ "note": "Courbes : choisis Echelle ou Position, glisse un point pour le decaler. Colori : style Ultra net, curseur Nettete. Equilibrer : ta LUT sur ton calque est prise en compte, croix pour annuler un seul plan.",
+ "commit": "7383cb9f8887ff811a8ed16dddad125a9a825ba5",
  "fichiers": {
-  "host.jsx": "64e7da65c323655f2d86c1bf59764ff023d765b4dfb6698b33f6ca5cb68d6d69",
-  "index.html": "60ca78deaa6809af695fc61a4ace75ded00ff85dd2c80cd62d46d96c06698e51",
-  "transitions.js": "448547256aa45b3e1777eb48697de50c3b2980d190bc8eb50321e2763f847ea6",
-  "apercu.js": "b8a7586d50ad41099da163206ef263492f4d06f17c17410070b783c3bcb200cb",
-  "lumiere.js": "cc443cf51f37a212477eee695d0a6e1229389d0abeb5564ff537ccdd9f9b737c",
-  "colori.js": "7aa06e0f37beb6bdfdbe33be356a8c0d48ba38c8ae23c727d784586fb0f02231",
+  "host.jsx": "03eb882dff43a615942965999be06590f4a093e77b6d3a2c5a156fbd95b467fb",
+  "index.html": "9cb702aa1a46c97716752b61f8ad8188fc02f58c1acf281ffcb3fd6a0bcfdffa",
+  "transitions.js": "9e04085d79bc60a07db1dcd83c420de97db40a7a59ddf057e84f7184c999cf65",
+  "apercu.js": "ab80099545307fd19104b38bafaaf5b820a41c563e7865491305127bae82d194",
+  "lumiere.js": "2d96fd2e301082a416b23c0cec1c320be28366ea412919d2f0a800f4a5b69065",
+  "colori.js": "e04645e51318a22f4711890b0937a1e4158dd60ae6e503204daed983e7eb41bd",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
