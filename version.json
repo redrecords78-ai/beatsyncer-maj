@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.70",
- "note": "Particules, Overlays, VHS : camera de surveillance verte et cadre camescope",
- "commit": "569832c5ab2d7757e90182171319741731f481cb",
+ "version": "2026.12.27.71",
+ "note": "Export en un clic, compteur des cameras cale sur le morceau, silhouette de lumiere",
+ "commit": "5c763261dc7f7655a63b7e1f3fc9832b60dd4859",
  "fichiers": {
-  "host.jsx": "df70d6120ca9550c9cf5bf55ddb7870cbaf4027580fdfdc6dd064cfbed2f3247",
-  "index.html": "6f2b8c6c6b1173d79ef5ffa9bae1627e9e828b1e69be25c447a9cf4a970a60fe",
-  "transitions.js": "8eba739f2d254aea3ffa5c8423464c1a7a67989d9a3b590b641e606c9280f518",
-  "apercu.js": "1a0559a6c487729fb00d46c1c1a6ab005e6f76160a8c3dce6498f1cdb5806d23",
-  "lumiere.js": "777db768db90232c7f949078563a2060e053f9eba654017642b381a85da18196",
-  "colori.js": "fdcbaf9fad29d3473d2e253c05e71ade2281db99c517d20f7da68a3c9f1b464a",
+  "host.jsx": "64e7da65c323655f2d86c1bf59764ff023d765b4dfb6698b33f6ca5cb68d6d69",
+  "index.html": "60ca78deaa6809af695fc61a4ace75ded00ff85dd2c80cd62d46d96c06698e51",
+  "transitions.js": "448547256aa45b3e1777eb48697de50c3b2980d190bc8eb50321e2763f847ea6",
+  "apercu.js": "b8a7586d50ad41099da163206ef263492f4d06f17c17410070b783c3bcb200cb",
+  "lumiere.js": "cc443cf51f37a212477eee695d0a6e1229389d0abeb5564ff537ccdd9f9b737c",
+  "colori.js": "7aa06e0f37beb6bdfdbe33be356a8c0d48ba38c8ae23c727d784586fb0f02231",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
