@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.74",
- "note": "Courbes : zoom avant, zoom arriere et coup de zoom en un clic, copier un mouvement sur d autres plans",
- "commit": "5a747c56d2b762ef8759e10e93cbed5e65a21b84",
+ "version": "2026.12.27.75",
+ "note": "Rushs : Envoyer au Miroir, ta sequence arrive sur ton telephone",
+ "commit": "b6a5059e8fb5a1bae507822ea4f81818290b4da2",
  "fichiers": {
-  "host.jsx": "4dc420d6cc899e5680351ea02cff287765b8e3f4e0534a76afd020952763837b",
-  "index.html": "4c7ba804cb4cbdc7f57c95e533457b9e2939d6a2490aeaa703e98dd58250ce95",
-  "transitions.js": "6dae2149d6fe631961e53966e37d2be5c1ae2eccce8d37ab665a4f7e7a073b42",
-  "apercu.js": "a3a7a7ccc9ddb8eaf9afc0781e210a7a614c9431241eaac4e21fb68d29e5353f",
-  "lumiere.js": "e1dee37300e57b9c7e4ee1b9b7b499120f9351bd08dda2b2935660575fedf932",
-  "colori.js": "0ce27d13994f10b8f9d7cc5af30204349bb74261989799cb36db96b048438f69",
+  "host.jsx": "c268f55d7789eb6bc5210381a7a33e5a94b84bf725e45f785c603dbee142593a",
+  "index.html": "377a12b347f121bd9ae2894945b0392f349cad660d6dbca4a837d81510553ad5",
+  "transitions.js": "d8df7c24c747a86aea5b20753ddfc9128a5112fb32d84b829630966e187f9bf1",
+  "apercu.js": "c5ab7d072c211cf77dd2b083e153363bfa0b18ef66efcb89f4973234916fc52c",
+  "lumiere.js": "e47871c46442101de9e3ea33ec38f15904d86dd0ba430b53985973c6d383e0b5",
+  "colori.js": "18302910755ef71419001be5767b2a1f064bafc99e0b17db0cf4e33afbb2ae56",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
