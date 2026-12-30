@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.77",
- "note": "Transitions : Low shutter, avec un aperçu qui bouge en direct",
- "commit": "249e54bcac750a4e84b08b037b0e7e23d487e501",
+ "version": "2026.12.27.78",
+ "note": "Low shutter : vraie saccade, 10, 5 ou 3 images par seconde",
+ "commit": "fb063aa0efe00cedaa3ce5cd400bf31c1502d216",
  "fichiers": {
-  "host.jsx": "c66cc0ccf62813b28e2378f3954ba87b72f6ca89682bf95e1c5bcb080ac8f431",
-  "index.html": "69c52d17b3133e9007868086487593ccd28bf98a0da76fc0274e76b48e0728a6",
-  "transitions.js": "95e778c122b08bb237495217d21ff0be5275f556f991b5bc1d146dcf6f99e3ce",
-  "apercu.js": "2bcb2c8508557a2a299ab929f08c9a55b35d6afcc05a6506f65ecf7d251bd630",
-  "lumiere.js": "b596b5698f9cfa0d91120f4c46c2c26a83124d4f4c9165bcf3bc38042087bbf3",
-  "colori.js": "fcc688afe24e1afd7a14f709986cd65388fdbedb26dc54a33e654d183b25e8b5",
+  "host.jsx": "08735dd22b01c5bb84bfac58c662204e0aa3036406f097615314e827700ce868",
+  "index.html": "37677f1d27eae9df574c9de99d37397c8424289b32a40047c4588c28ff357c85",
+  "transitions.js": "995f56637d3a50d9806fbe2dbda7e64aa841671015b216d389835e619ae2dd54",
+  "apercu.js": "187329e136ef8a747a4274002d221256aace071cabde53fc7b11e3f80e791fa8",
+  "lumiere.js": "fefd50aeb3a096873bf53107335fa16063fd9a76259b1d02a2ceb25761ffd45f",
+  "colori.js": "901f1862770a5cd30a6a7143cab53e2164a6a99f4403d174f2a0e51387ca3d53",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
