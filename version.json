@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.87",
- "note": "Colori : le Relief marche aussi sur les petites séquences, et les finitions Pellicule, Clip de nuit et Rêve sont mieux dosées",
- "commit": "e9683480ae29c4be279e04b31718f5e162a74ec3",
+ "version": "2026.12.27.88",
+ "note": "Colori : les styles premium gardent le même rendu dans les séquences HDR, et le vertical est vérifié",
+ "commit": "3d1496cc7438339bacbabfbfaa8b25688cc30cc3",
  "fichiers": {
-  "host.jsx": "ac341e1d390b3895c8e1333c983378707a4c400cd0573942f44eda513856c82d",
-  "index.html": "314f9b9ceb0170ef0a9279f97bfa295d9dce1a393b2dc41b2e011502851183c2",
-  "transitions.js": "def41832251c435eed9daea1fac7015f306db29c6d066c9551e8b96e31685990",
-  "apercu.js": "b77a2bf514a171edff119fbc4a55e71e2bd0e1836cef2decae97d5a03d014410",
-  "lumiere.js": "7ad10370abf1ee25e87224ae44963ff96171981c05847b0d013511aa6542bd8d",
-  "colori.js": "f2b9049fc938dccd4f2e323ff696ffbbfba71dfa432167e03a3eaa67d307f4ca",
+  "host.jsx": "5cdfa1e24b1f243f9a284e83f0a8516cbb4faffcbf7655060ad6c83d240a23f9",
+  "index.html": "d52d678d71273c26e019ab579c9234e262abbfb4dd355d79c5c2796f502d5d3c",
+  "transitions.js": "4168d28a1c83e2b434fa6f8c8d15aa3d488a3d6cda08b2c9cd62d15cd3222e8a",
+  "apercu.js": "efef76b420a5d2741eb37a15b9115d51d85e72111f3b38af8d7890eff0f1f606",
+  "lumiere.js": "a90db4173afa791f1b1622e2d49c536084c3ffdbbed31d553382d1ad1639ab72",
+  "colori.js": "ba1886af8c83dff22ef248cc350a7970a16d9491002d0727e77cbbbfb663440c",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
