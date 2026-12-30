@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.86",
- "note": "Glow (Lumières) : les visages et les mains éclairés de près ne sont plus pris pour des lampes, rendu inchangé ailleurs",
- "commit": "6906c6baca97443d579eac3b15c87d7e02c54552",
+ "version": "2026.12.27.87",
+ "note": "Colori : le Relief marche aussi sur les petites séquences, et les finitions Pellicule, Clip de nuit et Rêve sont mieux dosées",
+ "commit": "e9683480ae29c4be279e04b31718f5e162a74ec3",
  "fichiers": {
   "host.jsx": "ac341e1d390b3895c8e1333c983378707a4c400cd0573942f44eda513856c82d",
-  "index.html": "0b89fb32a5d750d300c0f1e6bf9748eae4f1d1f4d8ce563274e6801f9c629160",
-  "transitions.js": "d31b07bfaaeb242e07dd979f5d827c452c03fcce94a5904bbef83b6da8fe2b33",
-  "apercu.js": "1505403abf35353ad04f0a09156e0dc575d30f57dedbe45f2b8359fb9303aa18",
-  "lumiere.js": "dcd56f52a5f730582f4b5478634370d601ec92bd16765c48b4e8fbdc1998938f",
-  "colori.js": "467caf393fef3bd82305f8b8dc9297964a8892dd4be0274ec9d259b3bb327058",
+  "index.html": "314f9b9ceb0170ef0a9279f97bfa295d9dce1a393b2dc41b2e011502851183c2",
+  "transitions.js": "def41832251c435eed9daea1fac7015f306db29c6d066c9551e8b96e31685990",
+  "apercu.js": "b77a2bf514a171edff119fbc4a55e71e2bd0e1836cef2decae97d5a03d014410",
+  "lumiere.js": "7ad10370abf1ee25e87224ae44963ff96171981c05847b0d013511aa6542bd8d",
+  "colori.js": "f2b9049fc938dccd4f2e323ff696ffbbfba71dfa432167e03a3eaa67d307f4ca",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
