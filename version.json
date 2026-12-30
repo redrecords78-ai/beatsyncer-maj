@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.82",
- "note": "Low shutter deux fois plus léger sur les séquences en 50 et 60 images par seconde, image identique",
- "commit": "ebdb4e388802eec1ea1fdc2c00bb858798cc6728",
+ "version": "2026.12.27.83",
+ "note": "Colori : quatre styles premium (Ciné nuit, Argentique, Luxe, Électrique) qui travaillent chaque couleur à part et protègent la peau, et une vignette d'aperçu fidèle à Premiere",
+ "commit": "c432625049a0c863082a1d1dd716c0b229219718",
  "fichiers": {
   "host.jsx": "ac341e1d390b3895c8e1333c983378707a4c400cd0573942f44eda513856c82d",
-  "index.html": "2d7ee295853e1e3001a0c097e83a4aded53287b93b42eaf16e85ac5328bd1849",
-  "transitions.js": "5f22b8cf8561959e265fd1bb3c2588d7e3d7f3b210dbd20a8e0f8dd5a90df704",
-  "apercu.js": "d60126f7b32bc6af0b8f7f0f6dead584110055b36eb8b0a50bfafb87fbad7bc9",
-  "lumiere.js": "31c92565d9b928667173b97379c27408650a42821978e33baf34116b04b56e35",
-  "colori.js": "2dc4296a06c5a43c438406f6ac969f0181c2e2a376d6933b78fea58995e1fe53",
+  "index.html": "930d7c5d88eb5dce5ed99f6e27ec0911072699ec980176314e8cff2b907f2d2c",
+  "transitions.js": "a445bae07b409e4c5da49b90f9a6d380f605cdb752c5fe97b65775d8014d3878",
+  "apercu.js": "69338bda204481da1b007941345570a549ed7a6c2eec37c56fc53d2eaca3097a",
+  "lumiere.js": "8724d71a66fc4e2e26292893951134fb0222dfdf76ada0949b8380ad1d0d5193",
+  "colori.js": "f186a7a62b373b3163290e14a010cbf6458d52f5fd89436034d609024d2ab62f",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
