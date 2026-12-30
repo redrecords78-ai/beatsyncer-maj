@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.80",
- "note": "Glow refait : trois styles (Profond, Ciné, Net), les noirs restent noirs, couleur Auto, Blanc ou au choix, bon dosage sur les plans iPhone HDR",
- "commit": "457707a1352a9749af78b8c4435583b2629d591c",
+ "version": "2026.12.27.81",
+ "note": "Colori : le curseur Glow est refait et passe en premier dans les finitions. Il couvre tout le clip, garde les noirs, et marche sans choisir de style",
+ "commit": "c98e181a2a4f5ee1d7315389d299aa157cc7d332",
  "fichiers": {
   "host.jsx": "f9c1468bb0b03208078f47edecbaf91b3ddec46ee9c0cb56b45879a7810a1bdf",
-  "index.html": "916de7e31a1c71adad56293af459ace3520d0a9c6f0a584fdc6061a85874e964",
-  "transitions.js": "6514f507fb5f5aa0a19986d8737dc0f23323b6161522175cbee55892141c38c7",
-  "apercu.js": "6996a2a4fb62dcfd50b1f89bfee4bb1ce799c70894564c31716b54dc67e93c5a",
-  "lumiere.js": "9e98adc8694cda946584633c6dddd67ff77fa82819ebcb93c648b71d45085fb3",
-  "colori.js": "5287195acd2e278ba588d6da1d1e07596b6e607ee0f18ae859de1074b1787e4a",
+  "index.html": "2add5b5ac65091a88327044862e8d5c0afcf1c79dacf242d4617d88a63072835",
+  "transitions.js": "87583bbfe17b26e65ac44555a023a3c0f2665c55e80b952ffd5a1cbabeedcf1b",
+  "apercu.js": "8e478a311bcbeed45e23d161d8e48d52c1f81425f23243b8a6b3059f801c38e0",
+  "lumiere.js": "da168afcdabcbba1eef531fc33e8870a8e39ef8292565019eb2e02fd2f0eb218",
+  "colori.js": "238a67f637a3c35b3b8d38e1c0314f8be013dc46e9a499ccc21ec862fef66bca",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
