@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.88",
- "note": "Colori : les styles premium gardent le même rendu dans les séquences HDR, et le vertical est vérifié",
- "commit": "3d1496cc7438339bacbabfbfaa8b25688cc30cc3",
+ "version": "2026.12.27.89",
+ "note": "Colori : nouveau style Ciné jour pour le plein soleil, et des blancs qui restent blancs dans Ciné nuit et Argentique",
+ "commit": "746ae6e034838d7aa28c0677f7e79cbb03185a39",
  "fichiers": {
   "host.jsx": "5cdfa1e24b1f243f9a284e83f0a8516cbb4faffcbf7655060ad6c83d240a23f9",
-  "index.html": "d52d678d71273c26e019ab579c9234e262abbfb4dd355d79c5c2796f502d5d3c",
-  "transitions.js": "4168d28a1c83e2b434fa6f8c8d15aa3d488a3d6cda08b2c9cd62d15cd3222e8a",
-  "apercu.js": "efef76b420a5d2741eb37a15b9115d51d85e72111f3b38af8d7890eff0f1f606",
-  "lumiere.js": "a90db4173afa791f1b1622e2d49c536084c3ffdbbed31d553382d1ad1639ab72",
-  "colori.js": "ba1886af8c83dff22ef248cc350a7970a16d9491002d0727e77cbbbfb663440c",
+  "index.html": "198fa11bcea1fe7ee2b7156f19d918aad400cb4214989f29a6827c5a1f4dee1c",
+  "transitions.js": "d82e2b9ffabf0cbc16967dd39cd76ee4ef17df8c12da8122d1f91231dc70bc6d",
+  "apercu.js": "e8a704d47817b562d2c46a45b1c339bb95e97774744903c7a442ad727ec8afbe",
+  "lumiere.js": "ebe3a8a50c3c2fc88d18f24682442de86f44085a1184a713d043917e6836893a",
+  "colori.js": "d7b090a255d86ce3a64ba40c6612154dd2f94374181bfcadf7de1609ce9136b1",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
