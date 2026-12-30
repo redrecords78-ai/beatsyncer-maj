@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.79",
- "note": "Low shutter : moins flou, la saccade reste",
- "commit": "3eb1a2ced95907a47a1c08b3e942883b600bc575",
+ "version": "2026.12.27.80",
+ "note": "Glow refait : trois styles (Profond, Ciné, Net), les noirs restent noirs, couleur Auto, Blanc ou au choix, bon dosage sur les plans iPhone HDR",
+ "commit": "457707a1352a9749af78b8c4435583b2629d591c",
  "fichiers": {
-  "host.jsx": "08735dd22b01c5bb84bfac58c662204e0aa3036406f097615314e827700ce868",
-  "index.html": "f9e56eb1f6d121d1c166f21d15fea953abb7903cb2381a631d515e71c153e69d",
-  "transitions.js": "780e85ad1c9c483dee6113874007c1f13f32359b55fdcc34dcff4eae451d1fdb",
-  "apercu.js": "198d2170f00d74b33c71fe750ec14746eb9835da813d20967ceac878878799dd",
-  "lumiere.js": "c7a190e504ca5a6d44f7cd527549d1eb879b1fc6de47016904972635431fbbeb",
-  "colori.js": "0c905045f4286d4b7a3579dcce4ce3868e3b1a4fd88972bcdc76d5e49b6602f9",
+  "host.jsx": "f9c1468bb0b03208078f47edecbaf91b3ddec46ee9c0cb56b45879a7810a1bdf",
+  "index.html": "916de7e31a1c71adad56293af459ace3520d0a9c6f0a584fdc6061a85874e964",
+  "transitions.js": "6514f507fb5f5aa0a19986d8737dc0f23323b6161522175cbee55892141c38c7",
+  "apercu.js": "6996a2a4fb62dcfd50b1f89bfee4bb1ce799c70894564c31716b54dc67e93c5a",
+  "lumiere.js": "9e98adc8694cda946584633c6dddd67ff77fa82819ebcb93c648b71d45085fb3",
+  "colori.js": "5287195acd2e278ba588d6da1d1e07596b6e607ee0f18ae859de1074b1787e4a",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
