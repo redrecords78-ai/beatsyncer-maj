@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.84",
- "note": "Colori : Glow plus propre, noirs mieux gardés et moins de voile autour des fenêtres très claires, à force égale sur les lampes",
- "commit": "6d786f49be158330c4d36380e1549db2de262f88",
+ "version": "2026.12.27.85",
+ "note": "Colori : styles premium corrigés en plein jour, les bleus restent bleus, les blancs restent blancs, Argentique plus chaud",
+ "commit": "60e33242961db72fd72c9cccb4d14e6ff78e800b",
  "fichiers": {
   "host.jsx": "ac341e1d390b3895c8e1333c983378707a4c400cd0573942f44eda513856c82d",
-  "index.html": "b0108822ecf805876a391e7132f54e9ba1ae1e9132d6029235796bc2efb00452",
-  "transitions.js": "04a6bcef098fe454784c3c6e031ceb0da88914d05d92b5e48b2523015431383d",
-  "apercu.js": "8859ff2b741d19a4b0312278f307ab31021791b907d505b0c7c5ca87922101b8",
-  "lumiere.js": "6199a53185fcde4ec05fe271597d0e9570243dc61a628e0c739e7c9789c0d8d4",
-  "colori.js": "8e40df7e5ac82e58ce7ba87dbd76ec8288ceeea5aba9e6b12fb22b9c5cb38ac2",
+  "index.html": "97f334dbb38153a7233791d9d722f15ecf021928b71d2f9324e77c48c28bb511",
+  "transitions.js": "00c4866025bfdd7a55b1f5ec4d2b9034e3798958a1320a1a8b8ad7f5cb5720e1",
+  "apercu.js": "efdb649180fdfbc870a57fcb950bf8b798bea044d43eb15f26eade2551472fd6",
+  "lumiere.js": "f5ecb36516c1931da7ed2d028a1b34ed9bf9670d42300ce0c9c2ce1ee409d42d",
+  "colori.js": "84e9253c7672be9523e53f5dbadd8463062e02e1381a778b0f07d4713af80bdd",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
