@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.83",
- "note": "Colori : quatre styles premium (Ciné nuit, Argentique, Luxe, Électrique) qui travaillent chaque couleur à part et protègent la peau, et une vignette d'aperçu fidèle à Premiere",
- "commit": "c432625049a0c863082a1d1dd716c0b229219718",
+ "version": "2026.12.27.84",
+ "note": "Colori : Glow plus propre, noirs mieux gardés et moins de voile autour des fenêtres très claires, à force égale sur les lampes",
+ "commit": "6d786f49be158330c4d36380e1549db2de262f88",
  "fichiers": {
   "host.jsx": "ac341e1d390b3895c8e1333c983378707a4c400cd0573942f44eda513856c82d",
-  "index.html": "930d7c5d88eb5dce5ed99f6e27ec0911072699ec980176314e8cff2b907f2d2c",
-  "transitions.js": "a445bae07b409e4c5da49b90f9a6d380f605cdb752c5fe97b65775d8014d3878",
-  "apercu.js": "69338bda204481da1b007941345570a549ed7a6c2eec37c56fc53d2eaca3097a",
-  "lumiere.js": "8724d71a66fc4e2e26292893951134fb0222dfdf76ada0949b8380ad1d0d5193",
-  "colori.js": "f186a7a62b373b3163290e14a010cbf6458d52f5fd89436034d609024d2ab62f",
+  "index.html": "b0108822ecf805876a391e7132f54e9ba1ae1e9132d6029235796bc2efb00452",
+  "transitions.js": "04a6bcef098fe454784c3c6e031ceb0da88914d05d92b5e48b2523015431383d",
+  "apercu.js": "8859ff2b741d19a4b0312278f307ab31021791b907d505b0c7c5ca87922101b8",
+  "lumiere.js": "6199a53185fcde4ec05fe271597d0e9570243dc61a628e0c739e7c9789c0d8d4",
+  "colori.js": "8e40df7e5ac82e58ce7ba87dbd76ec8288ceeea5aba9e6b12fb22b9c5cb38ac2",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
