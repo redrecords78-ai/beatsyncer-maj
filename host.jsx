@@ -1783,7 +1783,7 @@ if (_15v < 0) { var _15y = _15j.videoTracks.numTracks; qe.project.getActiveSeque
 _15o.setInPoint(0, 4); _15o.setOutPoint((_15t - _15s) / RT_TICKS, 4); var _15z = _15j.videoTracks[_15v]; _15z.overwriteClip(_15o, rtT(_15s));
 for (_15l = 0; _15l < _15z.clips.numItems; _15l++) if (Math.abs(Number(_15z.clips[_15l].start.ticks) - _15s) < _15n / 2) _15h = _15z.clips[_15l]; if (!_15h) return "ERR:Calque non posé.";
 if (Math.abs(Number(_15h.end.ticks) - _15t) > _15n / 2) _15h.end = rtT(_15t); _15h.name = SHU_NOM;
-for (var _160 = 0, _161 = 1, _162 = Math.round((_15t - _15s) / _15n), _163 = Number(_15h.inPoint.ticks); _160 < _15g.F.length; _161 *= _15g.F[_160], _160++) {
+for (var _160 = 0, _161 = _15g.pas || 1, _162 = Math.round((_15t - _15s) / _15n), _163 = Number(_15h.inPoint.ticks); _160 < _15g.F.length; _161 *= _15g.F[_160], _160++) {
 var _164 = coPoseFx(_15h, _15v, _15p), _165 = _164 && _164.properties, _166, _167, _168, _169; if (!_164 || _164.matchName !== "AE.ADBE Echo") { _15h.remove(false, false); return "ERR:Effet Echo non posé."; }
 _165[0].setValue(_161 * _15n / RT_TICKS, false); _165[3].setValue(1, false); _165[4].setValue(6, false); _165[1].setTimeVarying(true); _165[2].setTimeVarying(true);
 for (_166 = _15g.F[_160] - 1; _166 >= 0; _166--) { _168 = [_166 === _15g.F[_160] - 1 ? 0 : Math.max(0, _162 - (_166 + 1) * _161), _162 - 1 - _166 * _161]; if (_168[1] < 0) continue; for (_167 = 0; _167 < 2; _167++) { if (_167 && _168[1] <= _168[0]) continue; _169 = new Time(); _169.ticks = String(Math.round(_163 + _168[_167] * _15n)); _165[1].addKey(_169); _165[1].setValueAtKey(_169, _166, false); _165[2].addKey(_169); _165[2].setValueAtKey(_169, _166 ? 1 / (_166 + 1) + 0.002 : 1, false); } }
