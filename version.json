@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.85",
- "note": "Colori : styles premium corrigés en plein jour, les bleus restent bleus, les blancs restent blancs, Argentique plus chaud",
- "commit": "60e33242961db72fd72c9cccb4d14e6ff78e800b",
+ "version": "2026.12.27.86",
+ "note": "Glow (Lumières) : les visages et les mains éclairés de près ne sont plus pris pour des lampes, rendu inchangé ailleurs",
+ "commit": "6906c6baca97443d579eac3b15c87d7e02c54552",
  "fichiers": {
   "host.jsx": "ac341e1d390b3895c8e1333c983378707a4c400cd0573942f44eda513856c82d",
-  "index.html": "97f334dbb38153a7233791d9d722f15ecf021928b71d2f9324e77c48c28bb511",
-  "transitions.js": "00c4866025bfdd7a55b1f5ec4d2b9034e3798958a1320a1a8b8ad7f5cb5720e1",
-  "apercu.js": "efdb649180fdfbc870a57fcb950bf8b798bea044d43eb15f26eade2551472fd6",
-  "lumiere.js": "f5ecb36516c1931da7ed2d028a1b34ed9bf9670d42300ce0c9c2ce1ee409d42d",
-  "colori.js": "84e9253c7672be9523e53f5dbadd8463062e02e1381a778b0f07d4713af80bdd",
+  "index.html": "0b89fb32a5d750d300c0f1e6bf9748eae4f1d1f4d8ce563274e6801f9c629160",
+  "transitions.js": "d31b07bfaaeb242e07dd979f5d827c452c03fcce94a5904bbef83b6da8fe2b33",
+  "apercu.js": "1505403abf35353ad04f0a09156e0dc575d30f57dedbe45f2b8359fb9303aa18",
+  "lumiere.js": "dcd56f52a5f730582f4b5478634370d601ec92bd16765c48b4e8fbdc1998938f",
+  "colori.js": "467caf393fef3bd82305f8b8dc9297964a8892dd4be0274ec9d259b3bb327058",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
