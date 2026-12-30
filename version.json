@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.81",
- "note": "Colori : le curseur Glow est refait et passe en premier dans les finitions. Il couvre tout le clip, garde les noirs, et marche sans choisir de style",
- "commit": "c98e181a2a4f5ee1d7315389d299aa157cc7d332",
+ "version": "2026.12.27.82",
+ "note": "Low shutter deux fois plus léger sur les séquences en 50 et 60 images par seconde, image identique",
+ "commit": "ebdb4e388802eec1ea1fdc2c00bb858798cc6728",
  "fichiers": {
-  "host.jsx": "f9c1468bb0b03208078f47edecbaf91b3ddec46ee9c0cb56b45879a7810a1bdf",
-  "index.html": "2add5b5ac65091a88327044862e8d5c0afcf1c79dacf242d4617d88a63072835",
-  "transitions.js": "87583bbfe17b26e65ac44555a023a3c0f2665c55e80b952ffd5a1cbabeedcf1b",
-  "apercu.js": "8e478a311bcbeed45e23d161d8e48d52c1f81425f23243b8a6b3059f801c38e0",
-  "lumiere.js": "da168afcdabcbba1eef531fc33e8870a8e39ef8292565019eb2e02fd2f0eb218",
-  "colori.js": "238a67f637a3c35b3b8d38e1c0314f8be013dc46e9a499ccc21ec862fef66bca",
+  "host.jsx": "ac341e1d390b3895c8e1333c983378707a4c400cd0573942f44eda513856c82d",
+  "index.html": "2d7ee295853e1e3001a0c097e83a4aded53287b93b42eaf16e85ac5328bd1849",
+  "transitions.js": "5f22b8cf8561959e265fd1bb3c2588d7e3d7f3b210dbd20a8e0f8dd5a90df704",
+  "apercu.js": "d60126f7b32bc6af0b8f7f0f6dead584110055b36eb8b0a50bfafb87fbad7bc9",
+  "lumiere.js": "31c92565d9b928667173b97379c27408650a42821978e33baf34116b04b56e35",
+  "colori.js": "2dc4296a06c5a43c438406f6ac969f0181c2e2a376d6933b78fea58995e1fe53",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
