@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.76",
- "note": "Courbes : Low shutter, filé et saccade comme une caméra très lente",
- "commit": "46fc99f42be2c4fff6762404620e411b76bfc91b",
+ "version": "2026.12.27.77",
+ "note": "Transitions : Low shutter, avec un aperçu qui bouge en direct",
+ "commit": "249e54bcac750a4e84b08b037b0e7e23d487e501",
  "fichiers": {
   "host.jsx": "c66cc0ccf62813b28e2378f3954ba87b72f6ca89682bf95e1c5bcb080ac8f431",
-  "index.html": "9448e002eccd67a932631a8022fe6d0e1844774be93aeffb0852043a304e22a9",
-  "transitions.js": "06334b700a5b070313e003ed25cdec960fbe18fb61f0e038a8c0cb829905e6ca",
-  "apercu.js": "162c37c16688c3387c269ba69d62bdd9b0bf3bb25ca0e12f7ae268ea42642ee5",
-  "lumiere.js": "d391ba99d9e0e04f4c67c7e2ba32a167e99b22b5b39e21ba270857a23417b777",
-  "colori.js": "9d8526e333088ae8191ff62cd3f11d8eb737202297e06f2b229f3c81a4204869",
+  "index.html": "69c52d17b3133e9007868086487593ccd28bf98a0da76fc0274e76b48e0728a6",
+  "transitions.js": "95e778c122b08bb237495217d21ff0be5275f556f991b5bc1d146dcf6f99e3ce",
+  "apercu.js": "2bcb2c8508557a2a299ab929f08c9a55b35d6afcc05a6506f65ecf7d251bd630",
+  "lumiere.js": "b596b5698f9cfa0d91120f4c46c2c26a83124d4f4c9165bcf3bc38042087bbf3",
+  "colori.js": "fcc688afe24e1afd7a14f709986cd65388fdbedb26dc54a33e654d183b25e8b5",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
