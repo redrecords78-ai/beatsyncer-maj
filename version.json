@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.78",
- "note": "Low shutter : vraie saccade, 10, 5 ou 3 images par seconde",
- "commit": "fb063aa0efe00cedaa3ce5cd400bf31c1502d216",
+ "version": "2026.12.27.79",
+ "note": "Low shutter : moins flou, la saccade reste",
+ "commit": "3eb1a2ced95907a47a1c08b3e942883b600bc575",
  "fichiers": {
   "host.jsx": "08735dd22b01c5bb84bfac58c662204e0aa3036406f097615314e827700ce868",
-  "index.html": "37677f1d27eae9df574c9de99d37397c8424289b32a40047c4588c28ff357c85",
-  "transitions.js": "995f56637d3a50d9806fbe2dbda7e64aa841671015b216d389835e619ae2dd54",
-  "apercu.js": "187329e136ef8a747a4274002d221256aace071cabde53fc7b11e3f80e791fa8",
-  "lumiere.js": "fefd50aeb3a096873bf53107335fa16063fd9a76259b1d02a2ceb25761ffd45f",
-  "colori.js": "901f1862770a5cd30a6a7143cab53e2164a6a99f4403d174f2a0e51387ca3d53",
+  "index.html": "f9e56eb1f6d121d1c166f21d15fea953abb7903cb2381a631d515e71c153e69d",
+  "transitions.js": "780e85ad1c9c483dee6113874007c1f13f32359b55fdcc34dcff4eae451d1fdb",
+  "apercu.js": "198d2170f00d74b33c71fe750ec14746eb9835da813d20967ceac878878799dd",
+  "lumiere.js": "c7a190e504ca5a6d44f7cd527549d1eb879b1fc6de47016904972635431fbbeb",
+  "colori.js": "0c905045f4286d4b7a3579dcce4ce3868e3b1a4fd88972bcdc76d5e49b6602f9",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
