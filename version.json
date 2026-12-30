@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.75",
- "note": "Rushs : Envoyer au Miroir, ta sequence arrive sur ton telephone",
- "commit": "b6a5059e8fb5a1bae507822ea4f81818290b4da2",
+ "version": "2026.12.27.76",
+ "note": "Courbes : Low shutter, filé et saccade comme une caméra très lente",
+ "commit": "46fc99f42be2c4fff6762404620e411b76bfc91b",
  "fichiers": {
-  "host.jsx": "c268f55d7789eb6bc5210381a7a33e5a94b84bf725e45f785c603dbee142593a",
-  "index.html": "377a12b347f121bd9ae2894945b0392f349cad660d6dbca4a837d81510553ad5",
-  "transitions.js": "d8df7c24c747a86aea5b20753ddfc9128a5112fb32d84b829630966e187f9bf1",
-  "apercu.js": "c5ab7d072c211cf77dd2b083e153363bfa0b18ef66efcb89f4973234916fc52c",
-  "lumiere.js": "e47871c46442101de9e3ea33ec38f15904d86dd0ba430b53985973c6d383e0b5",
-  "colori.js": "18302910755ef71419001be5767b2a1f064bafc99e0b17db0cf4e33afbb2ae56",
+  "host.jsx": "c66cc0ccf62813b28e2378f3954ba87b72f6ca89682bf95e1c5bcb080ac8f431",
+  "index.html": "9448e002eccd67a932631a8022fe6d0e1844774be93aeffb0852043a304e22a9",
+  "transitions.js": "06334b700a5b070313e003ed25cdec960fbe18fb61f0e038a8c0cb829905e6ca",
+  "apercu.js": "162c37c16688c3387c269ba69d62bdd9b0bf3bb25ca0e12f7ae268ea42642ee5",
+  "lumiere.js": "d391ba99d9e0e04f4c67c7e2ba32a167e99b22b5b39e21ba270857a23417b777",
+  "colori.js": "9d8526e333088ae8191ff62cd3f11d8eb737202297e06f2b229f3c81a4204869",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
