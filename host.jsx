@@ -1771,7 +1771,7 @@ function shuPose(_15e) {
 var _15f = null, _15g = 0;
 try {
 var _15h = app.project.activeSequence, _15i, _15j, _15k; if (!_15h || _15h.sequenceID !== _15e.id) return "ERR:La séquence a changé."; var _15l = Number(_15h.timebase), _15m = rtModele(_15h); if (!_15m) return "ERR:Calque modèle absent.";
-var _15n = _15e.F.length ? coEffet(["Echo", "Écho"]) : 1, _15o = _15e.h > 1 ? coEffet(["Postérisation temporelle", "Posterize Time"]) : 1; if (!_15n || !_15o) return "ERR:Effet absent de ce Premiere : " + (_15n ? "Postérisation temporelle" : "Echo"); if (!_15e.F.length && _15e.h < 2) return "ERR:Monte la traînée ou la saccade.";
+var _15n = _15e.F.length ? coEffet(["Echo", "Écho"]) : 1, _15o = _15e.ips ? coEffet(["Postérisation temporelle", "Posterize Time"]) : 1; if (!_15n || !_15o) return "ERR:Effet absent de ce Premiere : " + (_15n ? "Postérisation temporelle" : "Echo"); if (!_15e.F.length && !_15e.ips) return "ERR:Monte la traînée ou la saccade.";
 for (_15i = 0; _15i < _15e.L.length; _15i++) if (!coPlan(_15e.L[_15i][0], _15e.L[_15i][1])) return "ERR:Un plan a bougé, recommence.";
 app.enableQE();
 for (_15i = 0; _15i < _15e.L.length; _15i++) {
@@ -1784,10 +1784,10 @@ for (_15j = 0; _15j < _15x.clips.numItems; _15j++) if (Math.abs(Number(_15x.clip
 if (Math.abs(Number(_15f.end.ticks) - _15r) > _15l / 2) _15f.end = rtT(_15r); _15f.name = SHU_NOM;
 for (var _15y = 0, _15z = 1, _160 = Math.round((_15r - _15q) / _15l), _161 = Number(_15f.inPoint.ticks); _15y < _15e.F.length; _15z *= _15e.F[_15y], _15y++) {
 var _162 = coPoseFx(_15f, _15t, _15n), _163 = _162 && _162.properties, _164, _165, _166, _167; if (!_162 || _162.matchName !== "AE.ADBE Echo") { _15f.remove(false, false); return "ERR:Effet Echo non posé."; }
-_163[0].setValue(-_15z * _15l / RT_TICKS, false); _163[3].setValue(1, false); _163[4].setValue(6, false); _163[1].setTimeVarying(true); _163[2].setTimeVarying(true);
-for (_164 = 0; _164 < _15e.F[_15y] && _164 * _15z < _160; _164++) { _166 = _15z > 1 && _164 < _15e.F[_15y] - 1 ? [_164 * _15z, Math.min((_164 + 1) * _15z, _160) - 1] : [_164 * _15z]; for (_165 = 0; _165 < _166.length; _165++) { if (_165 && _166[1] <= _166[0]) continue; _167 = new Time(); _167.ticks = String(Math.round(_161 + _166[_165] * _15l)); _163[1].addKey(_167); _163[1].setValueAtKey(_167, _164, false); _163[2].addKey(_167); _163[2].setValueAtKey(_167, _164 ? 1 / (_164 + 1) + 0.002 : 1, false); } }
+_163[0].setValue(_15z * _15l / RT_TICKS, false); _163[3].setValue(1, false); _163[4].setValue(6, false); _163[1].setTimeVarying(true); _163[2].setTimeVarying(true);
+for (_164 = _15e.F[_15y] - 1; _164 >= 0; _164--) { _166 = [_164 === _15e.F[_15y] - 1 ? 0 : Math.max(0, _160 - (_164 + 1) * _15z), _160 - 1 - _164 * _15z]; if (_166[1] < 0) continue; for (_165 = 0; _165 < 2; _165++) { if (_165 && _166[1] <= _166[0]) continue; _167 = new Time(); _167.ticks = String(Math.round(_161 + _166[_165] * _15l)); _163[1].addKey(_167); _163[1].setValueAtKey(_167, _164, false); _163[2].addKey(_167); _163[2].setValueAtKey(_167, _164 ? 1 / (_164 + 1) + 0.002 : 1, false); } }
 }
-if (_15e.h > 1) { var _168 = coPoseFx(_15f, _15t, _15o); if (!_168 || _168.matchName !== "AE.ADBE Posterize Time") { _15f.remove(false, false); return "ERR:Effet de saccade non posé."; } _168.properties[0].setValue(RT_TICKS / _15l / _15e.h, true); }
+if (_15e.ips) { var _168 = coPoseFx(_15f, _15t, _15o); if (!_168 || _168.matchName !== "AE.ADBE Posterize Time") { _15f.remove(false, false); return "ERR:Effet de saccade non posé."; } _168.properties[0].setValue(_15e.ips, true); }
 _15g++; _15f = null;
 }
 return "OK:" + _15g;
