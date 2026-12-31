@@ -1,14 +1,14 @@
 {
- "version": "2026.12.31.95",
- "note": "Nouvel onglet Découpe : bouton Préparer ce plan, 14 effets (en plus : Papier journal, Éclat BD, Dessin), textes modifiables",
- "commit": "bf8859512838b588720dd6866fa412070b4814ef",
+ "version": "2026.12.31.96",
+ "note": "Découpe : Onde de choc (le décor encaisse le coup et s'éclaire, 1 à 4 coups calés sur ton BPM)",
+ "commit": "0c0f72f86fe3f4034982a054b989191198ab396b",
  "fichiers": {
   "host.jsx": "ada1078abb55c30811233abd987f0777c0bcdbea26639896876fa76e1759d93e",
-  "index.html": "15358731470b56a4a9d795ec175c7f1c4d1522474dbed62a673f0c7c502b0fce",
-  "transitions.js": "ab428340243ec49a24150e1a3f7aae01ec35aa6ac1a381b78f2888595a96fe43",
-  "apercu.js": "de85f4ae60ae3d28775fe7f88b328a73ee03bdfc17cdb445abb75ed014889cc0",
-  "lumiere.js": "abeed1f70985b34b45f316163ba772e6176512a199d63c44c9ecbb100673d60f",
-  "colori.js": "dea761eaabac8372843744942b82c4b43dfe40f0e00a89eaaa8d9abfa4420867",
+  "index.html": "5f583ed64b789d1b805f925ec88022111b9a61055843b004ab51a5c6ef5d025b",
+  "transitions.js": "36f5c3d2dd3e48d46c2093dcb352488c6c6aa035e75e368d576a2222c156ac75",
+  "apercu.js": "a69868b4ccbe09845988d52e2985dc1cb88ab31dc11677c9af9141cd206e469a",
+  "lumiere.js": "c91b516f1cad2194cf8953bed78fc0544907562409087e3338aa474d97b879b5",
+  "colori.js": "41363792871d5d608ba594fda2fac5ff2dda14cbf55fef5746e1a7cc5960a744",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
