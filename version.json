@@ -1,14 +1,14 @@
 {
- "version": "2026.12.31.98",
- "note": "Découpe : nouvel effet À travers lui, avec 1 à 3 décors pris dans tes plans",
- "commit": "6af8ae9475e5ce66cf475a65e83e698e46df0fc4",
+ "version": "2027.1.1.1",
+ "note": "Découpe : passer d'un plan à l'autre (À travers lui A→B, Le relais), et fond clair corrigé",
+ "commit": "9584ee602968f2f823a3015eb8b6e37ece8e5eec",
  "fichiers": {
-  "host.jsx": "488af046e8e76aa93b542b0848272620b2875430278f49cd3b48638b3dffad7d",
-  "index.html": "cc7c15384743dd5571278294246ea2e782fb762fe1f72b4c8469d1fdcd181d44",
-  "transitions.js": "f31f998922cf3fc99694d36924eb272fa4ce911ca33a9171de2f4954e935e403",
-  "apercu.js": "905fa34cac4194a998facf72133a8f2a1b4240afecffc28db72bf46a20d6557d",
-  "lumiere.js": "b3b85144382740c1dae7a398eabedf4ada7af271d2a491c1e9a4c93a2a75183c",
-  "colori.js": "0491ab24b0299408950e3e05a52bae841a4ed2c4f8e29c7a4caf3d37fea50ef9",
+  "host.jsx": "bb268ab5af0951114962e73da0b058e19915b97697de5a67e6f9955c2655f1b5",
+  "index.html": "f2971459ee32167583ba10ffa6c4239ef164fbcdeb2a1d267d8b83fb1b53732e",
+  "transitions.js": "c87c8a12d920d64faa28a7499d068a513a1b7dafe9914f23e176ce6cdc35d4c8",
+  "apercu.js": "8ec6ea79b29ef0af21a251ed52e687b3824466612ff48eb0fb8f82b5909de8e4",
+  "lumiere.js": "d23b74d39548c040404770865b88e2e6711db3f4c1ffbe0e98035bd1e79dd692",
+  "colori.js": "918514d7e68e2481bf920f3c04b7fbac31d2dc1f97b320b3fc8a2dd7abb5d4e6",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
