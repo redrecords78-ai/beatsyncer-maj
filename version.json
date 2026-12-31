@@ -1,14 +1,14 @@
 {
- "version": "2026.12.31.97",
- "note": "Découpe : 14 effets entièrement refaits (vraies matières, caméra, lumière, calés sur le BPM)",
- "commit": "4529b7d072be2a042eaf49fcc53a546c01366c62",
+ "version": "2026.12.31.98",
+ "note": "Découpe : nouvel effet À travers lui, avec 1 à 3 décors pris dans tes plans",
+ "commit": "6af8ae9475e5ce66cf475a65e83e698e46df0fc4",
  "fichiers": {
-  "host.jsx": "ada1078abb55c30811233abd987f0777c0bcdbea26639896876fa76e1759d93e",
-  "index.html": "964affb05d1182fed24c0b5fe4ea9479808b8d0f1cb16690946b2429a966f800",
-  "transitions.js": "6477a0b442c14f152bdec6034f488c082ca930e5d364f9a418b9ffa161df041f",
-  "apercu.js": "ddca56722fb832831205a020b004c2990a98294de167ffcdff093a5c2b718f43",
-  "lumiere.js": "9280543b90def695aed82ce52094090c59068b3eb619999a697d9ffeec34c4f3",
-  "colori.js": "279f5b389f7f5396b3a6eeed6e2b9fce4ab255012128b10ed025b43e66ec1de1",
+  "host.jsx": "488af046e8e76aa93b542b0848272620b2875430278f49cd3b48638b3dffad7d",
+  "index.html": "cc7c15384743dd5571278294246ea2e782fb762fe1f72b4c8469d1fdcd181d44",
+  "transitions.js": "f31f998922cf3fc99694d36924eb272fa4ce911ca33a9171de2f4954e935e403",
+  "apercu.js": "905fa34cac4194a998facf72133a8f2a1b4240afecffc28db72bf46a20d6557d",
+  "lumiere.js": "b3b85144382740c1dae7a398eabedf4ada7af271d2a491c1e9a4c93a2a75183c",
+  "colori.js": "0491ab24b0299408950e3e05a52bae841a4ed2c4f8e29c7a4caf3d37fea50ef9",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
