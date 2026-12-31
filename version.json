@@ -1,14 +1,14 @@
 {
- "version": "2027.1.1.1",
- "note": "Découpe : passer d'un plan à l'autre (À travers lui A→B, Le relais), et fond clair corrigé",
- "commit": "9584ee602968f2f823a3015eb8b6e37ece8e5eec",
+ "version": "2027.1.1.2",
+ "note": "Découpe : nouvel effet Négatif (Acide, Glacé, image figée avant)",
+ "commit": "a3f8b502fc12cd3584f4f62af3f1714fda527cae",
  "fichiers": {
-  "host.jsx": "bb268ab5af0951114962e73da0b058e19915b97697de5a67e6f9955c2655f1b5",
-  "index.html": "f2971459ee32167583ba10ffa6c4239ef164fbcdeb2a1d267d8b83fb1b53732e",
-  "transitions.js": "c87c8a12d920d64faa28a7499d068a513a1b7dafe9914f23e176ce6cdc35d4c8",
-  "apercu.js": "8ec6ea79b29ef0af21a251ed52e687b3824466612ff48eb0fb8f82b5909de8e4",
-  "lumiere.js": "d23b74d39548c040404770865b88e2e6711db3f4c1ffbe0e98035bd1e79dd692",
-  "colori.js": "918514d7e68e2481bf920f3c04b7fbac31d2dc1f97b320b3fc8a2dd7abb5d4e6",
+  "host.jsx": "f7e37ba7a5605183831cf32fe45e8f6f90cbf9a6c44beec89980811e6582712b",
+  "index.html": "f039424fa0cabe4bcde9611eecfdc0fce3c9e72c59f180c05826ba3eeca15409",
+  "transitions.js": "cc68c6b4d7586ffe5a5873fd4189e5963ca605a06115ac97f3d66490297eba29",
+  "apercu.js": "04adea987ddd3bbcf950a7d0a682b330310769c5a1757e07fd69bb737bc0afaa",
+  "lumiere.js": "425082f9e16942f5f876320e00c2ef5b86677d7b9626f3881d684a47827c4732",
+  "colori.js": "e2aa5822cb337ece08fc5ca87c690ef248b4ed5a09bd965c3b9b5a98b777a2d5",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
