@@ -1,14 +1,14 @@
 {
- "version": "2026.12.31.94",
- "note": "Transitions > Découpe : 11 effets sur une personne découpée au Masque d'objet (Gros plans, Bandes, Jeu de combat, Planche BD, Étoile, Pop, Échange, Foule, Lamelles, Ondes, Tourbillon)",
- "commit": "6820ebdadeea2b6f83d58a69a43187e0bb67eee5",
+ "version": "2026.12.31.95",
+ "note": "Nouvel onglet Découpe : bouton Préparer ce plan, 14 effets (en plus : Papier journal, Éclat BD, Dessin), textes modifiables",
+ "commit": "bf8859512838b588720dd6866fa412070b4814ef",
  "fichiers": {
-  "host.jsx": "e8b0669ffdc1b78287161038e85b198a70cd37b138d14d9bb4eaab1e481a94bc",
-  "index.html": "456eacb3b14e0d5f80b212ba738cd10d1f8ad80aa87f5af0a52c13b62028ffa3",
-  "transitions.js": "0bce9a5cc343d60a4505569142e7d1262fdfed69be9f5c193157ef5a53f00ac4",
-  "apercu.js": "4ab945d88e3f2c5ed92969b92c91a58d5686b2fac040113609796903f5b0af12",
-  "lumiere.js": "3f32fb59763f0bb1fbacf7c98a299ed16c47a0ec3b63933b2597cc4d695318c9",
-  "colori.js": "35aa698adaf10cec5f0bd3c05fffa258d9576e7f2e10867e64a5af6f78c37e52",
+  "host.jsx": "ada1078abb55c30811233abd987f0777c0bcdbea26639896876fa76e1759d93e",
+  "index.html": "15358731470b56a4a9d795ec175c7f1c4d1522474dbed62a673f0c7c502b0fce",
+  "transitions.js": "ab428340243ec49a24150e1a3f7aae01ec35aa6ac1a381b78f2888595a96fe43",
+  "apercu.js": "de85f4ae60ae3d28775fe7f88b328a73ee03bdfc17cdb445abb75ed014889cc0",
+  "lumiere.js": "abeed1f70985b34b45f316163ba772e6176512a199d63c44c9ecbb100673d60f",
+  "colori.js": "dea761eaabac8372843744942b82c4b43dfe40f0e00a89eaaa8d9abfa4420867",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
