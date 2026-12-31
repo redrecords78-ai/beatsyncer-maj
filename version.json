@@ -1,14 +1,14 @@
 {
- "version": "2026.12.31.96",
- "note": "Découpe : Onde de choc (le décor encaisse le coup et s'éclaire, 1 à 4 coups calés sur ton BPM)",
- "commit": "0c0f72f86fe3f4034982a054b989191198ab396b",
+ "version": "2026.12.31.97",
+ "note": "Découpe : 14 effets entièrement refaits (vraies matières, caméra, lumière, calés sur le BPM)",
+ "commit": "4529b7d072be2a042eaf49fcc53a546c01366c62",
  "fichiers": {
   "host.jsx": "ada1078abb55c30811233abd987f0777c0bcdbea26639896876fa76e1759d93e",
-  "index.html": "5f583ed64b789d1b805f925ec88022111b9a61055843b004ab51a5c6ef5d025b",
-  "transitions.js": "36f5c3d2dd3e48d46c2093dcb352488c6c6aa035e75e368d576a2222c156ac75",
-  "apercu.js": "a69868b4ccbe09845988d52e2985dc1cb88ab31dc11677c9af9141cd206e469a",
-  "lumiere.js": "c91b516f1cad2194cf8953bed78fc0544907562409087e3338aa474d97b879b5",
-  "colori.js": "41363792871d5d608ba594fda2fac5ff2dda14cbf55fef5746e1a7cc5960a744",
+  "index.html": "964affb05d1182fed24c0b5fe4ea9479808b8d0f1cb16690946b2429a966f800",
+  "transitions.js": "6477a0b442c14f152bdec6034f488c082ca930e5d364f9a418b9ffa161df041f",
+  "apercu.js": "ddca56722fb832831205a020b004c2990a98294de167ffcdff093a5c2b718f43",
+  "lumiere.js": "9280543b90def695aed82ce52094090c59068b3eb619999a697d9ffeec34c4f3",
+  "colori.js": "279f5b389f7f5396b3a6eeed6e2b9fce4ab255012128b10ed025b43e66ec1de1",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
