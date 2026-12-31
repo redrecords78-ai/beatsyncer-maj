@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.91",
- "note": "Lumières : le Glow reconnaît le soleil et le fait rayonner sans manger ses rayons, ciel plus propre",
- "commit": "33d7da310417ac44208efee2394667e3c3628dac",
+ "version": "2026.12.27.92",
+ "note": "Lumières : en plein jour, le Glow n'allume plus les bouts de ciel entre deux objets",
+ "commit": "2db235866f75d81f04106376e22f69f8f59f2472",
  "fichiers": {
   "host.jsx": "5cdfa1e24b1f243f9a284e83f0a8516cbb4faffcbf7655060ad6c83d240a23f9",
-  "index.html": "d6f600a74a94884f80b56bbaa9ad4fe7df3f38d0a239be2fea3acbe25d6bdc44",
-  "transitions.js": "5732d68bee04d47ae408fccc2aae7165ed6b751a38dc974b474fabbf2d412eb5",
-  "apercu.js": "504aa4d594f6a363a081ee5f3202b1b5524d0ff272bc4098f822f7c7a6171514",
-  "lumiere.js": "30b6611ce999168af0f6212347a3c0a4a52eee7286f4dd5c3057219727ec8388",
-  "colori.js": "7c7d59d8cab6a21850d02a0dc5f1a91465f8cab4fd0e487b242578584bf06a88",
+  "index.html": "0c6b89b8195996ba668618560aab10711c7909c3a6cc8d64ac93ec23c01a4679",
+  "transitions.js": "8c680d0d7f877bcc370945c59ae28587d69d998699f46cb298f5b633a4ea2fd0",
+  "apercu.js": "b8e79091f7eb7c80cd1532d5a5b01d5ee0f166cfeece1eff7d32ec4f6a28482b",
+  "lumiere.js": "0775ed9fe9f38a6e9de168a62c840bf548b8fdcb2e84355a3aae595088bedc0a",
+  "colori.js": "665806862a364a064a48f9648e9ca632ea9261f648bb182790f29aa16fe31ded",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
