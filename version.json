@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.90",
- "note": "Colori : le Glow et le Halo ne crament plus le ciel de jour, le soleil garde ses rayons",
- "commit": "65b50d60492e50d65c9689ffea4197e070c46230",
+ "version": "2026.12.27.91",
+ "note": "Lumières : le Glow reconnaît le soleil et le fait rayonner sans manger ses rayons, ciel plus propre",
+ "commit": "33d7da310417ac44208efee2394667e3c3628dac",
  "fichiers": {
   "host.jsx": "5cdfa1e24b1f243f9a284e83f0a8516cbb4faffcbf7655060ad6c83d240a23f9",
-  "index.html": "ec57afb6e1a81e28e05d6319d25c12f04a25d34b7f87b13301cc3d5634969dbe",
-  "transitions.js": "940ec0ff8a3748ac4004a611cfcc89a72f1f2007d5527ac97142e094d2767c0e",
-  "apercu.js": "85ae5b20ce092e3114e525b0aaf20dd6c204e2e2ff8b7f957ba4892e4c6f8479",
-  "lumiere.js": "37582a314ef7601c32c1414f15123656cd91b8c23502fe19dd7ab37dbc952904",
-  "colori.js": "f01d7c5404bf96e456c9b6d6c931c0abc19101e37425a1f10c7417a38d21a673",
+  "index.html": "d6f600a74a94884f80b56bbaa9ad4fe7df3f38d0a239be2fea3acbe25d6bdc44",
+  "transitions.js": "5732d68bee04d47ae408fccc2aae7165ed6b751a38dc974b474fabbf2d412eb5",
+  "apercu.js": "504aa4d594f6a363a081ee5f3202b1b5524d0ff272bc4098f822f7c7a6171514",
+  "lumiere.js": "30b6611ce999168af0f6212347a3c0a4a52eee7286f4dd5c3057219727ec8388",
+  "colori.js": "7c7d59d8cab6a21850d02a0dc5f1a91465f8cab4fd0e487b242578584bf06a88",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
