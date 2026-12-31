@@ -1,14 +1,14 @@
 {
- "version": "2027.1.1.3",
- "note": "Négatif : bord plus net autour de la personne",
- "commit": "b447a7690332c944778d0a8ad8048546acb7b1c5",
+ "version": "2027.1.1.4",
+ "note": "Découpe : onde de choc sans flash (un coup, Nette ou Forte), Scan 3D, Chrome liquide et Lasers sur Mac, export d'images plus sûr",
+ "commit": "c13feb7d9de26a78aa2f59d44f4018170054d23b",
  "fichiers": {
-  "host.jsx": "f7e37ba7a5605183831cf32fe45e8f6f90cbf9a6c44beec89980811e6582712b",
-  "index.html": "deca48e6a7f050a26f74efbe702662a7eb055ecbea6071b33f61eb2d67df085e",
-  "transitions.js": "229716a1ebe39b82f1b9339999b535d535cd0a704891aeb7e213c4d94f01f255",
-  "apercu.js": "246473bf89f19e2af9347c2a1499c4025c0d15e668f50ddc6f78a574f136a63c",
-  "lumiere.js": "1ea7015ed3bb60bf3aab6ead020fe07cb9eb590efaf343a82ecbca15bbb15fe4",
-  "colori.js": "971cf1a1887db639a82991fedddf0662d39362f923bcb8ee10311afeffde85f4",
+  "host.jsx": "03a488ce4f8d49f5bb57c709d668c0a85937cfacb144ca4e40c6dfae7686337f",
+  "index.html": "2d6961c6da9a5ee823d28da284e48d71f75ee7a0765eabb29ccf476b8521d7c2",
+  "transitions.js": "83acd69da7c66814e9bd970c7872f3b32d281dc2301fc5526c7427eb43bc68d1",
+  "apercu.js": "05b9cd84398ba0cc15863fbc41d0d27d3a89cd635995e925765a308bfd2749c0",
+  "lumiere.js": "d3c9a8eef69a8890972832d61375846857807ce6dab0419658f698b766d8f2f8",
+  "colori.js": "ea9cf709f70ddd6d05bc55e61e20f9c28aa1e68c93d846e21f81bcd4ca597749",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
