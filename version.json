@@ -1,14 +1,14 @@
 {
- "version": "2026.12.27.89",
- "note": "Colori : nouveau style Ciné jour pour le plein soleil, et des blancs qui restent blancs dans Ciné nuit et Argentique",
- "commit": "746ae6e034838d7aa28c0677f7e79cbb03185a39",
+ "version": "2026.12.27.90",
+ "note": "Colori : le Glow et le Halo ne crament plus le ciel de jour, le soleil garde ses rayons",
+ "commit": "65b50d60492e50d65c9689ffea4197e070c46230",
  "fichiers": {
   "host.jsx": "5cdfa1e24b1f243f9a284e83f0a8516cbb4faffcbf7655060ad6c83d240a23f9",
-  "index.html": "198fa11bcea1fe7ee2b7156f19d918aad400cb4214989f29a6827c5a1f4dee1c",
-  "transitions.js": "d82e2b9ffabf0cbc16967dd39cd76ee4ef17df8c12da8122d1f91231dc70bc6d",
-  "apercu.js": "e8a704d47817b562d2c46a45b1c339bb95e97774744903c7a442ad727ec8afbe",
-  "lumiere.js": "ebe3a8a50c3c2fc88d18f24682442de86f44085a1184a713d043917e6836893a",
-  "colori.js": "d7b090a255d86ce3a64ba40c6612154dd2f94374181bfcadf7de1609ce9136b1",
+  "index.html": "ec57afb6e1a81e28e05d6319d25c12f04a25d34b7f87b13301cc3d5634969dbe",
+  "transitions.js": "940ec0ff8a3748ac4004a611cfcc89a72f1f2007d5527ac97142e094d2767c0e",
+  "apercu.js": "85ae5b20ce092e3114e525b0aaf20dd6c204e2e2ff8b7f957ba4892e4c6f8479",
+  "lumiere.js": "37582a314ef7601c32c1414f15123656cd91b8c23502fe19dd7ab37dbc952904",
+  "colori.js": "f01d7c5404bf96e456c9b6d6c931c0abc19101e37425a1f10c7417a38d21a673",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
