@@ -1,14 +1,14 @@
 {
- "version": "2027.1.1.10",
- "note": "La plongée retirée. Les effets Découpe gardent leur pose plus rapide.",
- "commit": "2f212cec02e559c576241bba728d3ad4d1ad4078",
+ "version": "2027.1.1.11",
+ "note": "Découpe : « Préparer ce plan » recopie aussi les effets du plan (Lumetri compris) et te prévient si le plan est déjà dupliqué.",
+ "commit": "fecf32bf509a8a62bdbd27f112da50c373e40b48",
  "fichiers": {
-  "host.jsx": "e4edca761d17913dd7e4ddd7539a0bcdde29c9eaa69b40134690521e3718168f",
-  "index.html": "7d5c3ef07443d7d87ed225fabe38e46968da0e8302184baa2fbccdf04aa94747",
-  "transitions.js": "9ec20860b10928508253862df029cdd2d6ea3873ddda2d0128b20aed578a0936",
-  "apercu.js": "76f5104be56ad3602930eee57c84b57056a0e23b4c03208d566abe6548752104",
-  "lumiere.js": "96ca41238548eb2a85238792ec72cea94f03a66858fc94601db2c0098f211348",
-  "colori.js": "8630d91b9836fb171de660761377d901450312eb6b8e597648ac4970ae03308a",
+  "host.jsx": "b70d162c20c25b0060b90ad143a5fe60be471e7620e5a41dc21e53ce05fe8098",
+  "index.html": "d2da6d83e8d492105b80d92cfc186741cd9b230821f431f97576fbe99c48e09f",
+  "transitions.js": "faa99b16921cb8ec289d2fd248b54e9e19676c90b3e824311617677f6eec6f8d",
+  "apercu.js": "165dd424c40d376e1158c7551bec85051ad1a63ac30770c29b09093ddf1cf82c",
+  "lumiere.js": "40d7dccf40072c4b8d56d3f1bc77bcfb413e1b663676ed78f05d37dca685cc4a",
+  "colori.js": "697d3773f6f500179be36201c10cc311f99ceed428d7806da22f52533d46b8fa",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
