@@ -1,15 +1,16 @@
 {
- "version": "2027.1.1.13",
- "note": "Fisheye à étirer : un calque posé sur la vidéo, dont tu choisis la durée (ovale ou rond). Transition Fisheye plus large en vertical",
- "commit": "c211f2f616b785674c62cfddc998b435870a16d8",
+ "version": "2027.1.1.14",
+ "note": "Onglet Textes : sous-titres animes, 21 styles, 24 polices, reglage mot par mot",
+ "commit": "747fc365fe9b6d543ed2591b2277706c73f1f058",
  "fichiers": {
-  "host.jsx": "a7fb2be42841541f29db9c84d4864c624529c7cdeb4510814eff6fbfc9265516",
-  "index.html": "155c980c01e048bfc9e3d6cbf73d54e0bd89fd2aad8b3ea094999c6f89b94722",
-  "transitions.js": "58f31c58534d6eea592d9c457e2b92f0604f4d6d31ead71a18ce785a85baf56d",
-  "apercu.js": "18ca4587149bb5e34cebf824c71a1346b3acfbe73750c409be57578b00997da6",
-  "lumiere.js": "62f4500acf20b57123f1d1ec7dafb7fbce8edac75b326479ce95f75ff9ce1331",
-  "colori.js": "10037abca0da70c828edfbc58a698252e19d6e4aac4b99426c83c7884320c403",
+  "host.jsx": "d95567a34a2b4592926368ca1fb8d8e06b830e3318299108e2bd25ab58b30ba0",
+  "index.html": "e852b98d07918498eda858b0eb31a3bb909a2584d338b77f0d9322c3a8e5d083",
+  "transitions.js": "dbdc03cb1c119ec1d2a3464f4087c5b75ee57536ee86528fb6a9e9ac60b5966c",
+  "apercu.js": "236cda33a78f9abdb7cbe84ffca7ced0e695b82e18c1ba93d76623f628ea043d",
+  "lumiere.js": "61df3df0640f4ff19d98abbb9fd97a1a08baeae80e9c26ff0642e10e21c4231e",
+  "colori.js": "5271510ad25fd682f0def10f5867b45d173b0b867efc5ab501261c40d3f70e6c",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
-  "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
+  "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b",
+  "polices.js": "a4dd0c6caec4189e612f6a2d83bbcae6e639239483b0d6236cd7683e69e98371"
  }
 }
