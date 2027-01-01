@@ -1,14 +1,14 @@
 {
- "version": "2027.1.1.9",
- "note": "Nouvel effet Découpe « La plongée » (Mac) : la caméra passe à côté de l'artiste et ressort dans le plan suivant, départ figé ou en mouvement. Pose des effets Découpe accélérée.",
- "commit": "1978148314f1812cc0b2522704162f6bba03286c",
+ "version": "2027.1.1.10",
+ "note": "La plongée retirée. Les effets Découpe gardent leur pose plus rapide.",
+ "commit": "2f212cec02e559c576241bba728d3ad4d1ad4078",
  "fichiers": {
   "host.jsx": "e4edca761d17913dd7e4ddd7539a0bcdde29c9eaa69b40134690521e3718168f",
-  "index.html": "fb412d0d65bce47876fa7af37b638b4fab7d4f6f925937dcc86f1b7993a6fed7",
-  "transitions.js": "bfedfbd2d514d4a0b9a0268c93185b6ec5ad3ce7c6c9f42da2d4d054c7ea054a",
-  "apercu.js": "af5b0764bf721bfaf74f6b4151a610ec83adce7c6987ded64bae3b7e8d5cfb05",
-  "lumiere.js": "f94d5e1db418ff591a06795b8cb7dc74001e7ba320d252af852d519f5e67208a",
-  "colori.js": "6327800d7cb1721cfe60210ef70146c423998cb6c21f83995c4d0c07eb6113d3",
+  "index.html": "7d5c3ef07443d7d87ed225fabe38e46968da0e8302184baa2fbccdf04aa94747",
+  "transitions.js": "9ec20860b10928508253862df029cdd2d6ea3873ddda2d0128b20aed578a0936",
+  "apercu.js": "76f5104be56ad3602930eee57c84b57056a0e23b4c03208d566abe6548752104",
+  "lumiere.js": "96ca41238548eb2a85238792ec72cea94f03a66858fc94601db2c0098f211348",
+  "colori.js": "8630d91b9836fb171de660761377d901450312eb6b8e597648ac4970ae03308a",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
