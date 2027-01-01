@@ -1,14 +1,14 @@
 {
- "version": "2027.1.1.6",
- "note": "Découpe : Inondation retirée",
- "commit": "c9ab1e56a877dce7a96a6d148a4572a163fb8af7",
+ "version": "2027.1.1.7",
+ "note": "Découpe : Temps figé 3D. L'image s'arrête, la caméra se déplace dans le vrai lieu, puis revient sur le même plan ou arrive dans le plan suivant. Le son ne bouge pas.",
+ "commit": "6413a182082737555cd1b0806542f8343786d665",
  "fichiers": {
-  "host.jsx": "03a488ce4f8d49f5bb57c709d668c0a85937cfacb144ca4e40c6dfae7686337f",
-  "index.html": "1f70636d1331fd663ee409479dcff8f194b18b76a01a776ebbd29128d305a33c",
-  "transitions.js": "f28727ebc829bc05357a1e245f3fca98c28c780a313a8721f4c81e43df6f0e31",
-  "apercu.js": "473e4be41297755e5c9d4f9189894484f7f9c3e3e02ee3a663d4d6cca248d7b3",
-  "lumiere.js": "2b08f90d0e8e6b5bba59b0174f042d8d583f858fa4087fe8217bc60c22bf7f8c",
-  "colori.js": "451b92d0db260678e01a58299747bc310c453dd33c96a4ed89f8583188148794",
+  "host.jsx": "e4edca761d17913dd7e4ddd7539a0bcdde29c9eaa69b40134690521e3718168f",
+  "index.html": "4bc9755aef3b86e7e0e2079cfde0d6628c25a8285659b6e0278ce3798ff8fd30",
+  "transitions.js": "5b1fd9e07ec644ea9654bae8525ba931c5c7a0d8d5fb0b8f705d62bf5849baa7",
+  "apercu.js": "33586ba9e9cf66acb07877a69edd7b0a543fd5ef648d271f55d83223e2b91dd9",
+  "lumiere.js": "8e58b673094cbaa023569854a2d17bebdebb19a3078cf0231dab68cc2468c298",
+  "colori.js": "ee7ca2c6eb3858b79a4f134a9538cf0357d18da52de1c165b8d36bee6472513c",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
