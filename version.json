@@ -1,14 +1,14 @@
 {
- "version": "2027.1.1.11",
- "note": "Découpe : « Préparer ce plan » recopie aussi les effets du plan (Lumetri compris) et te prévient si le plan est déjà dupliqué.",
- "commit": "fecf32bf509a8a62bdbd27f112da50c373e40b48",
+ "version": "2027.1.1.12",
+ "note": "Trois nouveaux effets : Fisheye et Film brûlé (sur la coupe, sans découpe), Verre liquide (décor qui coule derrière la personne)",
+ "commit": "b825fd83ce6230c7443ee8b1d0080ac23363e958",
  "fichiers": {
   "host.jsx": "b70d162c20c25b0060b90ad143a5fe60be471e7620e5a41dc21e53ce05fe8098",
-  "index.html": "d2da6d83e8d492105b80d92cfc186741cd9b230821f431f97576fbe99c48e09f",
-  "transitions.js": "faa99b16921cb8ec289d2fd248b54e9e19676c90b3e824311617677f6eec6f8d",
-  "apercu.js": "165dd424c40d376e1158c7551bec85051ad1a63ac30770c29b09093ddf1cf82c",
-  "lumiere.js": "40d7dccf40072c4b8d56d3f1bc77bcfb413e1b663676ed78f05d37dca685cc4a",
-  "colori.js": "697d3773f6f500179be36201c10cc311f99ceed428d7806da22f52533d46b8fa",
+  "index.html": "a25e7d2573aa258cd1924bf6bfee55b2a2164156a02ce4f252561aa0e4027521",
+  "transitions.js": "6414bc89b5a00cd2917faf0869a2ac668085ad9ee0a126018bb33ba2b1f26e2f",
+  "apercu.js": "4aa19f1e040cc9239ef0c0410956d11d04b69d92507e3751f508951064b61a79",
+  "lumiere.js": "e6921e92174af9a45a651324e7d55b9f08424a0166188e3d99e72af91079e88a",
+  "colori.js": "3c11d5889328cebfb96571afbb8fcb786f64c923507c79b9598618653ca4a97c",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
