@@ -1,14 +1,14 @@
 {
- "version": "2027.1.1.8",
- "note": "Découpe : Clignotant. La personne s'allume en blanc, disparaît une image et réapparaît plus près, sur les temps du BPM. 1, 2 ou 3 sauts. Le son ne bouge pas.",
- "commit": "82240ea0cb4f8b39356bbf24f254db26cefdc806",
+ "version": "2027.1.1.9",
+ "note": "Nouvel effet Découpe « La plongée » (Mac) : la caméra passe à côté de l'artiste et ressort dans le plan suivant, départ figé ou en mouvement. Pose des effets Découpe accélérée.",
+ "commit": "1978148314f1812cc0b2522704162f6bba03286c",
  "fichiers": {
   "host.jsx": "e4edca761d17913dd7e4ddd7539a0bcdde29c9eaa69b40134690521e3718168f",
-  "index.html": "9cb87a701af7e6570809e21c4acf0d80278f8d7ce7f7142dcc554e8eb7f55204",
-  "transitions.js": "f3ef48987ef25dd4ce9c4e3d2ebdd5062ae4ee1c1576e65bc235c66c6aaa28a2",
-  "apercu.js": "109db8f689e3df8e34332b81a56272d0acd6a99716abd507696af828542b96e7",
-  "lumiere.js": "db588290776691d4b44639ee8fe616f728943b605d820f8221a8e18193fd263f",
-  "colori.js": "80abae01c8f2a1c10bef99ddfaa660254a62a0158e574097b207fd758d419610",
+  "index.html": "fb412d0d65bce47876fa7af37b638b4fab7d4f6f925937dcc86f1b7993a6fed7",
+  "transitions.js": "bfedfbd2d514d4a0b9a0268c93185b6ec5ad3ce7c6c9f42da2d4d054c7ea054a",
+  "apercu.js": "af5b0764bf721bfaf74f6b4151a610ec83adce7c6987ded64bae3b7e8d5cfb05",
+  "lumiere.js": "f94d5e1db418ff591a06795b8cb7dc74001e7ba320d252af852d519f5e67208a",
+  "colori.js": "6327800d7cb1721cfe60210ef70146c423998cb6c21f83995c4d0c07eb6113d3",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
