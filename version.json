@@ -1,14 +1,14 @@
 {
- "version": "2027.1.1.14",
- "note": "Onglet Textes : sous-titres animes, 21 styles, 24 polices, reglage mot par mot",
- "commit": "747fc365fe9b6d543ed2591b2277706c73f1f058",
+ "version": "2027.1.1.15",
+ "note": "Sous-titres : pose environ 3 fois plus rapide",
+ "commit": "53e6e3dae68c184210916c31d3eeceee497c46bf",
  "fichiers": {
   "host.jsx": "d95567a34a2b4592926368ca1fb8d8e06b830e3318299108e2bd25ab58b30ba0",
-  "index.html": "e852b98d07918498eda858b0eb31a3bb909a2584d338b77f0d9322c3a8e5d083",
-  "transitions.js": "dbdc03cb1c119ec1d2a3464f4087c5b75ee57536ee86528fb6a9e9ac60b5966c",
-  "apercu.js": "236cda33a78f9abdb7cbe84ffca7ced0e695b82e18c1ba93d76623f628ea043d",
-  "lumiere.js": "61df3df0640f4ff19d98abbb9fd97a1a08baeae80e9c26ff0642e10e21c4231e",
-  "colori.js": "5271510ad25fd682f0def10f5867b45d173b0b867efc5ab501261c40d3f70e6c",
+  "index.html": "22089f4c53abdf5cc6ec9f1885c44701e6b77118341cf1fea32c0a849247b7f6",
+  "transitions.js": "d67f72a4d26f856c504fb206c9d4ccb55476ef663f7bc7a72f702560908ed67f",
+  "apercu.js": "f23ba2ad37bc19539e05c83a2826b2b676bf5f7f5e41a5a5d5df39af0149ac95",
+  "lumiere.js": "d7cee96184cea478d886c03e834e2ec7bf19f5377623eeedfcaeda89a313aaab",
+  "colori.js": "e7a1343dc853166b9b0b06e6c182fa0eac67f1593ef1b8aaa0cbef2c1024e5d3",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b",
   "polices.js": "a4dd0c6caec4189e612f6a2d83bbcae6e639239483b0d6236cd7683e69e98371"
