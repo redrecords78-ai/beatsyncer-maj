@@ -1,14 +1,14 @@
 {
- "version": "2027.1.1.5",
- "note": "Découpe : Inondation, une eau noire monte dans le vrai décor (Mac)",
- "commit": "e463aef441f44985dedc08321a37310be8ea37f4",
+ "version": "2027.1.1.6",
+ "note": "Découpe : Inondation retirée",
+ "commit": "c9ab1e56a877dce7a96a6d148a4572a163fb8af7",
  "fichiers": {
   "host.jsx": "03a488ce4f8d49f5bb57c709d668c0a85937cfacb144ca4e40c6dfae7686337f",
-  "index.html": "6ca1731acb049fc713a07b60bb0797be377cee7d9bd5892bfe0023626e8f375e",
-  "transitions.js": "f88ee974dedb37e36ddaef58054ad1619de3420f866bf5869e0fb8c94d662104",
-  "apercu.js": "5ddd185d6895491db60ad3b1be9c19c43a82abfaa7023c9be916031a8b3adba9",
-  "lumiere.js": "80cad9d3613d7e80a5e986f9bbbe1338604f4ef20b8f373e2e87cc3856975bc0",
-  "colori.js": "d7e75a26b69101a800299249c4ba658bfdc4dea8992e67628f38793c1368737d",
+  "index.html": "1f70636d1331fd663ee409479dcff8f194b18b76a01a776ebbd29128d305a33c",
+  "transitions.js": "f28727ebc829bc05357a1e245f3fca98c28c780a313a8721f4c81e43df6f0e31",
+  "apercu.js": "473e4be41297755e5c9d4f9189894484f7f9c3e3e02ee3a663d4d6cca248d7b3",
+  "lumiere.js": "2b08f90d0e8e6b5bba59b0174f042d8d583f858fa4087fe8217bc60c22bf7f8c",
+  "colori.js": "451b92d0db260678e01a58299747bc310c453dd33c96a4ed89f8583188148794",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
