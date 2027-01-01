@@ -1,14 +1,14 @@
 {
- "version": "2027.1.1.4",
- "note": "Découpe : onde de choc sans flash (un coup, Nette ou Forte), Scan 3D, Chrome liquide et Lasers sur Mac, export d'images plus sûr",
- "commit": "c13feb7d9de26a78aa2f59d44f4018170054d23b",
+ "version": "2027.1.1.5",
+ "note": "Découpe : Inondation, une eau noire monte dans le vrai décor (Mac)",
+ "commit": "e463aef441f44985dedc08321a37310be8ea37f4",
  "fichiers": {
   "host.jsx": "03a488ce4f8d49f5bb57c709d668c0a85937cfacb144ca4e40c6dfae7686337f",
-  "index.html": "2d6961c6da9a5ee823d28da284e48d71f75ee7a0765eabb29ccf476b8521d7c2",
-  "transitions.js": "83acd69da7c66814e9bd970c7872f3b32d281dc2301fc5526c7427eb43bc68d1",
-  "apercu.js": "05b9cd84398ba0cc15863fbc41d0d27d3a89cd635995e925765a308bfd2749c0",
-  "lumiere.js": "d3c9a8eef69a8890972832d61375846857807ce6dab0419658f698b766d8f2f8",
-  "colori.js": "ea9cf709f70ddd6d05bc55e61e20f9c28aa1e68c93d846e21f81bcd4ca597749",
+  "index.html": "6ca1731acb049fc713a07b60bb0797be377cee7d9bd5892bfe0023626e8f375e",
+  "transitions.js": "f88ee974dedb37e36ddaef58054ad1619de3420f866bf5869e0fb8c94d662104",
+  "apercu.js": "5ddd185d6895491db60ad3b1be9c19c43a82abfaa7023c9be916031a8b3adba9",
+  "lumiere.js": "80cad9d3613d7e80a5e986f9bbbe1338604f4ef20b8f373e2e87cc3856975bc0",
+  "colori.js": "d7e75a26b69101a800299249c4ba658bfdc4dea8992e67628f38793c1368737d",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b"
  }
