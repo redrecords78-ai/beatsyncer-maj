@@ -1,14 +1,14 @@
 {
- "version": "2027.1.2.1",
- "note": "Rushs : tri par cadence 24/25/30, 48/50/60 et ralentis, iPhone compris",
- "commit": "f103083711dc3df8737ab9d67a0011da369bbb81",
+ "version": "2027.1.2.2",
+ "note": "Colori reprend le calque cliqué (clic dans le vide : nouveau calque). Rafale dans Transitions : Flash, Lumière, Silhouette. Ouverture allégée sur PC.",
+ "commit": "5326c1e6857180ad2f3dca8a2aef4c7a751422db",
  "fichiers": {
-  "host.jsx": "a38e25036495fb55f99e7f6d7ab4edb949e240a57ae6cfabe9ec51a7adf3ecfe",
-  "index.html": "5c2bd394487b2ad8db8a6e04d127059674c5f761629eafa8d378aec217a9cb8c",
-  "transitions.js": "b12269cd3801d022ae13ba8e5edfeb827be2e1762d3bd06a246f9ffb55024593",
-  "apercu.js": "f7b28d4f5c704aecc568fd12f297f5eecceab99c34ebc4bc196ce9a3d8c6cf3a",
-  "lumiere.js": "b2634111b67822d82d620bb66e4ef3677b6330e8704d28797bdf4be0adbe2679",
-  "colori.js": "a01c4f4dc22dd003ea0e25e73ab4d63258a5a8f7b7a6f94756ad07c509ca34bb",
+  "host.jsx": "77de19b0bb2cba37210d39426b7fc8c0d7f5ce6348246bc73c14be0ee2aee6fa",
+  "index.html": "778cc128d26fa46e06b97cbceda1b6d013a63f57e6a62f09557f5a321da01e7d",
+  "transitions.js": "3270a993025a320f15a57f7447ea2e2046c679339a4df375e0acb3cc53b22bf4",
+  "apercu.js": "0f663af8ba3df2388cafa972f3c3b1ce625969ba4f66ce4295c7318de9cf23cc",
+  "lumiere.js": "438add98e9de53c551ca2698ae1fe907cdcd547b8b64916fca22226304082ebe",
+  "colori.js": "a6869fb200534aede54aad8bf0a209618e7ce3e01137ca8442f904f8be00c35b",
   "calque-modele.xml": "85f11ce14e897d5474af9f61a07e95e2739d3ff77c82202db86c54d0d7210f36",
   "base-modele.xml": "2e199e80aa5ee6351544336d2b3f02899a8175e0e7486c166c7a7a189737ae1b",
   "polices.js": "a4dd0c6caec4189e612f6a2d83bbcae6e639239483b0d6236cd7683e69e98371"
